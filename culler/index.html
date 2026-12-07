@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<title>Photo Culler — offline photo culling | Minchu Creations</title>
+<meta name="description" content="Photo Culler is an offline desktop app for wedding, event and family photographers. It checks sharpness and exposure, groups similar shots, and helps you pick your keepers fast. Your photos never leave your computer.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Minchu Creations">
+<meta property="og:title" content="Photo Culler — offline photo culling">
+<meta property="og:description" content="Thousands of frames, one evening less. An offline culling app with a one-time price. Your photos never leave your computer.">
+<meta property="og:url" content="https://minchucreations.com/culler/">
+<meta name="twitter:card" content="summary">
+<style>
+  /* Photo Culler page. Mobile first; colours come only from site.css variables. */
+  .hero { padding-block: var(--s-7) var(--s-8); }
+  .hero .wrap { display: grid; gap: var(--s-7); align-items: center; }
+  .hero h1 { font-size: clamp(2.5rem, 8.5vw, 5.6rem); }
+  .hero h1 em { font-style: normal; color: var(--bolt-ink); }
+  .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+  .hero-note { margin-top: var(--s-4); font-size: 0.95rem; color: var(--ink-soft); }
+  @media (min-width: 900px) { .hero .wrap { grid-template-columns: 1.05fr 0.95fr; } }
+
+  /* contact sheet illustration */
+  .sheet { width: 100%; max-width: 34rem; margin-inline: auto; height: auto; overflow: visible;
+    filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.18)); }
+  .sheet-paper { fill: var(--card); stroke: var(--line); }
+  .sheet-label { fill: var(--ink-soft); font: 600 9px/1 var(--f-body); letter-spacing: 0.12em; }
+  .fr-bg { fill: var(--paper-2); }
+  .fr-art { fill: var(--ink-soft); opacity: 0.45; }
+  .fr-sun { fill: var(--bolt); }
+  .fr-ring { fill: none; stroke: var(--bolt); stroke-width: 5; }
+  .fr-tag { fill: var(--bolt); }
+  .fr-tag-ink { fill: none; stroke: #1b1830; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .fr-strike { stroke: var(--kumkum); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1; }
+  .fr-weak .fr-img { opacity: 0.3; }
+  .fr-blur .fr-art { filter: blur(2.2px); }
+  .fr-dark .fr-bg { fill: color-mix(in srgb, var(--paper-2) 35%, #000); } /* underexposed in either theme */
+  .flash-band { opacity: 0; }
+  .flash-pop { fill: #fff7d1; opacity: 0; }
+  /* The end state above is what reduced motion shows. The loop below replays it. */
+  .sheet .fr { --d: 0s; }
+  .sheet .c1 { --d: 0.35s; } .sheet .c2 { --d: 1.05s; } .sheet .c3 { --d: 1.75s; } .sheet .c4 { --d: 2.45s; }
+  .fr-keep .fr-ring, .fr-keep .fr-tag-g { animation: cs-light 8s var(--d) infinite both; }
+  .fr-weak .fr-img { animation: cs-dim 8s var(--d) infinite both; }
+  .fr-weak .fr-strike { animation: cs-strike 8s var(--d) infinite both; }
+  .flash-band { animation: cs-sweep 8s linear infinite both; }
+  .flash-pop { animation: cs-pop 8s infinite both; }
+  @keyframes cs-light { 0% { opacity: 0 } 3%, 86% { opacity: 1 } 96%, 100% { opacity: 0 } }
+  @keyframes cs-dim { 0% { opacity: 1 } 4%, 86% { opacity: 0.3 } 96%, 100% { opacity: 1 } }
+  @keyframes cs-strike { 0%, 2% { stroke-dashoffset: 1 } 7%, 86% { stroke-dashoffset: 0 } 95%, 100% { stroke-dashoffset: 1 } }
+  @keyframes cs-sweep { 0% { opacity: 1; transform: translateX(-140px) } 35% { opacity: 1; transform: translateX(560px) } 36%, 100% { opacity: 0; transform: translateX(560px) } }
+  @keyframes cs-pop { 0% { opacity: 0 } 1% { opacity: 0.6 } 4% { opacity: 0 } 6% { opacity: 0.25 } 10%, 100% { opacity: 0 } }
+
+  /* how it works: editorial numbered steps */
+  .steps { list-style: none; margin: var(--s-6) 0 0; padding: 0; counter-reset: step; border-top: 1px solid var(--line); }
+  .steps li { counter-increment: step; display: grid; grid-template-columns: 3.2rem 1fr; gap: var(--s-4);
+    padding-block: var(--s-5); border-bottom: 1px solid var(--line); }
+  .steps li::before { content: counter(step, decimal-leading-zero); font: 600 2.2rem/1 var(--f-display);
+    color: var(--bolt-ink); font-variation-settings: "SOFT" 50, "WONK" 1; }
+  .steps h3 { margin-bottom: var(--s-2); }
+  .steps p { margin: 0; color: var(--ink-soft); }
+  kbd { display: inline-block; min-width: 1.6em; padding: 0.05em 0.4em; border: 1px solid var(--line);
+    border-bottom-width: 2px; border-radius: 6px; background: var(--card); color: var(--ink);
+    font: 600 0.85em/1.4 var(--f-body); text-align: center; }
+  @media (min-width: 768px) {
+    .steps li { grid-template-columns: 7rem 1fr 1.2fr; align-items: baseline; gap: var(--s-6); }
+    .steps li::before { font-size: 3.6rem; }
+    .steps h3 { margin: 0; }
+  }
+
+  /* why it's different */
+  .why { background: var(--paper-2); }
+  .points { display: grid; gap: var(--s-4); margin-top: var(--s-6); }
+  .points .card h3 { margin-bottom: var(--s-3); }
+  .points .card p { margin: 0; color: var(--ink-soft); }
+  .points svg { width: 36px; height: 36px; margin-bottom: var(--s-4); color: var(--bolt-ink); }
+  @media (min-width: 768px) { .points { grid-template-columns: repeat(3, 1fr); gap: var(--s-5); } }
+
+  /* status */
+  .status-grid { display: grid; gap: var(--s-4); margin-top: var(--s-6); }
+  .status-grid h3 { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
+  .status-grid ul { margin: 0; padding-left: 1.2em; color: var(--ink-soft); }
+  .status-grid li + li { margin-top: var(--s-2); }
+  @media (min-width: 768px) { .status-grid { grid-template-columns: 1fr 1fr; gap: var(--s-5); } }
+
+  /* FAQ */
+  .faq { max-width: 48rem; margin-top: var(--s-6); border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+    min-height: 56px; padding-block: var(--s-3); cursor: pointer; list-style: none;
+    font: 600 clamp(1.15rem, 2.6vw, 1.35rem)/1.25 var(--f-display); }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; flex: none; width: 2rem; height: 2rem; display: grid; place-items: center;
+    border-radius: 999px; border: 1px solid var(--line); font: 500 1.2rem/1 var(--f-body); }
+  .faq details[open] summary::after { content: "\2212"; background: var(--bolt); color: #1b1830; border-color: transparent; }
+  .faq details p { color: var(--ink-soft); }
+
+  /* closing CTA band */
+  .cta-band { background: var(--ink); color: var(--paper); text-align: center; }
+  .cta-band h2 { color: var(--paper); }
+  .cta-band p { margin-inline: auto; color: var(--paper); opacity: 0.85; }
+  .cta-band .btn-primary { background: var(--bolt); color: #1b1830; border-color: var(--bolt); box-shadow: 4px 4px 0 var(--kumkum); }
+  .cta-band .btn-primary:hover { box-shadow: 6px 6px 0 var(--kumkum); }
+</style>
+</head>
+<body>
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/culler/" aria-current="page">Photo Culler</a>
+      <a href="/planner/">Planner</a>
+      <a href="/#books">Books</a>
+      <a href="/#studio">Studio</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/culler/" aria-current="page">Photo Culler</a>
+    <a href="/planner/">Planner</a>
+    <a href="/#books">Books</a>
+    <a href="/#studio">Studio</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Photo Culler · Beta</span>
+        <h1 id="hero-title">4,000 photos. You need <em>200.</em></h1>
+        <p class="lede">Photo Culler checks every frame for sharpness and exposure, stacks the near-identical shots together, and lets you pick your keepers from the keyboard. It runs on your computer. Your photos never leave it.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the beta</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+        <p class="hero-note">Desktop app. Works offline. One-time price, no subscription.</p>
+      </div>
+
+      <svg class="sheet" viewBox="0 0 480 400" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="cs-band-grad" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0" stop-color="#fff7d1" stop-opacity="0"/>
+            <stop offset="0.5" stop-color="#fff7d1" stop-opacity="0.85"/>
+            <stop offset="1" stop-color="#fff7d1" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="cs-clip"><rect x="0" y="0" width="480" height="400" rx="16"/></clipPath>
+          <!-- one frame's picture: hills and a head, reused by every frame -->
+          <g id="cs-art">
+            <path class="fr-art" d="M0 72 L0 50 L26 32 L46 46 L68 26 L96 48 L96 72 Z"/>
+            <circle class="fr-art" cx="34" cy="20" r="8"/>
+          </g>
+          <g id="cs-tag">
+            <circle class="fr-tag" cx="0" cy="0" r="11"/>
+            <path class="fr-tag-ink" d="M-4.5 0.5 L-1 4 L5 -3.5"/>
+          </g>
+        </defs>
+
+        <g clip-path="url(#cs-clip)">
+          <rect class="sheet-paper" x="0.5" y="0.5" width="479" height="399" rx="16"/>
+          <text class="sheet-label" x="28" y="34">ROLL 01 · CONTACT SHEET</text>
+
+          <!-- row 1 (frames are 96 x 72, columns at x 28 / 136 / 244 / 352) -->
+          <g class="fr fr-keep c1" transform="translate(28 56)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><rect class="fr-ring" width="96" height="72" rx="4"/><g class="fr-tag-g"><use href="#cs-tag" x="88" y="8"/></g></g>
+          <g class="fr fr-weak fr-blur c2" transform="translate(136 56)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><line class="fr-strike" x1="8" y1="64" x2="88" y2="8" pathLength="1"/></g>
+          <g class="fr fr-keep c3" transform="translate(244 56)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/><circle class="fr-sun" cx="78" cy="16" r="6"/></g><rect class="fr-ring" width="96" height="72" rx="4"/><g class="fr-tag-g"><use href="#cs-tag" x="88" y="8"/></g></g>
+          <g class="fr fr-weak fr-dark c4" transform="translate(352 56)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><line class="fr-strike" x1="8" y1="64" x2="88" y2="8" pathLength="1"/></g>
+
+          <!-- row 2 -->
+          <g class="fr fr-weak fr-blur c1" transform="translate(28 160)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><line class="fr-strike" x1="8" y1="64" x2="88" y2="8" pathLength="1"/></g>
+          <g class="fr c2" transform="translate(136 160)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g></g>
+          <g class="fr fr-keep c3" transform="translate(244 160)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><rect class="fr-ring" width="96" height="72" rx="4"/><g class="fr-tag-g"><use href="#cs-tag" x="88" y="8"/></g></g>
+          <g class="fr fr-weak fr-blur c4" transform="translate(352 160)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><line class="fr-strike" x1="8" y1="64" x2="88" y2="8" pathLength="1"/></g>
+
+          <!-- row 3 -->
+          <g class="fr c1" transform="translate(28 264)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g></g>
+          <g class="fr fr-weak fr-dark c2" transform="translate(136 264)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><line class="fr-strike" x1="8" y1="64" x2="88" y2="8" pathLength="1"/></g>
+          <g class="fr fr-weak fr-blur c3" transform="translate(244 264)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/></g><line class="fr-strike" x1="8" y1="64" x2="88" y2="8" pathLength="1"/></g>
+          <g class="fr fr-keep c4" transform="translate(352 264)"><g class="fr-img"><rect class="fr-bg" width="96" height="72" rx="4"/><use href="#cs-art"/><circle class="fr-sun" cx="78" cy="16" r="6"/></g><rect class="fr-ring" width="96" height="72" rx="4"/><g class="fr-tag-g"><use href="#cs-tag" x="88" y="8"/></g></g>
+
+          <!-- frame numbers along the bottom edge, like a film strip -->
+          <text class="sheet-label" x="28" y="370">01A</text><text class="sheet-label" x="136" y="370">02A</text>
+          <text class="sheet-label" x="244" y="370">03A</text><text class="sheet-label" x="352" y="370">04A</text>
+
+          <!-- the flash: one pop, then a band of light sweeps left to right -->
+          <rect class="flash-pop" x="0" y="0" width="480" height="400"/>
+          <rect class="flash-band" x="0" y="0" width="120" height="400" fill="url(#cs-band-grad)"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section reveal" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <span class="kicker">How it works</span>
+      <h2 id="how-title">From card to keepers, in five steps.</h2>
+      <ol class="steps">
+        <li>
+          <h3>Point it at a folder</h3>
+          <p>Make a project and pick the folder from your shoot. It finds every photo inside, subfolders included. Your originals stay exactly where they are.</p>
+        </li>
+        <li>
+          <h3>It scores and groups</h3>
+          <p>It makes thumbnails, checks each frame for blur and bad exposure, and stacks near-identical shots into groups, so you choose once per moment, not once per click of the shutter.</p>
+        </li>
+        <li>
+          <h3>You pick, fast</h3>
+          <p>Move with the arrow keys, <kbd>P</kbd> to keep, <kbd>X</kbd> to reject, <kbd>0</kbd>–<kbd>5</kbd> to rate. Open any frame full size, or put a few side by side to compare.</p>
+        </li>
+        <li>
+          <h3>Check the rejects</h3>
+          <p>A reject is only a label. Nothing is moved or deleted. Look through the rejected pile and restore anything you changed your mind about.</p>
+        </li>
+        <li>
+          <h3>Export the keepers</h3>
+          <p>See the count, size and destination before anything is written. Export copies your keepers by default; moving them asks you to confirm first.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section why reveal" aria-labelledby="why-title">
+    <div class="wrap">
+      <span class="kicker">Why it's different</span>
+      <h2 id="why-title">Built for the night after the wedding.</h2>
+      <p class="lede">Made by a small studio in Bengaluru for photographers who come home with a full card and a long evening ahead.</p>
+      <div class="points">
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          <h3>Stays on your computer</h3>
+          <p>No upload, no cloud. Scanning, scoring and picking all happen on your own machine, with or without internet. Client photos stay with you.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+          <h3>Pay once</h3>
+          <p>Most culling tools are a monthly bill. Photo Culler will be a one-time price. Founding licences for early users are coming soon.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+          <h3>Made for big shoots</h3>
+          <p>Thousands of frames from one day, grouped by moment and flagged for focus and light, so your attention goes to the choices that need you.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" aria-labelledby="status-title">
+    <div class="wrap">
+      <span class="kicker">Where it stands</span>
+      <h2 id="status-title">Beta. Rough edges included.</h2>
+      <p class="lede">The core of culling works today. It is not finished, and we would rather tell you what's missing than have you find out.</p>
+      <div class="status-grid">
+        <div class="card">
+          <h3><span class="tag tag-live">Works today</span></h3>
+          <ul>
+            <li>Scan a folder and its subfolders</li>
+            <li>Thumbnails, blur and exposure checks</li>
+            <li>Similar shots grouped together</li>
+            <li>Keep, reject, star ratings and colour labels from the keyboard</li>
+            <li>Full-size viewer and side-by-side compare</li>
+            <li>Rejected view with restore and undo</li>
+            <li>Export with a preview first; copy or move</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="tag">Coming</span></h3>
+          <ul>
+            <li>Signed installers for Mac and Windows (beta builds ask you to confirm before they open)</li>
+            <li>Licence keys and checkout</li>
+            <li>Automatic updates</li>
+            <li>Faster processing, with live progress</li>
+            <li>RAW files</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section reveal" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="kicker">Questions</span>
+      <h2 id="faq-title">Straight answers.</h2>
+      <div class="faq">
+        <details>
+          <summary>Does it upload my photos to the cloud?</summary>
+          <p>No. Photo Culler is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.</p>
+        </details>
+        <details>
+          <summary>Which file types does it read?</summary>
+          <p>JPEG and PNG for now. iPhone HEIC photos and RAW files aren't supported in the beta yet; both are on the list.</p>
+        </details>
+        <details>
+          <summary>Is it a subscription?</summary>
+          <p>No. It will be a one-time price. Founding licences for early users are coming soon.</p>
+        </details>
+        <details>
+          <summary>When can I buy it?</summary>
+          <p>Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first, including about founding licences.</p>
+        </details>
+        <details>
+          <summary>Does it edit photos?</summary>
+          <p>Barely. It's built for choosing, not editing. There are a few basic adjustments (exposure, contrast, colour), applied to the exported copy, but your real edit still belongs in the editor you already use. Your originals are never changed.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band reveal" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Get your evenings back.</h2>
+      <p class="lede">Join the beta. Tell us what you shoot and we'll send a build when there's a spot.</p>
+      <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
+      <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the beta</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. A small studio in Bengaluru making quick, useful tools and books.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/culler/" aria-current="page">Photo Culler</a>
+      <a href="/planner/">Planner</a>
+      <a href="/#books">Books</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

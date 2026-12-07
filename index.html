@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<title>Minchu Creations — small tools that strike fast</title>
+<meta name="description" content="Minchu Creations is a two-person studio in Bengaluru making quick, useful apps and books for everyday life: a Photo Culler, a one-page day planner and Indian home-cooking ebooks.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minchu Creations — small tools that strike fast">
+<meta property="og:description" content="A two-person studio in Bengaluru making quick, useful apps and books for everyday life.">
+<style>
+  /* ---------- hero ---------- */
+  .hero { position: relative; padding-block: var(--s-7) var(--s-8); overflow: hidden; }
+  .hero-grid { display: grid; gap: var(--s-6); }
+  .masthead { position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--s-2);
+    border-bottom: 2px solid var(--ink); padding-bottom: var(--s-3); }
+  .masthead .kn { font-size: clamp(4rem, 20vw, 13rem); line-height: 1.1; letter-spacing: -0.01em; color: var(--ink); }
+  .masthead-gloss { flex-basis: 100%; margin: 0;
+    font: italic 400 0.95rem/1.3 var(--f-display); color: var(--ink-soft); }
+  @media (min-width: 768px) { .masthead-gloss { position: absolute; right: 0; top: 0; text-align: right; flex-basis: auto; } }
+  .masthead-gloss b { display: block; font: 600 0.72rem/1.2 var(--f-body); font-style: normal;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--bolt-ink); }
+  .bolt { width: clamp(3.5rem, 16vw, 8.5rem); flex: none; margin-bottom: var(--s-3); overflow: visible; }
+  /* final state is the base style, so reduced motion (animations off) still shows a complete bolt */
+  .bolt-fill { fill: var(--bolt); animation: bolt-fill .35s 1.05s var(--ease) both; }
+  .bolt-stroke { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round;
+    stroke-dasharray: 1; stroke-dashoffset: 0; animation: bolt-draw .8s .25s cubic-bezier(.7,0,.3,1) both; }
+  .bolt-glow { fill: var(--bolt); opacity: .0; transform-origin: center; animation: bolt-glow 1.2s 1s var(--ease) both; }
+  @keyframes bolt-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes bolt-fill { 0% { fill-opacity: 0; } 40% { fill-opacity: 1; } 55% { fill-opacity: .3; } 100% { fill-opacity: 1; } }
+  @keyframes bolt-glow { 0% { opacity: 0; transform: scale(.6); } 25% { opacity: .45; } 100% { opacity: 0; transform: scale(1.6); } }
+
+  .hero h1 { margin-top: var(--s-5); max-width: 14ch; }
+  .hero h1 em { font-style: italic; font-weight: 500; background: linear-gradient(transparent 62%, var(--bolt) 62%, var(--bolt) 90%, transparent 90%);
+    color: inherit; padding-inline: .05em; }
+  .hero-side { display: grid; gap: var(--s-5); align-content: end; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+  .dateline { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: 0; padding-top: var(--s-4);
+    border-top: 1px solid var(--line); font: 600 0.75rem/1.4 var(--f-body); letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--ink-soft); list-style: none; padding-left: 0; }
+  @media (min-width: 900px) {
+    .hero { padding-block: var(--s-8) var(--s-9); }
+    .hero-grid { grid-template-columns: 1.35fr 1fr; column-gap: var(--s-8); align-items: end; }
+    .masthead { grid-column: 1 / -1; }
+    .hero h1 { margin-bottom: 0; }
+  }
+
+  /* ---------- contents page ---------- */
+  .contents-head { display: grid; gap: var(--s-3); margin-bottom: var(--s-6); }
+  .contents-head p { color: var(--ink-soft); margin: 0; }
+  @media (min-width: 768px) {
+    .contents-head { grid-template-columns: 1fr auto; align-items: end; }
+    .contents-head p { text-align: right; max-width: 26ch; font-family: var(--f-display); font-style: italic; }
+  }
+  .toc { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+  .toc-item { position: relative; display: grid; gap: var(--s-3);
+    padding-block: var(--s-6); border-bottom: 1px solid var(--line); }
+  .toc-num { font: 400 clamp(3.2rem, 13vw, 7.5rem)/0.85 var(--f-display); font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
+    letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 1.5px var(--ink);
+    transition: color .3s var(--ease); }
+  .toc-item:hover .toc-num, .toc-item:focus-within .toc-num { color: var(--bolt); }
+  .toc-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-2) var(--s-3); margin: 0; }
+  .toc-title a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+  .toc-title a:hover { text-decoration: underline; text-decoration-color: var(--bolt); text-decoration-thickness: 3px; }
+  .toc-body p { color: var(--ink-soft); }
+  .toc-more { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; font-weight: 600; color: var(--ink); }
+  .toc-more span { transition: transform .2s var(--ease); }
+  .toc-more:hover span { transform: translateX(4px); }
+  .toc-note { margin: 0; font: italic 400 0.95rem/1.4 var(--f-display); color: var(--ink-soft); }
+  .tag-beta { background: var(--bolt); color: #1b1830; border-color: transparent; }
+  .tag-design { border-style: dashed; color: var(--ink); }
+  .tag-soon { border-color: var(--kumkum); color: var(--kumkum); }
+  @media (min-width: 768px) {
+    .toc-item { grid-template-columns: 9rem 1fr 15rem; column-gap: var(--s-6); align-items: start; }
+    .toc-body p { margin-bottom: var(--s-2); }
+    .toc-aside { padding-left: var(--s-5); border-left: 1px solid var(--line); }
+    /* the middle item steps in, like a staggered contents spread */
+    .toc-item:nth-child(2) { padding-left: var(--s-8); }
+  }
+
+  /* ---------- built in public ---------- */
+  .public { background: var(--ink); color: var(--paper); position: relative; overflow: hidden; }
+  .public .kicker { color: var(--paper); opacity: .8; }
+  .public-grid { display: grid; gap: var(--s-6); align-items: center; }
+  .manifesto { font: 500 clamp(1.6rem, 4.6vw, 2.9rem)/1.15 var(--f-display); letter-spacing: -0.015em; margin: 0; max-width: 24ch; }
+  .manifesto span { display: block; }
+  .manifesto span:nth-child(2) { padding-left: 1.2em; }
+  .manifesto span:nth-child(3) { padding-left: 2.4em; }
+  /* yellow highlight with fixed dark ink: readable whichever way --ink/--paper flip */
+  .manifesto mark { background: var(--bolt); color: #1b1830; padding: 0 .15em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .public .btn-primary { background: var(--bolt); color: #1b1830; border-color: var(--bolt); box-shadow: 4px 4px 0 var(--paper); }
+  .public .btn-primary:hover { box-shadow: 6px 6px 0 var(--paper); }
+  .public-ticker { display: flex; gap: var(--s-4); margin: 0 0 var(--s-5); padding: 0; list-style: none;
+    font: 600 0.78rem/1 var(--f-body); letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+  @media (min-width: 900px) { .public-grid { grid-template-columns: 1fr auto; } }
+
+  /* ---------- studio ---------- */
+  .studio-grid { display: grid; gap: var(--s-6); }
+  .studio-copy p:first-of-type::first-letter { float: left; font: 600 4.2em/0.8 var(--f-display); padding: .08em .1em 0 0; color: var(--bolt-ink); }
+  .studio-card { position: relative; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s-5);
+    transform: rotate(-1.2deg); }
+  .studio-card::before { content: ""; position: absolute; top: -12px; left: 50%; width: 90px; height: 24px; transform: translateX(-50%) rotate(2deg);
+    background: color-mix(in srgb, var(--bolt) 70%, transparent); }
+  .studio-card dl { margin: 0; display: grid; gap: var(--s-3); }
+  .studio-card dt { font: 600 0.72rem/1.2 var(--f-body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+  .studio-card dd { margin: 0; font: 500 1.2rem/1.3 var(--f-display); overflow-wrap: anywhere; }
+  .studio-card dd + dt { padding-top: var(--s-3); border-top: 1px dashed var(--line); }
+  @media (min-width: 900px) { .studio-grid { grid-template-columns: 1.4fr 1fr; gap: var(--s-8); align-items: center; } }
+
+  /* ---------- sign-up band ---------- */
+  .signup { background: var(--bolt); color: #1b1830; }
+  .signup-inner { display: grid; gap: var(--s-5); padding-block: var(--s-8); }
+  .signup h2 { margin: 0; max-width: 16ch; }
+  .signup p { margin: 0; color: #1b1830; }
+  .signup .btn { border-color: #1b1830; background: #1b1830; color: #ffd23f; box-shadow: 4px 4px 0 rgba(27, 24, 48, .25); }
+  .signup .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 rgba(27, 24, 48, .25); }
+  .signup :focus-visible { outline-color: #1b1830; }
+  @media (min-width: 900px) { .signup-inner { grid-template-columns: 1fr auto; align-items: end; } }
+</style>
+</head>
+<body>
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/">Planner</a>
+      <a href="/#books">Books</a>
+      <a href="/#studio">Studio</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/culler/">Photo Culler</a>
+    <a href="/planner/">Planner</a>
+    <a href="/#books">Books</a>
+    <a href="/#studio">Studio</a>
+  </nav>
+</header>
+
+<div class="flash" aria-hidden="true"></div>
+
+<main id="main">
+  <!-- 1. hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="masthead">
+        <span class="kn" lang="kn">ಮಿಂಚು</span>
+        <svg class="bolt" viewBox="0 0 64 96" aria-hidden="true">
+          <circle class="bolt-glow" cx="32" cy="48" r="30"/>
+          <path class="bolt-fill" d="M40 4 L10 54 H29 L22 92 L56 36 H36 Z"/>
+          <path class="bolt-stroke" pathLength="1" d="M40 4 L10 54 H29 L22 92 L56 36 H36 Z"/>
+        </svg>
+        <p class="masthead-gloss"><b>Kannada</b>min-chu, n.<br>lightning; also, a camera flash</p>
+      </div>
+      <div>
+        <span class="kicker">A small studio in Bengaluru</span>
+        <h1>Small tools that <em>strike fast.</em></h1>
+      </div>
+      <div class="hero-side">
+        <p class="lede">We make quick, useful apps and books for everyday life, from Bengaluru. Each one does one job well, then gets out of your way.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/culler/">See the Photo Culler</a>
+          <a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Keep%20me%20posted">Follow the build</a>
+        </div>
+        <ul class="dateline">
+          <li>Apps</li><li>Books</li><li>Made in Bengaluru</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. what we're making: a contents page -->
+  <section id="work" class="section reveal" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="contents-head">
+        <div>
+          <span class="kicker">In this issue</span>
+          <h2 id="work-title">What we're making</h2>
+        </div>
+        <p>Three things on the workbench. One you can try, two still taking shape.</p>
+      </div>
+      <ol class="toc">
+        <li class="toc-item">
+          <span class="toc-num" aria-hidden="true">01</span>
+          <div class="toc-body">
+            <h3 class="toc-title"><a href="/culler/">Photo Culler</a> <span class="tag tag-beta">Beta</span></h3>
+            <p>An offline desktop app that takes a shoot of thousands of photos down to the keepers. Your photos never leave your computer.</p>
+            <a class="toc-more" href="/culler/">Read more<span class="visually-hidden"> about the Photo Culler</span> <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <p class="toc-aside toc-note">One-time price. No subscription.</p>
+        </li>
+        <li class="toc-item">
+          <span class="toc-num" aria-hidden="true">02</span>
+          <div class="toc-body">
+            <h3 class="toc-title"><a href="/planner/">Planner</a> <span class="tag tag-design">In design</span></h3>
+            <p>One page for the whole day: work, routines, meals, fitness and money, with one score for how the day went.</p>
+            <a class="toc-more" href="/planner/">What it will do<span class="visually-hidden"> for your day</span> <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <p class="toc-aside toc-note">Name still on the drawing board.</p>
+        </li>
+        <li class="toc-item" id="books">
+          <span class="toc-num" aria-hidden="true">03</span>
+          <div class="toc-body">
+            <h3 class="toc-title">Books <span class="tag tag-soon">Coming soon</span></h3>
+            <p>Indian home-cooking ebooks, starting with a dosa book. Every recipe cooked and rewritten in our own kitchen.</p>
+          </div>
+          <p class="toc-aside toc-note">Batter is fermenting.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3. built in public -->
+  <section class="public section reveal" aria-labelledby="public-title">
+    <div class="wrap public-grid">
+      <div>
+        <span class="kicker">Built in public</span>
+        <h2 id="public-title" class="visually-hidden">Built in public</h2>
+        <p class="manifesto">
+          <span>We post what we build, every day,</span>
+          <span>on Instagram and LinkedIn.</span>
+          <span><mark>Numbers included. Good days and bad.</mark></span>
+        </p>
+      </div>
+      <div>
+        <ul class="public-ticker" aria-hidden="true"><li>Daily</li><li>Honest</li><li>Unpolished</li></ul>
+        <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Keep%20me%20posted">Follow along</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. studio -->
+  <section id="studio" class="section reveal" aria-labelledby="studio-title">
+    <div class="wrap studio-grid">
+      <div class="studio-copy">
+        <span class="kicker">The studio</span>
+        <h2 id="studio-title">Two people, one kitchen table.</h2>
+        <p>We are a two-person studio in Bengaluru, registered as Minchu Creations. We build the things we wanted and could not find, keep them small, and ship them fast.</p>
+        <p>Most of it gets made between filter coffees, usually while the afternoon rain decides whether to show up.</p>
+      </div>
+      <aside class="studio-card" aria-label="Studio facts">
+        <dl>
+          <dt>Team</dt><dd>Two people</dd>
+          <dt>Based in</dt><dd>Bengaluru, India</dd>
+          <dt>Fuel</dt><dd>Filter coffee, strong</dd>
+          <dt>Write to us</dt><dd><a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a></dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 5. sign-up band -->
+  <section class="signup reveal" aria-labelledby="signup-title">
+    <div class="wrap signup-inner">
+      <div>
+        <h2 id="signup-title">Be first to try what we make.</h2>
+        <p>One short email when something is ready. Nothing else.</p>
+      </div>
+      <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
+      <a class="btn" href="mailto:hello@minchucreations.com?subject=Early%20access">Get early access</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. A small studio in Bengaluru making quick, useful tools and books.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/">Planner</a>
+      <a href="/#books">Books</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

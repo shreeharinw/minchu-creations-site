@@ -1,0 +1,63 @@
+<!--
+  Shared page skeleton. There is no build step: copy these blocks into each page.
+  Set aria-current="page" on the current nav link. Paths are root-relative ("/assets/...").
+  shortcut: sign-ups are mailto links until the Kit form exists; then swap every
+  "mailto:hello@minchucreations.com" CTA for the Kit form embed.
+-->
+
+<!-- HEAD (inside <head>) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+
+<!-- HEADER (first thing in <body>) -->
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/">Planner</a>
+      <a href="/#books">Books</a>
+      <a href="/#studio">Studio</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/culler/">Photo Culler</a>
+    <a href="/planner/">Planner</a>
+    <a href="/#books">Books</a>
+    <a href="/#studio">Studio</a>
+  </nav>
+</header>
+
+<!-- FOOTER (last thing in <body>) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. A small studio in Bengaluru making quick, useful tools and books.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/">Planner</a>
+      <a href="/#books">Books</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+    </nav>
+  </div>
+</footer>

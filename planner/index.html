@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<title>A planner for your whole day | Minchu Creations</title>
+<meta name="description" content="A local-first daily planner in design at Minchu Creations: work, routines, fitness, meals and money on one page, rolled into one score for your day. Join the waitlist.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Minchu Creations">
+<meta property="og:title" content="A planner for your whole day">
+<meta property="og:description" content="Work, routines, fitness, meals and money on one page, with one score for your day. Your data stays on your device. In design now: join the waitlist.">
+<meta property="og:url" content="https://minchucreations.com/planner/">
+<style>
+/* page-only styles; colours come from site.css tokens so light and dark both follow the theme */
+.pl-hero { padding-block: var(--s-7) var(--s-6); }
+.pl-hero h1 { max-width: 14ch; }
+.pl-hero .tag { margin-bottom: var(--s-5); }
+.pl-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+
+/* area colours, all from tokens */
+.pl-preview, .pl-points { --c-work: var(--kumkum); --c-care: var(--leaf); --c-fit: var(--bolt-ink);
+  --c-meal: color-mix(in srgb, var(--kumkum) 55%, var(--bolt-ink)); --c-money: var(--ink-soft); }
+
+/* design preview: a framed, non-interactive picture of the Today screen */
+.pl-figure { margin: 0; }
+.pl-figure figcaption { display: flex; align-items: center; gap: var(--s-2); margin-bottom: var(--s-3); }
+.pl-figure figcaption .tag { white-space: nowrap; }
+.pl-preview { background: var(--paper-2); border: 1px solid var(--line); border-radius: calc(var(--radius) + 6px);
+  box-shadow: var(--shadow); padding: var(--s-3); display: grid; gap: var(--s-3); font-size: 0.95rem; }
+.pl-preview .card { padding: var(--s-4); box-shadow: none; }
+.pl-preview h3 { font-size: 1.15rem; margin: 0; }
+.pl-small { font-size: 0.82rem; color: var(--ink-soft); }
+.pl-today { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-2); padding: var(--s-1) var(--s-2) 0; }
+.pl-today b { font: 600 1.6rem/1 var(--f-display); }
+
+@property --score { syntax: "<number>"; inherits: true; initial-value: 0; }
+.pl-score { display: flex; align-items: center; gap: var(--s-4); flex-wrap: wrap; }
+.pl-ring { --score: 65; --s: 112px; width: var(--s); height: var(--s); flex: none; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(closest-side, var(--card) 78%, transparent 79%),
+    conic-gradient(var(--kumkum) calc(var(--score) * 1%), var(--paper-2) 0);
+  transition: --score 1.6s var(--ease) .3s; }
+.pl-ring b { font: 600 1.8rem/1 var(--f-display); }
+.pl-ring b small { font-size: 0.55em; }
+
+.pl-areas { display: grid; gap: var(--s-3); margin-top: var(--s-4); }
+.pl-area { display: grid; grid-template-columns: 1fr auto; gap: var(--s-1) var(--s-2); align-items: center; }
+.pl-area span:first-child { display: inline-flex; align-items: center; gap: var(--s-2); font-weight: 500; }
+.pl-area span:first-child::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+.pl-bar { grid-column: 1 / -1; height: 7px; border-radius: 4px; background: var(--paper-2); overflow: hidden; }
+.pl-bar i { display: block; height: 100%; width: var(--v); background: var(--c); border-radius: inherit;
+  transform-origin: left; transition: transform 1.2s var(--ease) .5s; }
+
+.pl-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--s-1); }
+.pl-day { text-align: center; padding: var(--s-2) 0; border-radius: 10px; border: 1px solid var(--line); background: var(--card); font-size: 0.78rem; }
+.pl-day b { display: block; font: 600 0.95rem/1.3 var(--f-display); }
+.pl-day[data-now] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.pl-list { list-style: none; margin: var(--s-2) 0 0; padding: 0; }
+.pl-list li { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2) 0; border-top: 1px solid var(--line); }
+.pl-list li:first-child { border-top: 0; }
+.pl-list time { flex: none; width: 3.2rem; font-size: 0.8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.pl-tick { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--ink-soft); }
+.pl-list .done .pl-tick { background: var(--c, var(--leaf)); border-color: var(--c, var(--leaf)); box-shadow: inset 0 0 0 3px var(--card); }
+.pl-list .done span:last-child { color: var(--ink-soft); text-decoration: line-through; }
+.pl-rule { font: 500 1.05rem/1.4 var(--f-display); margin: var(--s-2) 0 0; }
+
+/* fill the ring and bars once the preview scrolls in; without motion they just sit at their final values */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal:not(.in) .pl-ring { --score: 0; }
+  .reveal:not(.in) .pl-bar i { transform: scaleX(0); }
+}
+
+/* explainer */
+.pl-points { list-style: none; padding: 0; margin: var(--s-6) 0 0; display: grid; gap: var(--s-4); }
+.pl-points li { margin: 0; }
+.pl-points h3 { margin-bottom: var(--s-2); }
+.pl-points p { margin: 0; color: var(--ink-soft); }
+.pl-formula { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-top: var(--s-5); font-weight: 600; }
+.pl-formula span { padding: 0.35em 0.8em; border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
+.pl-formula strong { padding: 0.35em 0.9em; border-radius: 999px; background: var(--bolt); color: #1b1830; }
+
+/* help us choose */
+.pl-choose { list-style: none; padding: 0; margin: var(--s-5) 0 0; display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.pl-choose .btn { min-width: 8.5rem; }
+
+/* closing CTA band */
+.pl-band { background: var(--ink); color: var(--paper); }
+.pl-band .lede { color: color-mix(in srgb, var(--paper) 78%, transparent); }
+.pl-band .btn-primary { background: var(--bolt); color: #1b1830; border-color: var(--bolt); box-shadow: 4px 4px 0 var(--kumkum); }
+.pl-band .btn-primary:hover { box-shadow: 6px 6px 0 var(--kumkum); }
+
+@media (min-width: 640px) {
+  .pl-preview { padding: var(--s-4); }
+  .pl-points { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5); }
+}
+@media (min-width: 960px) {
+  .pl-hero { padding-block: var(--s-9) var(--s-7); }
+  .pl-preview { grid-template-columns: 1.1fr 1fr; padding: var(--s-5); gap: var(--s-4); }
+  .pl-today { grid-column: 1 / -1; }
+  .pl-col { display: grid; gap: var(--s-4); align-content: start; }
+  .pl-ring { --s: 132px; }
+  .pl-points { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/" aria-current="page">Planner</a>
+      <a href="/#books">Books</a>
+      <a href="/#studio">Studio</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/culler/">Photo Culler</a>
+    <a href="/planner/" aria-current="page">Planner</a>
+    <a href="/#books">Books</a>
+    <a href="/#studio">Studio</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="pl-hero reveal" aria-labelledby="hero-title">
+    <div class="wrap">
+      <span class="tag">In design</span>
+      <h1 id="hero-title">Your day lives in five apps. It should live on one page.</h1>
+      <p class="lede">Tasks in one app, habits in another, workouts, meals and money somewhere else again. We are designing a planner that holds the whole day on one screen and tells you, in one number, how it is going.</p>
+      <div class="pl-actions">
+        <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Planner%20waitlist&amp;body=The%20hardest%20part%20of%20my%20day%20to%20keep%20track%20of%20is%3A%20">Join the waitlist</a>
+        <a class="btn btn-ghost" href="#preview">See the design</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="preview" class="section reveal" aria-labelledby="preview-title" style="padding-top: var(--s-6);">
+    <div class="wrap">
+      <h2 id="preview-title" class="visually-hidden">What the Today screen looks like</h2>
+      <figure class="pl-figure">
+        <figcaption><span class="tag tag-live">Design preview</span><span class="pl-small">Sample day, made up. Not the finished app.</span></figcaption>
+        <p class="visually-hidden">A picture of the planned Today screen: a day score of 65 percent, 13 of 20 things done, with progress bars for work, routines, fitness, meals and money, a week strip, today's schedule and one personal rule.</p>
+        <div class="pl-preview" aria-hidden="true">
+          <div class="pl-today"><b>Monday</b><span class="pl-small">Today</span></div>
+
+          <div class="pl-col">
+            <div class="card">
+              <div class="pl-score">
+                <div class="pl-ring"><b>65<small>%</small></b></div>
+                <div>
+                  <h3>13 of 20 done</h3>
+                  <div class="pl-small">7 left. Next up: read 20 pages.</div>
+                </div>
+              </div>
+              <div class="pl-areas">
+                <div class="pl-area" style="--c: var(--c-work)"><span>Work</span><span class="pl-small">3 of 5</span><div class="pl-bar"><i style="--v: 60%"></i></div></div>
+                <div class="pl-area" style="--c: var(--c-care)"><span>Routines</span><span class="pl-small">4 of 5</span><div class="pl-bar"><i style="--v: 80%"></i></div></div>
+                <div class="pl-area" style="--c: var(--c-fit)"><span>Fitness</span><span class="pl-small">2 of 3</span><div class="pl-bar"><i style="--v: 67%"></i></div></div>
+                <div class="pl-area" style="--c: var(--c-meal)"><span>Meals</span><span class="pl-small">2 of 3</span><div class="pl-bar"><i style="--v: 67%"></i></div></div>
+                <div class="pl-area" style="--c: var(--c-money)"><span>Money</span><span class="pl-small">2 of 4</span><div class="pl-bar"><i style="--v: 50%"></i></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pl-col">
+            <div class="pl-week">
+              <div class="pl-day" data-now>Mon<b>65</b></div>
+              <div class="pl-day">Tue<b>–</b></div>
+              <div class="pl-day">Wed<b>–</b></div>
+              <div class="pl-day">Thu<b>–</b></div>
+              <div class="pl-day">Fri<b>–</b></div>
+              <div class="pl-day">Sat<b>–</b></div>
+              <div class="pl-day">Sun<b>–</b></div>
+            </div>
+            <div class="card">
+              <h3>Schedule</h3>
+              <ul class="pl-list">
+                <li class="done" style="--c: var(--c-fit)"><span class="pl-tick"></span><time>7:00</time><span>Morning walk</span></li>
+                <li class="done" style="--c: var(--c-work)"><span class="pl-tick"></span><time>9:30</time><span>Reply to emails</span></li>
+                <li class="done" style="--c: var(--c-meal)"><span class="pl-tick"></span><time>1:00</time><span>Dal and rice</span></li>
+                <li style="--c: var(--c-money)"><span class="pl-tick"></span><time>6:00</time><span>Note today's spends</span></li>
+                <li style="--c: var(--c-care)"><span class="pl-tick"></span><time>9:30</time><span>Read 20 pages</span></li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="pl-small">Rule for today</span>
+              <p class="pl-rule">The phone sleeps outside the bedroom.</p>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section reveal" aria-labelledby="score-title">
+    <div class="wrap">
+      <span class="kicker">How it works</span>
+      <h2 id="score-title">One score for your whole day</h2>
+      <p class="lede">Everything in the planner is a tickable item: a meeting, a skincare step, a workout, a meal, a bill. Each tick feeds one number, so a glance tells you whether today is going to plan or just going.</p>
+      <p class="pl-formula" aria-label="Work, routines, fitness, meals and money add up to one day score"><span>Work</span><span>Routines</span><span>Fitness</span><span>Meals</span><span>Money</span><strong>= 65%</strong></p>
+      <ul class="pl-points">
+        <li><h3>Stays on your device</h3><p>Your day is saved on your own computer, not on our servers. We never see it.</p></li>
+        <li><h3>No account</h3><p>Open it and start. No sign-up, no password to forget.</p></li>
+        <li><h3>All in one place</h3><p>Work, routines, fitness, meals, money, notes and your own rules, side by side.</p></li>
+        <li><h3>Works offline</h3><p>No signal on the metro? The planner does not mind. Web first, then a desktop app.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section reveal" aria-labelledby="choose-title">
+    <div class="wrap">
+      <span class="kicker">Help us choose</span>
+      <h2 id="choose-title">Which part of your day is hardest to keep track of?</h2>
+      <p>We are deciding which part to build first. Tap one and it opens an email with your answer filled in. Send it and you are on the waitlist too.</p>
+      <ul class="pl-choose">
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Work">Work</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Routines">Routines</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Meals">Meals</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Fitness">Fitness</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Money">Money</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section pl-band reveal" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Be first to plan a whole day on one page.</h2>
+      <p class="lede">Join the waitlist and we will write when there is something to try. No spam, just a flash of news when it is ready.</p>
+      <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
+      <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Planner%20waitlist&amp;body=The%20hardest%20part%20of%20my%20day%20to%20keep%20track%20of%20is%3A%20">Join the waitlist</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. A small studio in Bengaluru making quick, useful tools and books.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/" aria-current="page">Planner</a>
+      <a href="/#books">Books</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
