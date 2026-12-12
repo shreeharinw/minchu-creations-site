@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#1b1830"/>
+  <path transform="translate(90 115) scale(6.25)" d="M36 8 L16 36 H30 L26 56 L48 26 H34 Z" fill="#ffd23f"/>
+  <text x="440" y="290" font-family="Georgia, serif" font-size="70" font-weight="700" fill="#f5efe3">Minchu Creations</text>
+  <text x="440" y="370" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#b5adc4">Small tools that strike fast.</text>
+  <text x="440" y="430" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#ffd23f">minchucreations.com</text>
+</svg>
