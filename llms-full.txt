@@ -1,0 +1,199 @@
+# Minchu Creations
+
+> Minchu Creations is a newly married couple in Bengaluru, India, building tools, apps and e-books for couples who are about to marry or just married. Tools for newlyweds, built by newlyweds. Little sparks for life together.
+
+Website: https://minchucreations.com/
+Contact: hello@minchucreations.com
+Instagram: https://www.instagram.com/minchucreations/
+Last updated: 13 December 2026
+
+## Our story
+
+### The name
+
+*Minchu* (ಮಿಂಚು) is Kannada for lightning: a flash of light, a spark. A good idea feels like that. So does a small fix that suddenly makes a busy day easier. The logo puts a gold bolt through the M. The ring around the mark is two lives moving in one orbit.
+
+### Who we are
+
+Minchu Creations is run by a newly married couple.
+
+When we got married, we found out how much a shared life asks of two people. Two calendars, two sets of bills, groceries, meals, families, festivals, trips, thousands of photos, and a to-do list spread across five apps and three notebooks. Nobody really prepares you for running a home together. Most tools are built for one person at work, not for two people building a life.
+
+So we started building what we needed. Then we talked to our friends who had just got married or were about to, and they had the same problems. Their solutions were just as scattered.
+
+That is why Minchu Creations exists.
+
+### What we do
+
+We build tools, apps, e-books and other digital products that make everyday married life simpler, calmer and more organised.
+
+Each product starts with a problem we have had ourselves:
+
+- **Dayframe**, a planner. Our tasks, schedule, meals, money and notes lived in too many places. Dayframe puts the whole day in one frame.
+- **Photo culler.** Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
+- **E-books and guides.** These cover what we learned the hard way, written so the next couple doesn't have to.
+
+### Who it is for
+
+Couples of our age who are about to get married or have just got married. We mean people setting up a home, merging routines and learning to plan as two, often while both partners work full-time.
+
+### Our promise
+
+> Solutions we built for our own life, shared with couples like us.
+
+- **Real problems only.** If we haven't faced it, or couples we know haven't, we don't build it.
+- **Simple first.** Every product should save time from the first day, without a manual.
+- **Made for two.** We design for shared lives, not just for one person's productivity.
+- **Honest and private.** Your life's data belongs to you.
+
+### Values
+
+| Value | What it means in practice |
+|---|---|
+| Lived experience | Every product starts from a problem we or our friends really had. |
+| Simplicity | Fewer features, done well. Calm beats clever. |
+| Togetherness | Built for partners who plan, decide and share together. |
+| Spark | Small, bright ideas that make a big difference to daily life. |
+| Trust | Clear pricing, no dark patterns, respect for privacy. |
+
+## Photo Culler (beta)
+
+URL: https://minchucreations.com/culler/
+
+Photo Culler is an offline desktop app for Mac and Windows that sorts thousands of wedding, honeymoon and trip photos. It checks every photo for blur and bad exposure, stacks near-identical shots together, and lets you keep or reject from the keyboard. Your photos never leave your computer.
+
+We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. It is for couples first, and for wedding and event photographers too.
+
+How it works:
+
+1. Point it at a folder. It finds every photo inside, subfolders included. Your originals stay where they are.
+2. It checks and groups: thumbnails, blur and exposure checks, and near-identical shots stacked into groups, so you choose once per moment.
+3. You pick, fast: arrow keys to move, P to keep, X to reject, 0 to 5 to rate. Full-size view and side-by-side compare.
+4. Check the rejects. A reject is only a label; nothing is moved or deleted, and you can restore anything.
+5. Export the keepers. You see the count, size and destination first. Export copies by default; moving asks you to confirm.
+
+Works today: scan a folder and its subfolders; thumbnails, blur and exposure checks; similar shots grouped; keep, reject, star ratings and colour labels from the keyboard; full-size viewer and side-by-side compare; rejected view with restore and undo; export with a preview first, copy or move.
+
+Coming: signed installers for Mac and Windows; licence keys and checkout; automatic updates; faster processing with live progress; RAW files.
+
+Pricing (https://minchucreations.com/culler/pricing/): free while in beta. After that, a one-time purchase, not a subscription. The price is not set yet.
+
+### Photo Culler FAQ
+
+#### How do I sort thousands of wedding photos quickly?
+
+Put them all in one folder (subfolders are fine) and open it in Photo Culler. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.
+
+#### What is the best way to remove duplicate and blurry photos?
+
+Let software do the first pass and keep the final say yourself. Photo Culler flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.
+
+#### Does Photo Culler upload my photos?
+
+No. Photo Culler is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.
+
+#### Is it free?
+
+Yes, while it is in beta. After that it will be a one-time price, not a subscription. The price is not set yet. See pricing.
+
+#### Mac or Windows?
+
+Both. It's a desktop app for Mac and Windows. Beta builds are not signed yet, so your computer asks you to confirm before opening them. There are no phone apps.
+
+#### Does it delete anything?
+
+No. A reject is only a label, and your originals are never changed. Export copies your keepers by default; moving them instead asks you to confirm first.
+
+#### Which file types does it read?
+
+JPEG and PNG for now. iPhone HEIC photos and RAW files aren't supported in the beta yet; both are on the list.
+
+#### When can I buy it?
+
+Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first, including about founding licences.
+
+#### Does it edit photos?
+
+Barely. It's built for choosing, not editing. There are a few basic adjustments (exposure, contrast, colour), applied to the exported copy, but your real edit still belongs in the editor you already use. Your originals are never changed.
+
+### Photo Culler pricing FAQ
+
+#### Is it a subscription?
+
+No. Photo Culler will be a one-time purchase. Pay once and it's yours.
+
+#### How much will it cost?
+
+We haven't set the price yet. It will be published on this page before checkout opens.
+
+#### Can I buy it today?
+
+Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first.
+
+#### What about refunds?
+
+Nothing is for sale yet. The refund terms will be published here and in the terms before checkout opens.
+
+## Dayframe (in design)
+
+URL: https://minchucreations.com/planner/
+
+Dayframe is a daily planner for newly married couples, in design now. It puts the whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is saved on your own device, needs no account and works offline. The web version comes first, then a desktop app. There is no release date or price yet; join the waitlist by emailing hello@minchucreations.com.
+
+### Dayframe FAQ
+
+#### What is Dayframe?
+
+Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in design now.
+
+#### Is there a planner app for newly married couples?
+
+That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in design, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works.
+
+#### Is it free?
+
+We have not decided on pricing yet. When we do, the waitlist hears first, and the price will be clear, with no tricks.
+
+#### Where is my data stored?
+
+On your own device, not on our servers. There is no account, so we never see your day.
+
+#### When can we use it?
+
+Not yet. Dayframe is in design. The web version comes first, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try.
+
+#### Does it work offline?
+
+That's the plan. Dayframe is being built to save your day on your own device, so it will work without a connection.
+
+## E-books and guides (coming soon)
+
+URL: https://minchucreations.com/#books
+
+What we learned the hard way, written so the next couple doesn't have to. The first one in the works is an Indian home-cooking book, starting with dosa, for a new shared kitchen.
+
+## Questions couples ask us
+
+#### What is Minchu Creations?
+
+Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in design; Photo Culler, an offline photo-sorting app in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
+
+#### Who makes it?
+
+The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram and LinkedIn, and you can write to us at hello@minchucreations.com. Read our story.
+
+#### Is there a planner for newly married couples?
+
+That is what we are building with Dayframe. Our tasks, schedule, meals, money and notes lived in too many places, and most planners are made for one person at work. Dayframe puts the whole day in one frame, for two people running a home. It is in design now, so join the waitlist and tell us what you need.
+
+#### How do we sort thousands of wedding photos?
+
+We came back from our wedding with thousands of photos, so we built Photo Culler. It checks every photo for blur and bad exposure, stacks near-identical shots together, and lets you keep or reject from the keyboard. It is a desktop app for Mac and Windows, free while in beta, then a one-time price.
+
+#### Do our photos or data leave our device?
+
+No. Photo Culler works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our privacy page.
+
+## Privacy, in short
+
+This website has no accounts, no adverts, no analytics and no tracking cookies. We only learn who you are if you email us. Photo Culler works on your own computer and we never receive your photos. Full policy: https://minchucreations.com/privacy/

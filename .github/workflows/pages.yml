@@ -1,0 +1,36 @@
+# Deploys the site to GitHub Pages. main is production: every merge to main goes live.
+# Releases are tags on main (vX.Y.Z) with a GitHub Release; see README "Release process".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package site (drop repo-only files)
+        run: |
+          mkdir _site
+          rsync -a --exclude '.git*' --exclude '.github' --exclude 'README.md' --exclude '_partials.html' --exclude '/brand' --exclude '/_site' ./ _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

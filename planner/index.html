@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<title>A planner for your whole day | Minchu Creations</title>
-<meta name="description" content="A local-first daily planner in design at Minchu Creations: work, routines, fitness, meals and money on one page, rolled into one score for your day. Join the waitlist.">
+<title>Dayframe: a daily planner for newly married couples</title>
+<meta name="description" content="Dayframe is a daily planner for newly married couples: work, meals, money and notes on one page, with one day score. In design; join the waitlist.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Minchu Creations">
-<meta property="og:title" content="A planner for your whole day">
-<meta property="og:description" content="Work, routines, fitness, meals and money on one page, with one score for your day. Your data stays on your device. In design now: join the waitlist.">
+<meta property="og:title" content="Dayframe: the whole day in one frame">
+<meta property="og:description" content="A planner from a newly married couple, for couples like us. Work, meals, money and notes on one page with one day score. Stays on your device. In design: join the waitlist.">
 <meta property="og:url" content="https://minchucreations.com/planner/">
-<meta property="og:image" content="https://minchucreations.com/assets/og.png">
+<meta property="og:image" content="https://minchucreations.com/og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://minchucreations.com/planner/">
 <style>
@@ -111,17 +112,111 @@
   .pl-points { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://minchucreations.com/planner/#app",
+   "name": "Dayframe",
+   "url": "https://minchucreations.com/planner/",
+   "applicationCategory": "LifestyleApplication",
+   "description": "A daily planner for newly married couples, in design: work, routines, fitness, meals, money, notes and your own rules on one page, with one score for the day. Saved on your own device, no account, works offline.",
+   "creativeWorkStatus": "In design",
+   "publisher": {
+    "@id": "https://minchucreations.com/#org"
+   },
+   "author": {
+    "@id": "https://minchucreations.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://minchucreations.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Dayframe",
+     "item": "https://minchucreations.com/planner/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://minchucreations.com/planner/#faq",
+   "url": "https://minchucreations.com/planner/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Dayframe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in design now."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a planner app for newly married couples?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in design, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We have not decided on pricing yet. When we do, the waitlist hears first, and the price will be clear, with no tricks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is my data stored?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On your own device, not on our servers. There is no account, so we never see your day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When can we use it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. Dayframe is in design. The web version comes first, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That's the plan. Dayframe is being built to save your day on your own device, so it will work without a connection."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="visually-hidden" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+    <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
     <nav class="nav" aria-label="Main">
       <a href="/culler/">Photo Culler</a>
-      <a href="/planner/" aria-current="page">Planner</a>
+      <a href="/planner/" aria-current="page">Dayframe</a>
       <a href="/#books">Books</a>
-      <a href="/#studio">Studio</a>
+      <a href="/about/">About</a>
     </nav>
     <div class="header-actions">
       <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
@@ -134,9 +229,9 @@
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
     <a href="/culler/">Photo Culler</a>
-    <a href="/planner/" aria-current="page">Planner</a>
+    <a href="/planner/" aria-current="page">Dayframe</a>
     <a href="/#books">Books</a>
-    <a href="/#studio">Studio</a>
+    <a href="/about/">About</a>
   </nav>
 </header>
 
@@ -144,21 +239,36 @@
   <section class="pl-hero reveal" aria-labelledby="hero-title">
     <div class="wrap">
       <span class="tag">In design</span>
-      <h1 id="hero-title">Your day lives in five apps. It should live on one page.</h1>
-      <p class="lede">Tasks in one app, habits in another, workouts, meals and money somewhere else again. We are designing a planner that holds the whole day on one screen and tells you, in one number, how it is going.</p>
+      <h1 id="hero-title">Dayframe puts the whole day in one frame.</h1>
+      <p class="lede">We are a newly married couple in Bengaluru. Our tasks, schedule, meals, money and notes lived in five apps and three notebooks. Dayframe is the daily planner for couples that we are designing to fix that: one page for the whole day, and one score that tells you how it is going.</p>
       <div class="pl-actions">
-        <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Planner%20waitlist&amp;body=The%20hardest%20part%20of%20my%20day%20to%20keep%20track%20of%20is%3A%20">Join the waitlist</a>
+        <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Dayframe%20waitlist&amp;body=The%20hardest%20part%20of%20our%20day%20to%20keep%20track%20of%20is%3A%20">Join the waitlist</a>
         <a class="btn btn-ghost" href="#preview">See the design</a>
       </div>
     </div>
   </section>
 
-  <section id="preview" class="section reveal" aria-labelledby="preview-title" style="padding-top: var(--s-6);">
+  <hr class="rule">
+
+  <section class="section reveal" aria-labelledby="problem-title">
     <div class="wrap">
-      <h2 id="preview-title" class="visually-hidden">What the Today screen looks like</h2>
+      <span class="kicker">Why we are building it</span>
+      <h2 id="problem-title">Two schedules, one home, and a day spread across five apps</h2>
+      <p class="lede">When we got married, we found out how much a shared life asks of two people. Two work calendars, one home, bills, groceries, meals, families, festivals, trips.</p>
+      <p>Our to-do list lived in one app, our plans in another, what to cook in a chat, what we spent in a spreadsheet, and the rest in three notebooks. Every evening began with the same question: what did we forget today?</p>
+      <p>Then our friends who had just married, or were about to, told us the same story. Their fixes were just as scattered. The tools are good at what they do, but they are built for one person at work, not for two people building a life.</p>
+      <p class="pl-formula" aria-label="Tasks, schedule, meals, money and notes, all in one frame"><span>Tasks</span><span>Schedule</span><span>Meals</span><span>Money</span><span>Notes</span><strong>= one frame</strong></p>
+    </div>
+  </section>
+
+  <section id="preview" class="section reveal" aria-labelledby="preview-title" style="padding-top: 0;">
+    <div class="wrap">
+      <span class="kicker">What we are making</span>
+      <h2 id="preview-title">One page for the whole day</h2>
+      <p class="lede">Dayframe's Today screen holds everything on one page: work, routines, fitness, meals, money, notes and your own rules. Here is the design so far.</p>
       <figure class="pl-figure">
         <figcaption><span class="tag tag-live">Design preview</span><span class="pl-small">Sample day, made up. Not the finished app.</span></figcaption>
-        <p class="visually-hidden">A picture of the planned Today screen: a day score of 65 percent, 13 of 20 things done, with progress bars for work, routines, fitness, meals and money, a week strip, today's schedule and one personal rule.</p>
+        <p class="visually-hidden">A picture of the planned Dayframe Today screen: a day score of 65 percent, 13 of 20 things done, with progress bars for work, routines, fitness, meals and money, a week strip, today's schedule and one personal rule.</p>
         <div class="pl-preview" aria-hidden="true">
           <div class="pl-today"><b>Monday</b><span class="pl-small">Today</span></div>
 
@@ -217,13 +327,29 @@
     <div class="wrap">
       <span class="kicker">How it works</span>
       <h2 id="score-title">One score for your whole day</h2>
-      <p class="lede">Everything in the planner is a tickable item: a meeting, a skincare step, a workout, a meal, a bill. Each tick feeds one number, so a glance tells you whether today is going to plan or just going.</p>
+      <p class="lede">Everything in Dayframe is a tickable item: a meeting, a skincare step, a workout, a meal, a bill. Each tick feeds one number, so a glance tells you whether today is going to plan or just going.</p>
       <p class="pl-formula" aria-label="Work, routines, fitness, meals and money add up to one day score"><span>Work</span><span>Routines</span><span>Fitness</span><span>Meals</span><span>Money</span><strong>= 65%</strong></p>
       <ul class="pl-points">
-        <li><h3>Stays on your device</h3><p>Your day is saved on your own computer, not on our servers. We never see it.</p></li>
+        <li><h3>Stays on your device</h3><p>Your day is saved on your own device, not on our servers. We never see it.</p></li>
         <li><h3>No account</h3><p>Open it and start. No sign-up, no password to forget.</p></li>
         <li><h3>All in one place</h3><p>Work, routines, fitness, meals, money, notes and your own rules, side by side.</p></li>
-        <li><h3>Works offline</h3><p>No signal on the metro? The planner does not mind. Web first, then a desktop app.</p></li>
+        <li><h3>Works offline</h3><p>No signal on the metro? Dayframe does not mind. Web first, then a desktop app.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section reveal" aria-labelledby="who-title">
+    <div class="wrap">
+      <span class="kicker">Who it's for</span>
+      <h2 id="who-title">Couples about to marry, or just married</h2>
+      <p class="lede">People like us: setting up a home, merging routines and learning to plan as two, often while both of us work full-time.</p>
+      <ul class="pl-points">
+        <li><h3>Two full-time jobs</h3><p>Office hours, commutes and calls, with a home to run around them.</p></li>
+        <li><h3>One new home</h3><p>Groceries, bills, meals and the small jobs that never make it onto a work calendar.</p></li>
+        <li><h3>Two families</h3><p>Visits, festivals, birthdays and trips, on top of an ordinary week.</p></li>
+        <li><h3>Planning as two</h3><p>This is the reason we are building Dayframe. Tell us what you need on the waitlist and it shapes what we make.</p></li>
       </ul>
     </div>
   </section>
@@ -236,21 +362,57 @@
       <h2 id="choose-title">Which part of your day is hardest to keep track of?</h2>
       <p>We are deciding which part to build first. Tap one and it opens an email with your answer filled in. Send it and you are on the waitlist too.</p>
       <ul class="pl-choose">
-        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Work">Work</a></li>
-        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Routines">Routines</a></li>
-        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Meals">Meals</a></li>
-        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Fitness">Fitness</a></li>
-        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Planner%3A%20Money">Money</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Dayframe%3A%20Work">Work</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Dayframe%3A%20Routines">Routines</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Dayframe%3A%20Meals">Meals</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Dayframe%3A%20Fitness">Fitness</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Dayframe%3A%20Money">Money</a></li>
+        <li><a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Dayframe%3A%20Planning%20as%20a%20couple&amp;body=As%20a%20couple%2C%20we%20would%20want%20Dayframe%20to%3A%20">Planning as a couple</a></li>
       </ul>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section reveal" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="kicker">Questions</span>
+      <h2 id="faq-title">What couples ask us about Dayframe</h2>
+      <div class="faq">
+        <details>
+          <summary>What is Dayframe?</summary>
+          <p>Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in design now.</p>
+        </details>
+        <details>
+          <summary>Is there a planner app for newly married couples?</summary>
+          <p>That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in design, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works.</p>
+        </details>
+        <details>
+          <summary>Is it free?</summary>
+          <p>We have not decided on pricing yet. When we do, the waitlist hears first, and the price will be clear, with no tricks.</p>
+        </details>
+        <details>
+          <summary>Where is my data stored?</summary>
+          <p>On your own device, not on our servers. There is no account, so we never see your day.</p>
+        </details>
+        <details>
+          <summary>When can we use it?</summary>
+          <p>Not yet. Dayframe is in design. The web version comes first, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try.</p>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <p>That's the plan. Dayframe is being built to save your day on your own device, so it will work without a connection.</p>
+        </details>
+      </div>
     </div>
   </section>
 
   <section class="section pl-band reveal" aria-labelledby="cta-title">
     <div class="wrap">
-      <h2 id="cta-title">Be first to plan a whole day on one page.</h2>
-      <p class="lede">Join the waitlist and we will write when there is something to try. No spam, just a flash of news when it is ready.</p>
+      <h2 id="cta-title">Be first to see the whole day in one frame.</h2>
+      <p class="lede">Join the Dayframe waitlist and we will write when there is something to try. No spam, just a flash of news when it is ready.</p>
       <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
-      <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Planner%20waitlist&amp;body=The%20hardest%20part%20of%20my%20day%20to%20keep%20track%20of%20is%3A%20">Join the waitlist</a>
+      <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Dayframe%20waitlist&amp;body=The%20hardest%20part%20of%20our%20day%20to%20keep%20track%20of%20is%3A%20">Join the waitlist</a>
     </div>
   </section>
 </main>
@@ -258,17 +420,21 @@
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
-      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. A small studio in Bengaluru making quick, useful tools and books.</p>
+      <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. We are a newly married couple in Bengaluru, building tools, apps and e-books for couples who are about to marry or just married. Little sparks for life together.</p>
     </div>
     <nav aria-label="Products">
       <a href="/culler/">Photo Culler</a>
-      <a href="/planner/" aria-current="page">Planner</a>
+      <a href="/culler/pricing/">Pricing</a>
+      <a href="/planner/" aria-current="page">Dayframe</a>
       <a href="/#books">Books</a>
+      <a href="/about/">About</a>
     </nav>
     <nav aria-label="Contact">
       <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
       <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
     </nav>
   </div>
 </footer>

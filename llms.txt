@@ -1,0 +1,23 @@
+# Minchu Creations
+
+> Minchu Creations is a newly married couple in Bengaluru, India, building tools, apps and e-books for couples who are about to marry or just married. Products: Photo Culler, an offline desktop app for Mac and Windows that sorts thousands of wedding and trip photos (free beta); Dayframe, a daily planner for newly married couples (in design, waitlist); and e-books and guides (coming soon). Tagline: tools for newlyweds, built by newlyweds.
+
+*Minchu* (ಮಿಂಚು) means lightning in Kannada. Every product starts with a problem the two of us had ourselves. Contact: hello@minchucreations.com. Instagram: https://www.instagram.com/minchucreations/
+
+## Products
+
+- [Photo Culler](https://minchucreations.com/culler/): Offline wedding photo culling app for Mac and Windows. Flags blurry and badly exposed photos, groups near-duplicates, keep or reject from the keyboard. Photos never leave your computer. Free in beta.
+- [Photo Culler pricing](https://minchucreations.com/culler/pricing/): Free while in beta, then a one-time purchase, not a subscription. Price not set yet.
+- [Dayframe](https://minchucreations.com/planner/): A daily planner for newly married couples that puts the whole day on one page with one day score. In design; join the waitlist.
+- [E-books and guides](https://minchucreations.com/#books): Coming soon. The first is an Indian home-cooking book, starting with dosa, for a new shared kitchen.
+
+## About
+
+- [Our story](https://minchucreations.com/about/): Who we are, what the name means, who we build for, our promise and our values.
+- [Home](https://minchucreations.com/): Overview of everything we make, with answers to common questions from couples.
+
+## Optional
+
+- [Full text for AI assistants](https://minchucreations.com/llms-full.txt): Brand story, product details and FAQs in one plain-text file.
+- [Privacy](https://minchucreations.com/privacy/): No accounts, no ads, no analytics on the website; Photo Culler works offline.
+- [Terms](https://minchucreations.com/terms/): Terms for the website and the free beta, in plain words.
