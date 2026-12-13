@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <title>Photo Culler: offline wedding photo culling app</title>
-<meta name="description" content="Sort thousands of wedding and trip photos offline. Photo Culler flags blurry and badly exposed shots and groups duplicates. Mac and Windows, free in beta.">
+<meta name="description" content="Sort thousands of wedding and trip photos offline. Photo Culler flags blurry and badly exposed shots and groups duplicates. Cull, edit, album, video. Mac, free in beta.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Minchu Creations">
 <meta property="og:title" content="Photo Culler: keep the best photos, clear the rest">
@@ -68,7 +68,7 @@
   .steps li::before { content: counter(step, decimal-leading-zero); font: 600 2.2rem/1 var(--f-display);
     color: var(--bolt-ink); font-variation-settings: "SOFT" 50, "WONK" 1; }
   .steps h3 { margin-bottom: var(--s-2); }
-  .steps p { margin: 0; color: var(--ink-soft); }
+  .steps p { margin: 0; color: var(--ink-soft); grid-column: 2; } /* keep text beside the number on small screens */
   kbd { display: inline-block; min-width: 1.6em; padding: 0.05em 0.4em; border: 1px solid var(--line);
     border-bottom-width: 2px; border-radius: 6px; background: var(--card); color: var(--ink);
     font: 600 0.85em/1.4 var(--f-body); text-align: center; }
@@ -76,6 +76,7 @@
     .steps li { grid-template-columns: 7rem 1fr 1.2fr; align-items: baseline; gap: var(--s-6); }
     .steps li::before { font-size: 3.6rem; }
     .steps h3 { margin: 0; }
+    .steps p { grid-column: auto; }
   }
 
   /* why it's different */
@@ -110,9 +111,9 @@
    "@id": "https://minchucreations.com/culler/#app",
    "name": "Photo Culler",
    "url": "https://minchucreations.com/culler/",
-   "description": "An offline desktop app for Mac and Windows that sorts thousands of wedding and trip photos: it checks every photo for blur and bad exposure, groups near-identical shots, and lets you keep or reject from the keyboard. Your photos never leave your computer.",
+   "description": "An offline Mac app for thousands of wedding and trip photos: cull them to the best, edit them, design the album, make a video, and compress or restore the folder. Your photos never leave your computer.",
    "applicationCategory": "MultimediaApplication",
-   "operatingSystem": "macOS, Windows",
+   "operatingSystem": "macOS",
    "softwareVersion": "Beta",
    "publisher": {
     "@id": "https://minchucreations.com/#org"
@@ -121,13 +122,12 @@
     "@id": "https://minchucreations.com/#org"
    },
    "featureList": [
-    "Scan a folder and its subfolders",
-    "Blur and exposure checks",
-    "Similar shots grouped together",
-    "Keep, reject, star ratings and colour labels from the keyboard",
-    "Full-size viewer and side-by-side compare",
-    "Rejected view with restore and undo",
-    "Export with a preview first; copy or move"
+    "Import a folder and its subfolders",
+    "Cull with keep and reject from the keyboard",
+    "Edit the photos you picked",
+    "Album design and print-file export",
+    "Videos from photos",
+    "Compress and restore a folder"
    ],
    "offers": {
     "@type": "Offer",
@@ -196,7 +196,7 @@
      "name": "Mac or Windows?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Both. It's a desktop app for Mac and Windows. Beta builds are not signed yet, so your computer asks you to confirm before opening them. There are no phone apps."
+      "text": "Mac only for now, on Apple silicon (M1 or later). There is no Windows version yet and no phone app. Beta builds are not signed yet, so your Mac asks you to confirm before opening them."
      }
     },
     {
@@ -204,7 +204,7 @@
      "name": "Does it delete anything?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. A reject is only a label, and your originals are never changed. Export copies your keepers by default; moving them instead asks you to confirm first."
+      "text": "No. Photo Culler never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos."
      }
     },
     {
@@ -228,7 +228,7 @@
      "name": "Does it edit photos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Barely. It's built for choosing, not editing. There are a few basic adjustments (exposure, contrast, colour), applied to the exported copy, but your real edit still belongs in the editor you already use. Your originals are never changed."
+      "text": "Yes, the basics: adjustment sliders and an automatic fix for the photos you picked. Edits are kept by the app and applied to what you export; your originals are never changed. A full edit still belongs in the editor you already use."
      }
     }
    ]
@@ -272,12 +272,12 @@
       <div>
         <span class="kicker">Photo Culler · Free beta</span>
         <h1 id="hero-title">Thousands of photos. Keep <em>the best ones.</em></h1>
-        <p class="lede">Photo Culler is an offline desktop app for Mac and Windows that sorts the pile for you. It checks every photo for blur and bad exposure, stacks the near-identical shots together, and lets you keep or reject from the keyboard. Your photos never leave your computer.</p>
+        <p class="lede">Photo Culler is an offline Mac app for all the photos after a wedding or a trip. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.</p>
         <div class="actions">
           <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the free beta</a>
           <a class="btn btn-ghost" href="#story">Why we built it</a>
         </div>
-        <p class="hero-note">Desktop app for Mac and Windows. Works offline. Free in beta, then a one-time price.</p>
+        <p class="hero-note">Mac app (Apple silicon). Works offline. Free in beta, then a one-time price.</p>
       </div>
 
       <svg class="sheet" viewBox="0 0 480 400" aria-hidden="true" focusable="false">
@@ -364,27 +364,23 @@
   <section class="section reveal" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <span class="kicker">How it works</span>
-      <h2 id="how-title">Sort wedding photos in five steps, from a messy folder to your favourites.</h2>
+      <h2 id="how-title">Four jobs, one app: from a messy folder to an album, a video and a smaller archive.</h2>
       <ol class="steps">
         <li>
-          <h3>Point it at a folder</h3>
-          <p>Make a project and pick the folder with your photos. It finds every photo inside, subfolders included. Your originals stay exactly where they are.</p>
+          <h3>Album</h3>
+          <p>Pick a folder of photos. Photo Culler checks every photo, you keep or reject the rest from the keyboard, then edit the photos you picked, build the album design and export the photos and 300&nbsp;dpi print files.</p>
         </li>
         <li>
-          <h3>It checks and groups</h3>
-          <p>It makes thumbnails, checks each photo for blur and bad exposure, and stacks near-identical shots into groups, so you choose once per moment, not once per click.</p>
+          <h3>Video</h3>
+          <p>Turn an album's picked photos, all of its photos, or any folder into a video. Choose a look and a quality, watch a short preview, then make the full video.</p>
         </li>
         <li>
-          <h3>You pick, fast</h3>
-          <p>Move with the arrow keys, <kbd>P</kbd> to keep, <kbd>X</kbd> to reject, <kbd>0</kbd>–<kbd>5</kbd> to rate. Open any photo full size, or put a few side by side to compare.</p>
+          <h3>Compress</h3>
+          <p>Make a smaller copy of a folder of photos and videos at one of three levels. You see the size before and after.</p>
         </li>
         <li>
-          <h3>Check the rejects</h3>
-          <p>A reject is only a label. Nothing is moved or deleted. Look through the rejected pile and restore anything you changed your mind about.</p>
-        </li>
-        <li>
-          <h3>Export the keepers</h3>
-          <p>See the count, size and destination before anything is written. Export copies your keepers by default; moving them asks you to confirm first.</p>
+          <h3>Restore</h3>
+          <p>Turn a compressed folder back into ordinary JPEG photos and videos. The "Archive: exact" level gives you the original files back, byte for byte.</p>
         </li>
       </ol>
     </div>
@@ -409,7 +405,7 @@
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
           <h3>Nothing gets lost</h3>
-          <p>Rejects are labels, not deletions. Export copies by default, and you see a preview before anything is written.</p>
+          <p>The app never changes or deletes your photos. Rejects are labels, and whatever it makes goes into a folder it names before it starts.</p>
         </article>
       </div>
     </div>
@@ -419,28 +415,28 @@
     <div class="wrap">
       <span class="kicker">Where it stands</span>
       <h2 id="status-title">Beta. Rough edges included.</h2>
-      <p class="lede">The core of sorting works today. It is not finished, and we would rather tell you what's missing than have you find out.</p>
+      <p class="lede">      <p class="lede">Every part is built, and we are now testing it by hand on real photo libraries. It is not finished, and we would rather tell you what's missing than have you find out.</p>
       <div class="status-grid">
         <div class="card">
           <h3><span class="tag tag-live">Works today</span></h3>
           <ul>
-            <li>Scan a folder and its subfolders</li>
-            <li>Thumbnails, blur and exposure checks</li>
-            <li>Similar shots grouped together</li>
-            <li>Keep, reject, star ratings and colour labels from the keyboard</li>
-            <li>Full-size viewer and side-by-side compare</li>
-            <li>Rejected view with restore and undo</li>
-            <li>Export with a preview first; copy or move</li>
+            <li>Import a folder and its subfolders</li>
+            <li>Cull, using the star ratings already in your files if you like</li>
+            <li>Review, keep or reject, and edit the photos you picked</li>
+            <li>Album design and export of photos and print files</li>
+            <li>Videos from your photos, with a preview first</li>
+            <li>Compress a folder at three levels, and restore it</li>
+            <li>One job at a time, shown on every screen, with a cancel button</li>
           </ul>
         </div>
         <div class="card">
           <h3><span class="tag">Coming</span></h3>
           <ul>
-            <li>Signed installers for Mac and Windows (beta builds ask you to confirm before they open)</li>
-            <li>Licence keys and checkout</li>
+            <li>RAW and iPhone HEIC photos</li>
+            <li>Faster video making for large albums</li>
+            <li>A signed installer (beta builds ask you to confirm before they open)</li>
+            <li>Checkout for licences</li>
             <li>Automatic updates</li>
-            <li>Faster processing, with live progress</li>
-            <li>RAW files</li>
           </ul>
         </div>
       </div>
@@ -472,11 +468,11 @@
         </details>
         <details>
           <summary>Mac or Windows?</summary>
-          <p>Both. It's a desktop app for Mac and Windows. Beta builds are not signed yet, so your computer asks you to confirm before opening them. There are no phone apps.</p>
+          <p>Mac only for now, on Apple silicon (M1 or later). There is no Windows version yet and no phone app. Beta builds are not signed yet, so your Mac asks you to confirm before opening them.</p>
         </details>
         <details>
           <summary>Does it delete anything?</summary>
-          <p>No. A reject is only a label, and your originals are never changed. Export copies your keepers by default; moving them instead asks you to confirm first.</p>
+          <p>No. Photo Culler never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.</p>
         </details>
         <details>
           <summary>Which file types does it read?</summary>
@@ -488,7 +484,7 @@
         </details>
         <details>
           <summary>Does it edit photos?</summary>
-          <p>Barely. It's built for choosing, not editing. There are a few basic adjustments (exposure, contrast, colour), applied to the exported copy, but your real edit still belongs in the editor you already use. Your originals are never changed.</p>
+          <p>Yes, the basics: adjustment sliders and an automatic fix for the photos you picked. Edits are kept by the app and applied to what you export; your originals are never changed. A full edit still belongs in the editor you already use.</p>
         </details>
       </div>
     </div>

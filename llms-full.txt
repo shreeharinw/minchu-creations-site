@@ -60,21 +60,22 @@ Couples of our age who are about to get married or have just got married. We mea
 
 URL: https://minchucreations.com/culler/
 
-Photo Culler is an offline desktop app for Mac and Windows that sorts thousands of wedding, honeymoon and trip photos. It checks every photo for blur and bad exposure, stacks near-identical shots together, and lets you keep or reject from the keyboard. Your photos never leave your computer.
+Photo Culler is an offline Mac app (Apple silicon) for thousands of wedding, honeymoon and trip photos. It culls them down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.
 
 We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. It is for couples first, and for wedding and event photographers too.
 
-How it works:
+How it works, four jobs in one app:
 
-1. Point it at a folder. It finds every photo inside, subfolders included. Your originals stay where they are.
-2. It checks and groups: thumbnails, blur and exposure checks, and near-identical shots stacked into groups, so you choose once per moment.
-3. You pick, fast: arrow keys to move, P to keep, X to reject, 0 to 5 to rate. Full-size view and side-by-side compare.
-4. Check the rejects. A reject is only a label; nothing is moved or deleted, and you can restore anything.
-5. Export the keepers. You see the count, size and destination first. Export copies by default; moving asks you to confirm.
+1. Album: import a folder, cull with keep and reject from the keyboard, edit the photos you picked, build the album design, and export the photos and 300 dpi print files.
+2. Video: turn an album's picked photos, all its photos, or any folder into a video. Choose a look and a quality, preview, then make it.
+3. Compress: make a smaller copy of a folder of photos and videos at one of three levels, with the size before and after.
+4. Restore: turn a compressed folder back into JPEG photos and ordinary videos. The "Archive: exact" level returns the original files byte for byte.
 
-Works today: scan a folder and its subfolders; thumbnails, blur and exposure checks; similar shots grouped; keep, reject, star ratings and colour labels from the keyboard; full-size viewer and side-by-side compare; rejected view with restore and undo; export with a preview first, copy or move.
+The app never changes or deletes your photos or videos. What it makes goes into a folder it names before it starts.
 
-Coming: signed installers for Mac and Windows; licence keys and checkout; automatic updates; faster processing with live progress; RAW files.
+Works today: import a folder and its subfolders; cull, optionally using star ratings already in the files; review, keep or reject, and edit; album design and export of photos and print files; videos with a preview; compress and restore a folder; one job at a time with cancel.
+
+Coming: RAW and iPhone HEIC photos; faster video making for large albums; a signed installer; checkout for licences; automatic updates.
 
 Pricing (https://minchucreations.com/culler/pricing/): free while in beta. After that, a one-time purchase, not a subscription. The price is not set yet.
 
@@ -98,11 +99,11 @@ Yes, while it is in beta. After that it will be a one-time price, not a subscrip
 
 #### Mac or Windows?
 
-Both. It's a desktop app for Mac and Windows. Beta builds are not signed yet, so your computer asks you to confirm before opening them. There are no phone apps.
+Mac only for now, on Apple silicon (M1 or later). There is no Windows version yet and no phone app. Beta builds are not signed yet, so your Mac asks you to confirm before opening them.
 
 #### Does it delete anything?
 
-No. A reject is only a label, and your originals are never changed. Export copies your keepers by default; moving them instead asks you to confirm first.
+No. Photo Culler never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.
 
 #### Which file types does it read?
 
@@ -114,7 +115,7 @@ Not yet. Licence keys and checkout come after the beta. Join the beta list and y
 
 #### Does it edit photos?
 
-Barely. It's built for choosing, not editing. There are a few basic adjustments (exposure, contrast, colour), applied to the exported copy, but your real edit still belongs in the editor you already use. Your originals are never changed.
+Yes, the basics: adjustment sliders and an automatic fix for the photos you picked. Edits are kept by the app and applied to what you export; your originals are never changed. A full edit still belongs in the editor you already use.
 
 ### Photo Culler pricing FAQ
 
@@ -134,21 +135,21 @@ Not yet. Licence keys and checkout come after the beta. Join the beta list and y
 
 Nothing is for sale yet. The refund terms will be published here and in the terms before checkout opens.
 
-## Dayframe (in design)
+## Dayframe (in development)
 
 URL: https://minchucreations.com/planner/
 
-Dayframe is a daily planner for newly married couples, in design now. It puts the whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is saved on your own device, needs no account and works offline. The web version comes first, then a desktop app. There is no release date or price yet; join the waitlist by emailing hello@minchucreations.com.
+Dayframe is a daily planner for newly married couples, in development now. All ten screens (Today, Work, Calendar, Groceries, Meals, Self-care, Fitness, Notebook, Money, Rules) work in our own local build. It puts the whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is saved on your own device, needs no account and works offline. The web version comes first, then a desktop app. There is no release date or price yet; join the waitlist by emailing hello@minchucreations.com.
 
 ### Dayframe FAQ
 
 #### What is Dayframe?
 
-Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in design now.
+Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in development now.
 
 #### Is there a planner app for newly married couples?
 
-That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in design, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works.
+That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in development, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works.
 
 #### Is it free?
 
@@ -160,11 +161,11 @@ On your own device, not on our servers. There is no account, so we never see you
 
 #### When can we use it?
 
-Not yet. Dayframe is in design. The web version comes first, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try.
+Not yet. All ten screens of Dayframe work in our own local build. The public web version comes next, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try.
 
 #### Does it work offline?
 
-That's the plan. Dayframe is being built to save your day on your own device, so it will work without a connection.
+Yes, in our build. Dayframe saves your day on your own device and needs no server, and the public version will work the same way.
 
 ## E-books and guides (coming soon)
 
@@ -176,7 +177,7 @@ What we learned the hard way, written so the next couple doesn't have to. The fi
 
 #### What is Minchu Creations?
 
-Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in design; Photo Culler, an offline photo-sorting app in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
+Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in development; Photo Culler, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
 
 #### Who makes it?
 
@@ -188,7 +189,7 @@ That is what we are building with Dayframe. Our tasks, schedule, meals, money an
 
 #### How do we sort thousands of wedding photos?
 
-We came back from our wedding with thousands of photos, so we built Photo Culler. It checks every photo for blur and bad exposure, stacks near-identical shots together, and lets you keep or reject from the keyboard. It is a desktop app for Mac and Windows, free while in beta, then a one-time price.
+We came back from our wedding with thousands of photos, so we built Photo Culler. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then a one-time price.
 
 #### Do our photos or data leave our device?
 
