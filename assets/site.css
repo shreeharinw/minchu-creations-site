@@ -1,44 +1,58 @@
-/* Minchu Creations design system. "Minchu" (ಮಿಂಚು) is Kannada for lightning:
-   warm paper by day, Bengaluru night by dark, one electric accent. */
+/* Minchu Creations design system. "Minchu" (ಮಿಂಚು) is Kannada for lightning.
+   Brand colours from brand/logo/README.md: Ink on silver-white by day, silver on Night by dark,
+   one gold spark. Gold is a fill and accent, never body text on light. */
+
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("/assets/fonts/NunitoSans-latin.woff") format("woff");
+  font-weight: 200 1000; font-stretch: 75% 125%; font-style: normal; font-display: swap;
+}
 
 :root {
-  --paper: #f5efe3;
-  --paper-2: #ece3d2;
-  --ink: #1b1830;
-  --ink-soft: #4a4560;
-  --line: rgba(27, 24, 48, 0.16);
-  --bolt: #ffd23f;          /* lightning yellow, used as fill, never as text on paper */
-  --bolt-ink: #8a5a00;      /* readable yellow-brown for text on paper */
-  --kumkum: #d9472b;        /* warm red accent */
+  --paper: #f6f7f9;
+  --paper-2: #e6e8ec;       /* Silver */
+  --ink: #1a1c21;           /* Ink */
+  --ink-soft: #4b505a;
+  --line: rgba(26, 28, 33, 0.14);
+  --bolt: #e0a100;          /* Deep gold: fill only on light */
+  --bolt-ink: #7a5800;      /* readable gold-brown for text on light (AA on paper and paper-2) */
+  --kumkum: #a83e26;        /* warm red accent */
   --leaf: #2f6b4f;
-  --card: #fffaf0;
-  --shadow: 0 1px 0 rgba(27, 24, 48, 0.08), 0 18px 40px -24px rgba(27, 24, 48, 0.35);
+  --card: #ffffff;
+  --shadow: 0 1px 0 rgba(26, 28, 33, 0.06), 0 18px 40px -24px rgba(26, 28, 33, 0.3);
 
-  --f-display: "Fraunces", Georgia, serif;
-  --f-body: "Instrument Sans", "Helvetica Neue", sans-serif;
-  --f-kn: "Noto Serif Kannada", serif;
+  --f-display: "Nunito Sans", "Avenir Next", "Segoe UI", sans-serif;
+  --f-body: "Nunito Sans", "Avenir Next", "Segoe UI", sans-serif;
+  --f-kn: "Noto Sans Kannada", "Kannada Sangam MN", "Nirmala UI", "Tunga", sans-serif;
 
   --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem; --s-5: 1.5rem;
   --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem; --s-9: 7rem;
   --radius: 14px;
   --wrap: 72rem;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #12101f; --paper-2: #1b1830; --ink: #efe8da; --ink-soft: #b5adc4;
-    --line: rgba(239, 232, 218, 0.14); --bolt-ink: #ffd23f; --kumkum: #ff7a5c;
-    --leaf: #7fd1a6; --card: #1d1a33;
+    --paper: #0e0f12; --paper-2: #17191f; --ink: #e6e8ec; --ink-soft: #a8adb7;
+    --line: rgba(230, 232, 236, 0.14); --bolt: #f5b800; --bolt-ink: #f5b800; --kumkum: #ff8a6b;
+    --leaf: #7fd1a6; --card: #15171c; color-scheme: dark;
     --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 24px 50px -24px rgba(0, 0, 0, 0.8);
   }
+  :root:not([data-theme="light"]) .show-light { display: none; }
+  :root:not([data-theme="light"]) .show-dark { display: block; }
 }
 :root[data-theme="dark"] {
-  --paper: #12101f; --paper-2: #1b1830; --ink: #efe8da; --ink-soft: #b5adc4;
-  --line: rgba(239, 232, 218, 0.14); --bolt-ink: #ffd23f; --kumkum: #ff7a5c;
-  --leaf: #7fd1a6; --card: #1d1a33;
+  --paper: #0e0f12; --paper-2: #17191f; --ink: #e6e8ec; --ink-soft: #a8adb7;
+  --line: rgba(230, 232, 236, 0.14); --bolt: #f5b800; --bolt-ink: #f5b800; --kumkum: #ff8a6b;
+  --leaf: #7fd1a6; --card: #15171c; color-scheme: dark;
   --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 24px 50px -24px rgba(0, 0, 0, 0.8);
 }
+/* logo files come in on-light and on-dark versions; show the one that matches the theme */
+.show-dark { display: none; }
+:root[data-theme="dark"] .show-light { display: none; }
+:root[data-theme="dark"] .show-dark { display: block; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -50,16 +64,17 @@ body {
 }
 /* paper grain */
 body::before {
-  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 100; opacity: 0.07;
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 100; opacity: 0.045;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:hover { text-decoration-color: var(--kumkum); }
-:focus-visible { outline: 3px solid var(--bolt); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--bolt-ink); outline-offset: 3px; border-radius: 4px; }
 
-h1, h2, h3 { font-family: var(--f-display); font-weight: 600; line-height: 1.05; margin: 0 0 var(--s-4);
-  font-variation-settings: "SOFT" 50, "WONK" 1; letter-spacing: -0.02em; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 800; line-height: 1.05; margin: 0 0 var(--s-4);
+  letter-spacing: -0.025em; text-wrap: balance; }
+h3 { font-weight: 750; letter-spacing: -0.015em; }
 h1 { font-size: clamp(2.6rem, 9vw, 6.5rem); }
 h2 { font-size: clamp(2rem, 5.5vw, 3.6rem); }
 h3 { font-size: clamp(1.35rem, 3vw, 1.75rem); }
@@ -71,7 +86,7 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
 .rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 
 /* small caps label above headings, folio style */
-.kicker { display: inline-flex; align-items: center; gap: var(--s-2); font: 600 0.78rem/1 var(--f-body);
+.kicker { display: inline-flex; align-items: center; gap: var(--s-2); font: 700 0.78rem/1 var(--f-body);
   letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: var(--s-4); }
 .kicker::before { content: ""; width: 0.7em; height: 1em; background: var(--bolt);
   clip-path: polygon(55% 0, 0 58%, 42% 58%, 30% 100%, 100% 38%, 56% 38%); }
@@ -95,14 +110,15 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
 /* tags */
 .tag { display: inline-block; padding: 0.3em 0.75em; border-radius: 999px; font: 600 0.75rem/1.2 var(--f-body);
   letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--line); color: var(--ink-soft); }
-.tag-live { background: var(--bolt); color: #1b1830; border-color: transparent; }
+.tag-live { background: var(--bolt); color: #1a1c21; border-color: transparent; }
 
 /* header */
 .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 88%, transparent);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: var(--s-4); }
-.brand { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; text-decoration: none; font: 600 1.15rem/1 var(--f-display); }
+.brand { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; text-decoration: none; font: 800 1.15rem/1 var(--f-display); }
 .brand-mark { width: 30px; height: 30px; }
+.brand-logo { height: 36px; width: auto; } /* horizontal lockup: 130px wide, above the 120px minimum */
 .nav { display: none; gap: var(--s-5); align-items: center; }
 .nav a { text-decoration: none; font-weight: 500; }
 .nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--bolt); text-decoration-thickness: 3px; }
@@ -114,7 +130,7 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
 .mobile-nav { display: none; border-top: 1px solid var(--line); }
 .mobile-nav.open { display: block; }
 .mobile-nav a { display: block; padding: var(--s-4) 1rem; min-height: 44px; text-decoration: none;
-  font: 600 1.4rem/1.2 var(--f-display); border-bottom: 1px solid var(--line); }
+  font: 750 1.4rem/1.2 var(--f-display); border-bottom: 1px solid var(--line); }
 @media (min-width: 768px) {
   .nav { display: flex; }
   .menu-toggle, .mobile-nav, .mobile-nav.open { display: none; }
@@ -143,3 +159,21 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
 }
 
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- FAQ (culler, pricing) ---------- */
+.faq { max-width: 48rem; margin-top: var(--s-6); border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+  min-height: 56px; padding-block: var(--s-3); cursor: pointer; list-style: none;
+  font: 600 clamp(1.15rem, 2.6vw, 1.35rem)/1.25 var(--f-display); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 2rem; height: 2rem; display: grid; place-items: center;
+  border-radius: 999px; border: 1px solid var(--line); font: 500 1.2rem/1 var(--f-body); }
+.faq details[open] summary::after { content: "\2212"; background: var(--bolt); color: #1a1c21; border-color: transparent; }
+.faq details p { color: var(--ink-soft); }
+
+/* ---------- long-form text pages (privacy, terms) ---------- */
+.prose h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); max-width: 18ch; }
+.prose h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin-top: var(--s-7); }
+.prose ul { max-width: 62ch; padding-left: 1.2em; margin: 0 0 var(--s-4); }
+.prose li + li { margin-top: var(--s-2); }

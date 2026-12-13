@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<title>Photo Culler — offline photo culling | Minchu Creations</title>
-<meta name="description" content="Photo Culler is an offline desktop app for wedding, event and family photographers. It checks sharpness and exposure, groups similar shots, and helps you pick your keepers fast. Your photos never leave your computer.">
+<title>Photo Culler: offline wedding photo culling app</title>
+<meta name="description" content="Sort thousands of wedding and trip photos offline. Photo Culler flags blurry and badly exposed shots and groups duplicates. Mac and Windows, free in beta.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Minchu Creations">
-<meta property="og:title" content="Photo Culler — offline photo culling">
-<meta property="og:description" content="Thousands of frames, one evening less. An offline culling app with a one-time price. Your photos never leave your computer.">
+<meta property="og:title" content="Photo Culler: keep the best photos, clear the rest">
+<meta property="og:description" content="We came back from our wedding with thousands of photos, so we built an offline app to find the best ones. Free in beta, then a one-time price. Your photos never leave your computer.">
 <meta property="og:url" content="https://minchucreations.com/culler/">
-<meta property="og:image" content="https://minchucreations.com/assets/og.png">
+<meta property="og:image" content="https://minchucreations.com/og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://minchucreations.com/culler/">
 <style>
@@ -92,17 +93,6 @@
   .status-grid li + li { margin-top: var(--s-2); }
   @media (min-width: 768px) { .status-grid { grid-template-columns: 1fr 1fr; gap: var(--s-5); } }
 
-  /* FAQ */
-  .faq { max-width: 48rem; margin-top: var(--s-6); border-top: 1px solid var(--line); }
-  .faq details { border-bottom: 1px solid var(--line); }
-  .faq summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
-    min-height: 56px; padding-block: var(--s-3); cursor: pointer; list-style: none;
-    font: 600 clamp(1.15rem, 2.6vw, 1.35rem)/1.25 var(--f-display); }
-  .faq summary::-webkit-details-marker { display: none; }
-  .faq summary::after { content: "+"; flex: none; width: 2rem; height: 2rem; display: grid; place-items: center;
-    border-radius: 999px; border: 1px solid var(--line); font: 500 1.2rem/1 var(--f-body); }
-  .faq details[open] summary::after { content: "\2212"; background: var(--bolt); color: #1b1830; border-color: transparent; }
-  .faq details p { color: var(--ink-soft); }
 
   /* closing CTA band */
   .cta-band { background: var(--ink); color: var(--paper); text-align: center; }
@@ -111,17 +101,152 @@
   .cta-band .btn-primary { background: var(--bolt); color: #1b1830; border-color: var(--bolt); box-shadow: 4px 4px 0 var(--kumkum); }
   .cta-band .btn-primary:hover { box-shadow: 6px 6px 0 var(--kumkum); }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://minchucreations.com/culler/#app",
+   "name": "Photo Culler",
+   "url": "https://minchucreations.com/culler/",
+   "description": "An offline desktop app for Mac and Windows that sorts thousands of wedding and trip photos: it checks every photo for blur and bad exposure, groups near-identical shots, and lets you keep or reject from the keyboard. Your photos never leave your computer.",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "macOS, Windows",
+   "softwareVersion": "Beta",
+   "publisher": {
+    "@id": "https://minchucreations.com/#org"
+   },
+   "author": {
+    "@id": "https://minchucreations.com/#org"
+   },
+   "featureList": [
+    "Scan a folder and its subfolders",
+    "Blur and exposure checks",
+    "Similar shots grouped together",
+    "Keep, reject, star ratings and colour labels from the keyboard",
+    "Full-size viewer and side-by-side compare",
+    "Rejected view with restore and undo",
+    "Export with a preview first; copy or move"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR",
+    "url": "https://minchucreations.com/culler/pricing/",
+    "description": "Free while in beta"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://minchucreations.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Photo Culler",
+     "item": "https://minchucreations.com/culler/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://minchucreations.com/culler/#faq",
+   "url": "https://minchucreations.com/culler/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I sort thousands of wedding photos quickly?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Put them all in one folder (subfolders are fine) and open it in Photo Culler. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the best way to remove duplicate and blurry photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Let software do the first pass and keep the final say yourself. Photo Culler flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Photo Culler upload my photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Photo Culler is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, while it is in beta. After that it will be a one-time price, not a subscription. The price is not set yet. See pricing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mac or Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both. It's a desktop app for Mac and Windows. Beta builds are not signed yet, so your computer asks you to confirm before opening them. There are no phone apps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it delete anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A reject is only a label, and your originals are never changed. Export copies your keepers by default; moving them instead asks you to confirm first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which file types does it read?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPEG and PNG for now. iPhone HEIC photos and RAW files aren't supported in the beta yet; both are on the list."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When can I buy it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first, including about founding licences."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it edit photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Barely. It's built for choosing, not editing. There are a few basic adjustments (exposure, contrast, colour), applied to the exported copy, but your real edit still belongs in the editor you already use. Your originals are never changed."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="visually-hidden" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
+    <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
     <nav class="nav" aria-label="Main">
       <a href="/culler/" aria-current="page">Photo Culler</a>
-      <a href="/planner/">Planner</a>
+      <a href="/planner/">Dayframe</a>
       <a href="/#books">Books</a>
-      <a href="/#studio">Studio</a>
+      <a href="/about/">About</a>
     </nav>
     <div class="header-actions">
       <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
@@ -134,9 +259,9 @@
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
     <a href="/culler/" aria-current="page">Photo Culler</a>
-    <a href="/planner/">Planner</a>
+    <a href="/planner/">Dayframe</a>
     <a href="/#books">Books</a>
-    <a href="/#studio">Studio</a>
+    <a href="/about/">About</a>
   </nav>
 </header>
 
@@ -145,14 +270,14 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div>
-        <span class="kicker">Photo Culler · Beta</span>
-        <h1 id="hero-title">4,000 photos. You need <em>200.</em></h1>
-        <p class="lede">Photo Culler checks every frame for sharpness and exposure, stacks the near-identical shots together, and lets you pick your keepers from the keyboard. It runs on your computer. Your photos never leave it.</p>
+        <span class="kicker">Photo Culler · Free beta</span>
+        <h1 id="hero-title">Thousands of photos. Keep <em>the best ones.</em></h1>
+        <p class="lede">Photo Culler is an offline desktop app for Mac and Windows that sorts the pile for you. It checks every photo for blur and bad exposure, stacks the near-identical shots together, and lets you keep or reject from the keyboard. Your photos never leave your computer.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the beta</a>
-          <a class="btn btn-ghost" href="#how">How it works</a>
+          <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the free beta</a>
+          <a class="btn btn-ghost" href="#story">Why we built it</a>
         </div>
-        <p class="hero-note">Desktop app. Works offline. One-time price, no subscription.</p>
+        <p class="hero-note">Desktop app for Mac and Windows. Works offline. Free in beta, then a one-time price.</p>
       </div>
 
       <svg class="sheet" viewBox="0 0 480 400" aria-hidden="true" focusable="false">
@@ -210,22 +335,48 @@
 
   <hr class="rule">
 
+  <section class="section reveal" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <span class="kicker">The problem</span>
+      <h2 id="story-title">We came back from our wedding with thousands of photos.</h2>
+      <p class="lede">There was the photographer's folder, both our phones, and a steady stream of WhatsApp forwards from relatives. Then the honeymoon added more. Somewhere in there were the photos we wanted in the album, on the wall and in the family group. Finding them meant scrolling past the same moment taken ten times, the blurry ones, the dark ones and the duplicates.</p>
+      <p class="lede">Choosing kept slipping to "next weekend". So we built the tool we wanted: one that does the boring part and leaves the real choices to us.</p>
+    </div>
+  </section>
+
+  <section class="section why reveal" aria-labelledby="who-title">
+    <div class="wrap">
+      <span class="kicker">Who it's for</span>
+      <h2 id="who-title">For couples first. For photographers too.</h2>
+      <div class="status-grid">
+        <article class="card">
+          <h3>Couples with a mountain of memories</h3>
+          <p>Wedding, honeymoon and trip photos from the photographer, your phones and everyone's forwards. Pick the best ones for the album, prints or sharing, and stop scrolling past the rest.</p>
+        </article>
+        <article class="card">
+          <h3>Wedding and event photographers</h3>
+          <p>A full card and a long evening ahead. Photo Culler groups the shoot by moment and flags focus and light problems, so your attention goes to the choices that need you. Client photos stay on your machine.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="section reveal" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <span class="kicker">How it works</span>
-      <h2 id="how-title">From card to keepers, in five steps.</h2>
+      <h2 id="how-title">Sort wedding photos in five steps, from a messy folder to your favourites.</h2>
       <ol class="steps">
         <li>
           <h3>Point it at a folder</h3>
-          <p>Make a project and pick the folder from your shoot. It finds every photo inside, subfolders included. Your originals stay exactly where they are.</p>
+          <p>Make a project and pick the folder with your photos. It finds every photo inside, subfolders included. Your originals stay exactly where they are.</p>
         </li>
         <li>
-          <h3>It scores and groups</h3>
-          <p>It makes thumbnails, checks each frame for blur and bad exposure, and stacks near-identical shots into groups, so you choose once per moment, not once per click of the shutter.</p>
+          <h3>It checks and groups</h3>
+          <p>It makes thumbnails, checks each photo for blur and bad exposure, and stacks near-identical shots into groups, so you choose once per moment, not once per click.</p>
         </li>
         <li>
           <h3>You pick, fast</h3>
-          <p>Move with the arrow keys, <kbd>P</kbd> to keep, <kbd>X</kbd> to reject, <kbd>0</kbd>–<kbd>5</kbd> to rate. Open any frame full size, or put a few side by side to compare.</p>
+          <p>Move with the arrow keys, <kbd>P</kbd> to keep, <kbd>X</kbd> to reject, <kbd>0</kbd>–<kbd>5</kbd> to rate. Open any photo full size, or put a few side by side to compare.</p>
         </li>
         <li>
           <h3>Check the rejects</h3>
@@ -242,23 +393,23 @@
   <section class="section why reveal" aria-labelledby="why-title">
     <div class="wrap">
       <span class="kicker">Why it's different</span>
-      <h2 id="why-title">Built for the night after the wedding.</h2>
-      <p class="lede">Made by a small studio in Bengaluru for photographers who come home with a full card and a long evening ahead.</p>
+      <h2 id="why-title">Private, calm, and yours to keep.</h2>
+      <p class="lede">Made by a newly married couple in Bengaluru, for the photos that matter most to you.</p>
       <div class="points">
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
           <h3>Stays on your computer</h3>
-          <p>No upload, no cloud. Scanning, scoring and picking all happen on your own machine, with or without internet. Client photos stay with you.</p>
+          <p>No upload, no cloud. Scanning, checking and picking all happen on your own machine, with or without internet. Family photos and client photos stay with you.</p>
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
           <h3>Pay once</h3>
-          <p>Most culling tools are a monthly bill. Photo Culler will be a one-time price. Founding licences for early users are coming soon.</p>
+          <p>Free while it's in beta. After that, a one-time price, not a monthly bill. The price isn't set yet. <a href="/culler/pricing/">See pricing</a>.</p>
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
-          <h3>Made for big shoots</h3>
-          <p>Thousands of frames from one day, grouped by moment and flagged for focus and light, so your attention goes to the choices that need you.</p>
+          <h3>Nothing gets lost</h3>
+          <p>Rejects are labels, not deletions. Export copies by default, and you see a preview before anything is written.</p>
         </article>
       </div>
     </div>
@@ -268,7 +419,7 @@
     <div class="wrap">
       <span class="kicker">Where it stands</span>
       <h2 id="status-title">Beta. Rough edges included.</h2>
-      <p class="lede">The core of culling works today. It is not finished, and we would rather tell you what's missing than have you find out.</p>
+      <p class="lede">The core of sorting works today. It is not finished, and we would rather tell you what's missing than have you find out.</p>
       <div class="status-grid">
         <div class="card">
           <h3><span class="tag tag-live">Works today</span></h3>
@@ -304,16 +455,32 @@
       <h2 id="faq-title">Straight answers.</h2>
       <div class="faq">
         <details>
-          <summary>Does it upload my photos to the cloud?</summary>
+          <summary>How do I sort thousands of wedding photos quickly?</summary>
+          <p>Put them all in one folder (subfolders are fine) and open it in Photo Culler. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.</p>
+        </details>
+        <details>
+          <summary>What is the best way to remove duplicate and blurry photos?</summary>
+          <p>Let software do the first pass and keep the final say yourself. Photo Culler flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.</p>
+        </details>
+        <details>
+          <summary>Does Photo Culler upload my photos?</summary>
           <p>No. Photo Culler is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.</p>
+        </details>
+        <details>
+          <summary>Is it free?</summary>
+          <p>Yes, while it is in beta. After that it will be a one-time price, not a subscription. The price is not set yet. <a href="/culler/pricing/">See pricing</a>.</p>
+        </details>
+        <details>
+          <summary>Mac or Windows?</summary>
+          <p>Both. It's a desktop app for Mac and Windows. Beta builds are not signed yet, so your computer asks you to confirm before opening them. There are no phone apps.</p>
+        </details>
+        <details>
+          <summary>Does it delete anything?</summary>
+          <p>No. A reject is only a label, and your originals are never changed. Export copies your keepers by default; moving them instead asks you to confirm first.</p>
         </details>
         <details>
           <summary>Which file types does it read?</summary>
           <p>JPEG and PNG for now. iPhone HEIC photos and RAW files aren't supported in the beta yet; both are on the list.</p>
-        </details>
-        <details>
-          <summary>Is it a subscription?</summary>
-          <p>No. It will be a one-time price. Founding licences for early users are coming soon.</p>
         </details>
         <details>
           <summary>When can I buy it?</summary>
@@ -329,10 +496,10 @@
 
   <section class="section cta-band reveal" aria-labelledby="cta-title">
     <div class="wrap">
-      <h2 id="cta-title">Get your evenings back.</h2>
-      <p class="lede">Join the beta. Tell us what you shoot and we'll send a build when there's a spot.</p>
+      <h2 id="cta-title">Keep the best ones. Clear the rest.</h2>
+      <p class="lede">Join the free beta. Tell us whose photos you're sorting, yours or your clients', and we'll send a build when there's a spot.</p>
       <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
-      <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the beta</a>
+      <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Photo%20Culler%20beta">Join the free beta</a>
     </div>
   </section>
 
@@ -341,17 +508,21 @@
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <a class="brand" href="/"><img class="brand-mark" src="/assets/mark.svg" alt=""> Minchu Creations</a>
-      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. A small studio in Bengaluru making quick, useful tools and books.</p>
+      <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. We are a newly married couple in Bengaluru, building tools, apps and e-books for couples who are about to marry or just married. Little sparks for life together.</p>
     </div>
     <nav aria-label="Products">
       <a href="/culler/" aria-current="page">Photo Culler</a>
-      <a href="/planner/">Planner</a>
+      <a href="/culler/pricing/">Pricing</a>
+      <a href="/planner/">Dayframe</a>
       <a href="/#books">Books</a>
+      <a href="/about/">About</a>
     </nav>
     <nav aria-label="Contact">
       <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
       <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
     </nav>
   </div>
 </footer>

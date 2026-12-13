@@ -5,26 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lost in the flash | Minchu Creations</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Kannada:wght@700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <style>
-  .lost { min-height: 80vh; display: grid; place-items: center; text-align: center; }
+  .lost { min-height: 70vh; display: grid; place-items: center; text-align: center; }
   .lost h1 { font-size: clamp(5rem, 22vw, 12rem); margin: 0; }
   .lost p { margin-inline: auto; }
 </style>
 </head>
 <body>
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/planner/">Dayframe</a>
+      <a href="/#books">Books</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/culler/">Photo Culler</a>
+    <a href="/planner/">Dayframe</a>
+    <a href="/#books">Books</a>
+    <a href="/about/">About</a>
+  </nav>
+</header>
+
 <main id="main" class="wrap lost">
   <div>
     <p class="kicker">Error 404</p>
     <h1>Blink.</h1>
     <p class="lede">This page missed the flash. Nothing here.</p>
-    <a class="btn btn-primary" href="/">Back to the studio</a>
+    <a class="btn btn-primary" href="/">Back to the home page</a>
   </div>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. We are a newly married couple in Bengaluru, building tools, apps and e-books for couples who are about to marry or just married. Little sparks for life together.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/culler/">Photo Culler</a>
+      <a href="/culler/pricing/">Pricing</a>
+      <a href="/planner/">Dayframe</a>
+      <a href="/#books">Books</a>
+      <a href="/about/">About</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
