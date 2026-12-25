@@ -77,7 +77,7 @@ Works today: import a folder and its subfolders; cull, optionally using star rat
 
 Coming: RAW and iPhone HEIC photos; faster video making for large albums; a signed installer; a free trial of 3 albums, open to everyone; checkout for licences; automatic updates.
 
-Pricing (https://minchucreations.com/kathebox/pricing/): free while in beta. After that, a free trial of 3 albums (every feature, no time limit, no card), then one price: ₹2,999 in India and $49 elsewhere, paid once, not a subscription. Refunds within 14 days of buying, for any reason. The price applies when sales open; it is not on sale yet. Compress and restore stay free after the trial. Draft licence and refund terms: https://minchucreations.com/terms/
+Pricing (https://minchucreations.com/kathebox/pricing/): free while in beta. After that, a free trial of 3 albums (every feature, no time limit, no card), then one price: ₹2,999 in India and $49 elsewhere, paid once, not a subscription. One licence covers 1 computer and cannot be moved: a new computer needs a new licence. Refunds within 14 days of buying, for any reason. The price applies when sales open; it is not on sale yet. Compress and restore stay free after the trial. Draft licence and refund terms: https://minchucreations.com/terms/
 
 ### KatheBox FAQ
 
@@ -121,7 +121,7 @@ Yes, the basics: adjustment sliders and an automatic fix for the photos you pick
 
 #### Is it a subscription?
 
-No. KatheBox will be a one-time purchase. Pay once and it's yours.
+No. KatheBox will be a one-time purchase: one payment for one computer, with no end date.
 
 #### Is there a free trial?
 
@@ -130,6 +130,10 @@ There will be, when the app opens to everyone: every feature, on 3 albums, with 
 #### How much will it cost?
 
 ₹2,999 in India and $49 elsewhere, paid once. It is the same price for everyone, and it applies when sales open.
+
+#### Can I move my licence to a new computer?
+
+No. A licence is for one computer and cannot be moved. If you change computers, the new one needs a new licence, at the price on this page.
 
 #### Can I buy it today?
 
