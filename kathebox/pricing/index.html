@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<title>KatheBox pricing: free in beta, then pay once</title>
+<meta name="description" content="KatheBox is free while it is in beta. After that it will be a one-time purchase, not a subscription. The price is not set yet.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KatheBox pricing">
+<meta property="og:description" content="KatheBox is free while it is in beta. After that it will be a one-time purchase, not a subscription. The price is not set yet.">
+<meta property="og:site_name" content="Minchu Creations">
+<meta property="og:url" content="https://minchucreations.com/kathebox/pricing/">
+<meta property="og:image" content="https://minchucreations.com/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://minchucreations.com/kathebox/pricing/">
+
+<style>
+  /* pricing page only; colours come from site.css variables */
+  .price-title { font-size: clamp(2.4rem, 7vw, 4.5rem); max-width: 16ch; }
+  .plans { display: grid; gap: var(--s-5); margin-top: var(--s-7); }
+  @media (min-width: 900px) { .plans { grid-template-columns: repeat(3, 1fr); } }
+  .plans h2 { font-size: 1rem; margin-bottom: var(--s-3); }
+  .plans ul { padding-left: 1.2em; margin: 0 0 var(--s-5); }
+  .plans li { margin-bottom: var(--s-2); }
+  .price { font: 600 clamp(1.8rem, 5vw, 2.6rem)/1.1 var(--f-display); }
+  .price small { display: block; font: 500 0.95rem/1.4 var(--f-body); color: var(--ink-soft); margin-top: var(--s-2); }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://minchucreations.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "KatheBox",
+     "item": "https://minchucreations.com/kathebox/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Pricing",
+     "item": "https://minchucreations.com/kathebox/pricing/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://minchucreations.com/kathebox/pricing/#faq",
+   "url": "https://minchucreations.com/kathebox/pricing/",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it a subscription?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. KatheBox will be a one-time purchase. Pay once and it's yours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a free trial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There will be, when the app opens to everyone: every feature, on 3 albums, with no time limit and no card. After that, a new album needs a licence. The 3 albums you started stay open to you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much will it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We haven't set the price yet. It will be published on this page before checkout opens."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I buy it today?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What about refunds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nothing is for sale yet. Our draft refund terms are on the terms page. We will finish them before checkout opens."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/kathebox/" aria-current="page">KatheBox</a>
+      <a href="/planner/">Dayframe</a>
+      <a href="/#books">Books</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/kathebox/" aria-current="page">KatheBox</a>
+    <a href="/planner/">Dayframe</a>
+    <a href="/#books">Books</a>
+    <a href="/about/">About</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="price-title">
+    <div class="wrap">
+      <span class="kicker">KatheBox · Pricing</span>
+      <h1 id="price-title" class="price-title">Free in beta. One price after.</h1>
+      <p class="lede">We'd rather be plain about money. <a href="/kathebox/">KatheBox</a> is free while it is in beta. When it goes on sale it will be a one-time purchase, not a subscription, with a free trial of 3 albums first. The price is not set yet. Last updated: 25 December 2026.</p>
+
+      <div class="plans">
+        <article class="card">
+          <h2><span class="tag tag-live">Available now</span></h2>
+          <h3>Beta</h3>
+          <p class="price">Free</p>
+          <ul>
+            <li>Everything listed under <a href="/kathebox/#status-title">what works today</a></li>
+            <li>Builds sent to you by email</li>
+            <li>Mac builds are not signed yet, so your Mac asks you to confirm before opening them</li>
+            <li>Your feedback decides what gets built next</li>
+          </ul>
+          <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
+          <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=KatheBox%20beta">Join the free beta</a>
+        </article>
+        <article class="card">
+          <h2><span class="tag">Coming</span></h2>
+          <h3>Trial</h3>
+          <p class="price">Free <small>for 3 albums</small></p>
+          <ul>
+            <li>Every feature, no time limit</li>
+            <li>No account and no card</li>
+            <li>Compress and restore stay free after the trial</li>
+            <li><a href="#trial">What counts as an album</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2><span class="tag">Coming</span></h2>
+          <h3>Licence</h3>
+          <p class="price">One-time price <small>not set yet</small></p>
+          <p><span class="owner-note"><strong>OWNER TO DECIDE</strong> the price</span></p>
+          <ul>
+            <li>Pay once, no monthly bill</li>
+            <li>Every feature, on as many albums as you like</li>
+            <li>Computers per licence: <span class="owner-note"><strong>OWNER TO DECIDE</strong> how many</span></li>
+            <li>Updates: <span class="owner-note"><strong>OWNER TO DECIDE</strong> which ones are included</span></li>
+            <li>Refunds: <span class="owner-note"><strong>OWNER TO DECIDE</strong> how many days</span></li>
+            <li>Founding licences for early users, in limited numbers</li>
+            <li>People on the beta list hear first</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section" id="trial" aria-labelledby="trial-title">
+    <div class="wrap prose">
+      <span class="kicker">Draft · The trial</span>
+      <h2 id="trial-title">Three albums, start to finish.</h2>
+      <p>Two people, one wedding, a honeymoon and a trip home: three albums is enough to know if KatheBox suits you. The trial opens when the app does.</p>
+      <h3>What uses one of the three</h3>
+      <ul>
+        <li>The first time you cull an album, build its design, export it or make a video from it. After that, work on the same album as often as you like.</li>
+        <li>A video made straight from a folder, with no album. That folder counts as one.</li>
+      </ul>
+      <h3>What never does</h3>
+      <ul>
+        <li>Importing photos and looking through them.</li>
+        <li>Compressing a folder, or restoring one.</li>
+        <li>Adding more photos to an album you already started.</li>
+      </ul>
+      <h3>When the three are used</h3>
+      <p>Your three albums stay fully open to you. Culling, designing, exporting or making a video from anything new needs a licence. Deleting an album does not give its place back. The count is kept on your own computer and is not sent to us.</p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section" id="licence" aria-labelledby="licence-title">
+    <div class="wrap prose">
+      <span class="kicker">Draft · The licence</span>
+      <h2 id="licence-title">Pay once. Paste a key. Done.</h2>
+      <p>You will pay on a checkout page and get a licence key by email. Paste it into KatheBox and the trial limit goes away. The app checks the key on your own computer, so it works offline, and the key has no end date.</p>
+      <p>The full wording is in our draft <a href="/terms/#licence">licence terms</a> and <a href="/terms/#refunds">refund terms</a>. What the checkout and the key email handle is on the <a href="/privacy/#buying">privacy page</a>.</p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="kicker">Questions</span>
+      <h2 id="faq-title">About paying.</h2>
+      <div class="faq">
+        <details>
+          <summary>Is it a subscription?</summary>
+          <p>No. KatheBox will be a one-time purchase. Pay once and it's yours.</p>
+        </details>
+        <details>
+          <summary>Is there a free trial?</summary>
+          <p>There will be, when the app opens to everyone: every feature, on 3 albums, with no time limit and no card. After that, a new album needs a licence. The 3 albums you started stay open to you.</p>
+        </details>
+        <details>
+          <summary>How much will it cost?</summary>
+          <p>We haven't set the price yet. It will be published on this page before checkout opens.</p>
+        </details>
+        <details>
+          <summary>Can I buy it today?</summary>
+          <p>Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first.</p>
+        </details>
+        <details>
+          <summary>What about refunds?</summary>
+          <p>Nothing is for sale yet. Our draft refund terms are on the <a href="/terms/#refunds">terms page</a>. We will finish them before checkout opens.</p>
+        </details>
+      </div>
+      <p><a href="/kathebox/">Back to KatheBox</a>: what it does, who it's for and what works today.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. We are a newly married couple in Bengaluru, building tools, apps and e-books for couples who are about to marry or just married. Little sparks for life together.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/kathebox/">KatheBox</a>
+      <a href="/kathebox/pricing/" aria-current="page">Pricing</a>
+      <a href="/planner/">Dayframe</a>
+      <a href="/#books">Books</a>
+      <a href="/about/">About</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/minchucreations/">Instagram</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

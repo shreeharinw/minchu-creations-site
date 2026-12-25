@@ -6,9 +6,10 @@ Static site for Minchu Creations. Plain HTML and CSS, no build step, hosted on G
 |---|---|
 | `index.html` | Home |
 | `about/index.html` | About: the brand story |
-| `culler/index.html` | Photo Culler (beta sign-up) |
+| `kathebox/index.html` | KatheBox, formerly Photo Culler (beta sign-up) |
 | `planner/index.html` | Dayframe planner (waitlist) |
-| `culler/pricing/index.html` | Photo Culler pricing |
+| `kathebox/pricing/index.html` | KatheBox pricing, trial and licence summary |
+| `culler/`, `culler/pricing/` | Redirects to `/kathebox/`; not in the sitemap |
 | `privacy/index.html`, `terms/index.html` | Privacy and terms |
 | `404.html` | Not found (noindex) |
 | `robots.txt`, `sitemap.xml` | Crawler rules (AI crawlers allowed) and page list |
@@ -34,6 +35,8 @@ Sign-up buttons are `mailto:hello@minchucreations.com` links until a Kit form ex
   which copies the repo to `_site/` minus `.git*`, `.github`, `README.md`, `_partials.html` and `brand/`.
 - Work happens on feature branches named `<type>-<TICKET>-<slug>` (`feature|bugfix|improvement|integrate`),
   merged into `main` by pull request.
+- Before merging to `main`, `grep -rn "OWNER TO DECIDE" --include='*.html' .` must print nothing: those notes mark open
+  choices in the draft pricing, licence and refund text.
 - A release is a tag `vX.Y.Z` on `main` with a GitHub Release describing what changed.
 
 ## SEO/AI checklist

@@ -1,13 +1,13 @@
 # Minchu Creations
 
-> Minchu Creations is a newly married couple in Bengaluru, India, building tools, apps and e-books for couples who are about to marry or just married. Products: Photo Culler, an offline Mac app that culls thousands of wedding and trip photos, then helps edit them, design an album, make a video and compress the folder (free beta); Dayframe, a daily planner for newly married couples (in development, waitlist); and e-books and guides (coming soon). Tagline: Little sparks for life together.
+> Minchu Creations is a newly married couple in Bengaluru, India, building tools, apps and e-books for couples who are about to marry or just married. Products: KatheBox, an offline Mac app that culls thousands of wedding and trip photos, then helps edit them, design an album, make a video and compress the folder (free beta); Dayframe, a daily planner for newly married couples (in development, waitlist); and e-books and guides (coming soon). Tagline: Little sparks for life together.
 
 *Minchu* (ಮಿಂಚು) means lightning in Kannada. Every product starts with a problem the two of us had ourselves. Contact: hello@minchucreations.com. Instagram: https://www.instagram.com/minchucreations/
 
 ## Products
 
-- [Photo Culler](https://minchucreations.com/culler/): Offline Mac app for wedding and trip photos: cull, edit, design an album, make a video, compress and restore a folder. Photos never leave your computer. Free in beta.
-- [Photo Culler pricing](https://minchucreations.com/culler/pricing/): Free while in beta, then a one-time purchase, not a subscription. Price not set yet.
+- [KatheBox](https://minchucreations.com/kathebox/) (formerly Photo Culler): Offline Mac app for wedding and trip photos: cull, edit, design an album, make a video, compress and restore a folder. Photos never leave your computer. Free in beta.
+- [KatheBox pricing](https://minchucreations.com/kathebox/pricing/): Free while in beta, then a free trial of 3 albums and a one-time purchase, not a subscription. Price not set yet.
 - [Dayframe](https://minchucreations.com/planner/): A daily planner for newly married couples that puts the whole day on one page with one day score. In development; join the waitlist.
 - [E-books and guides](https://minchucreations.com/#books): Coming soon. The first is an Indian home-cooking book, starting with dosa, for a new shared kitchen.
 
@@ -19,5 +19,5 @@
 ## Optional
 
 - [Full text for AI assistants](https://minchucreations.com/llms-full.txt): Brand story, product details and FAQs in one plain-text file.
-- [Privacy](https://minchucreations.com/privacy/): No accounts, no ads, no analytics on the website; Photo Culler works offline.
-- [Terms](https://minchucreations.com/terms/): Terms for the website and the free beta, in plain words.
+- [Privacy](https://minchucreations.com/privacy/): No accounts, no ads, no analytics on the website; KatheBox works offline.
+- [Terms](https://minchucreations.com/terms/): Terms for the website and the free beta, with draft licence and refund terms, in plain words.

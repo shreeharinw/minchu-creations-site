@@ -5,7 +5,7 @@
 Website: https://minchucreations.com/
 Contact: hello@minchucreations.com
 Instagram: https://www.instagram.com/minchucreations/
-Last updated: 13 December 2026
+Last updated: 25 December 2026
 
 ## Our story
 
@@ -30,7 +30,7 @@ We build tools, apps, e-books and other digital products that make everyday marr
 Each product starts with a problem we have had ourselves:
 
 - **Dayframe**, a planner. Our tasks, schedule, meals, money and notes lived in too many places. Dayframe puts the whole day in one frame.
-- **Photo culler.** Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
+- **KatheBox**, for photos and videos. Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
 - **E-books and guides.** These cover what we learned the hard way, written so the next couple doesn't have to.
 
 ### Who it is for
@@ -56,13 +56,13 @@ Couples of our age who are about to get married or have just got married. We mea
 | Spark | Small, bright ideas that make a big difference to daily life. |
 | Trust | Clear pricing, no dark patterns, respect for privacy. |
 
-## Photo Culler (beta)
+## KatheBox (beta, formerly Photo Culler)
 
-URL: https://minchucreations.com/culler/
+URL: https://minchucreations.com/kathebox/
 
-Photo Culler is an offline Mac app (Apple silicon) for thousands of wedding, honeymoon and trip photos. It culls them down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.
+KatheBox is an offline Mac app (Apple silicon) for thousands of wedding, honeymoon and trip photos. It culls them down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.
 
-We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. It is for couples first, and for wedding and event photographers too.
+We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. *Kathe* (ಕಥೆ) means story in Kannada, so KatheBox is a story box: a place to keep the story of your life without keeping every blurry frame of it. Until December 2026 it was called Photo Culler, and beta builds may still show that name. It is for couples first, and for wedding and event photographers too.
 
 How it works, four jobs in one app:
 
@@ -75,27 +75,27 @@ The app never changes or deletes your photos or videos. What it makes goes into 
 
 Works today: import a folder and its subfolders; cull, optionally using star ratings already in the files; review, keep or reject, and edit; album design and export of photos and print files; videos with a preview; compress and restore a folder; one job at a time with cancel.
 
-Coming: RAW and iPhone HEIC photos; faster video making for large albums; a signed installer; checkout for licences; automatic updates.
+Coming: RAW and iPhone HEIC photos; faster video making for large albums; a signed installer; a free trial of 3 albums, open to everyone; checkout for licences; automatic updates.
 
-Pricing (https://minchucreations.com/culler/pricing/): free while in beta. After that, a one-time purchase, not a subscription. The price is not set yet.
+Pricing (https://minchucreations.com/kathebox/pricing/): free while in beta. After that, a free trial of 3 albums (every feature, no time limit, no card), then a one-time purchase, not a subscription. The price is not set yet. Compress and restore stay free after the trial. Draft licence and refund terms: https://minchucreations.com/terms/
 
-### Photo Culler FAQ
+### KatheBox FAQ
 
 #### How do I sort thousands of wedding photos quickly?
 
-Put them all in one folder (subfolders are fine) and open it in Photo Culler. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.
+Put them all in one folder (subfolders are fine) and open it in KatheBox. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.
 
 #### What is the best way to remove duplicate and blurry photos?
 
-Let software do the first pass and keep the final say yourself. Photo Culler flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.
+Let software do the first pass and keep the final say yourself. KatheBox flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.
 
-#### Does Photo Culler upload my photos?
+#### Does KatheBox upload my photos?
 
-No. Photo Culler is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.
+No. KatheBox is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.
 
 #### Is it free?
 
-Yes, while it is in beta. After that it will be a one-time price, not a subscription. The price is not set yet. See pricing.
+Yes, while it is in beta. After that it will be a one-time price, not a subscription, with a free trial of 3 albums first. The price is not set yet. See pricing.
 
 #### Mac or Windows?
 
@@ -103,7 +103,7 @@ Mac only for now, on Apple silicon (M1 or later). There is no Windows version ye
 
 #### Does it delete anything?
 
-No. Photo Culler never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.
+No. KatheBox never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.
 
 #### Which file types does it read?
 
@@ -117,11 +117,15 @@ Not yet. Licence keys and checkout come after the beta. Join the beta list and y
 
 Yes, the basics: adjustment sliders and an automatic fix for the photos you picked. Edits are kept by the app and applied to what you export; your originals are never changed. A full edit still belongs in the editor you already use.
 
-### Photo Culler pricing FAQ
+### KatheBox pricing FAQ
 
 #### Is it a subscription?
 
-No. Photo Culler will be a one-time purchase. Pay once and it's yours.
+No. KatheBox will be a one-time purchase. Pay once and it's yours.
+
+#### Is there a free trial?
+
+There will be, when the app opens to everyone: every feature, on 3 albums, with no time limit and no card. After that, a new album needs a licence. The 3 albums you started stay open to you.
 
 #### How much will it cost?
 
@@ -133,7 +137,7 @@ Not yet. Licence keys and checkout come after the beta. Join the beta list and y
 
 #### What about refunds?
 
-Nothing is for sale yet. The refund terms will be published here and in the terms before checkout opens.
+Nothing is for sale yet. Our draft refund terms are on the terms page. We will finish them before checkout opens.
 
 ## Dayframe (in development)
 
@@ -177,7 +181,7 @@ What we learned the hard way, written so the next couple doesn't have to. The fi
 
 #### What is Minchu Creations?
 
-Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in development; Photo Culler, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
+Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in development; KatheBox, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
 
 #### Who makes it?
 
@@ -189,12 +193,12 @@ That is what we are building with Dayframe. Our tasks, schedule, meals, money an
 
 #### How do we sort thousands of wedding photos?
 
-We came back from our wedding with thousands of photos, so we built Photo Culler. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then a one-time price.
+We came back from our wedding with thousands of photos, so we built KatheBox. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then a one-time price.
 
 #### Do our photos or data leave our device?
 
-No. Photo Culler works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our privacy page.
+No. KatheBox works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our privacy page.
 
 ## Privacy, in short
 
-This website has no accounts, no adverts, no analytics and no tracking cookies. We only learn who you are if you email us. Photo Culler works on your own computer and we never receive your photos. Full policy: https://minchucreations.com/privacy/
+This website has no accounts, no adverts, no analytics and no tracking cookies. We only learn who you are if you email us. KatheBox works on your own computer and we never receive your photos. Full policy: https://minchucreations.com/privacy/

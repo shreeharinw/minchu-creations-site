@@ -112,6 +112,10 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
   letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--line); color: var(--ink-soft); }
 .tag-live { background: var(--bolt); color: #1a1c21; border-color: transparent; }
 
+/* a choice still open in a draft; none may be left when the page goes live (README) */
+.owner-note { display: inline-block; padding: 0.15em 0.6em; border-radius: 6px; background: var(--bolt); color: #1a1c21;
+  font-size: 0.9rem; line-height: 1.4; }
+
 /* header */
 .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 88%, transparent);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
@@ -160,7 +164,7 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
 
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* ---------- FAQ (culler, pricing) ---------- */
+/* ---------- FAQ (kathebox, pricing) ---------- */
 .faq { max-width: 48rem; margin-top: var(--s-6); border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
 .faq summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
@@ -177,3 +181,5 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
 .prose h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin-top: var(--s-7); }
 .prose ul { max-width: 62ch; padding-left: 1.2em; margin: 0 0 var(--s-4); }
 .prose li + li { margin-top: var(--s-2); }
+.prose .kicker + h2 { margin-top: 0; }
+.prose h3 { font-size: 1.15rem; margin-top: var(--s-5); }
