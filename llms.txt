@@ -7,7 +7,7 @@
 ## Products
 
 - [KatheBox](https://minchucreations.com/kathebox/) (formerly Photo Culler): Offline Mac app for wedding and trip photos: cull, edit, design an album, make a video, compress and restore a folder. Photos never leave your computer. Free in beta.
-- [KatheBox pricing](https://minchucreations.com/kathebox/pricing/): Free while in beta, then a free trial of 3 albums and a one-time purchase, not a subscription. Price not set yet.
+- [KatheBox pricing](https://minchucreations.com/kathebox/pricing/): Free while in beta, then a free trial of 3 albums and one price when sales open: ₹2,999 in India and $49 elsewhere, paid once, not a subscription. 14-day refunds. Not on sale yet.
 - [Dayframe](https://minchucreations.com/planner/): A daily planner for newly married couples that puts the whole day on one page with one day score. In development; join the waitlist.
 - [E-books and guides](https://minchucreations.com/#books): Coming soon. The first is an Indian home-cooking book, starting with dosa, for a new shared kitchen.
 
