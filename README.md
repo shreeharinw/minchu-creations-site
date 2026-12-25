@@ -17,7 +17,7 @@ Static site for Minchu Creations. Plain HTML and CSS, no build step, hosted on G
 | `assets/site.css`, `assets/site.js` | Shared design system and behaviour |
 | `_partials.html` | Head, header and footer to copy into new pages |
 | `assets/fonts/` | Nunito Sans (OFL), Latin subset of `brand/fonts/NunitoSans.ttf` |
-| `assets/logo/` | Logo SVGs copied from `brand/logo/svg/` |
+| `assets/logo/` | Minchu logo SVGs copied from `brand/logo/svg/`; KatheBox logo and mark copied from `branding/` in the `photo-culler` repo |
 | `favicon.*`, `icon-*.png`, `apple-touch-icon.png`, `og-1200x630.png`, `site.webmanifest` | Icons and share image from `brand/logo/` |
 
 Run locally (root-relative paths need a server):

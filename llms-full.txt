@@ -62,7 +62,7 @@ URL: https://minchucreations.com/kathebox/
 
 KatheBox is an offline Mac app (Apple silicon) for thousands of wedding, honeymoon and trip photos. It culls them down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.
 
-We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. *Kathe* (ಕಥೆ) means story in Kannada, so KatheBox is a story box: a place to keep the story of your life without keeping every blurry frame of it. Until December 2026 it was called Photo Culler, and beta builds may still show that name. It is for couples first, and for wedding and event photographers too.
+We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. *Kathe* (ಕಥೆ) means story in Kannada, so KatheBox is a story box: a place to keep the story of your life without keeping every blurry frame of it. The logo is photos going into a box whose two sides are also an open book. Until December 2026 it was called Photo Culler, and beta builds may still show that name. It is for couples first, and for wedding and event photographers too.
 
 How it works, four jobs in one app:
 
