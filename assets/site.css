@@ -115,10 +115,6 @@ p { margin: 0 0 var(--s-4); max-width: 62ch; }
   letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--line); color: var(--ink-soft); }
 .tag-live { background: var(--bolt); color: #1a1c21; border-color: transparent; }
 
-/* a choice still open in a draft; none may be left when the page goes live (README) */
-.owner-note { display: inline-block; padding: 0.15em 0.6em; border-radius: 6px; background: var(--bolt); color: #1a1c21;
-  font-size: 0.9rem; line-height: 1.4; }
-
 /* header */
 .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 88%, transparent);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }

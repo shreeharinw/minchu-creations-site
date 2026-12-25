@@ -35,8 +35,6 @@ Sign-up buttons are `mailto:hello@minchucreations.com` links until a Kit form ex
   which copies the repo to `_site/` minus `.git*`, `.github`, `README.md`, `_partials.html` and `brand/`.
 - Work happens on feature branches named `<type>-<TICKET>-<slug>` (`feature|bugfix|improvement|integrate`),
   merged into `main` by pull request.
-- Before merging to `main`, `grep -rn "OWNER TO DECIDE" --include='*.html' .` must print nothing: those notes mark open
-  choices in the draft pricing, licence and refund text.
 - A release is a tag `vX.Y.Z` on `main` with a GitHub Release describing what changed.
 
 ## SEO/AI checklist
