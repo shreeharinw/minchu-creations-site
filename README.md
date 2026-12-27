@@ -17,6 +17,7 @@ Static site for Minchu Creations. Plain HTML and CSS, no build step, hosted on G
 | `_partials.html` | Head, header and footer to copy into new pages |
 | `assets/fonts/` | Nunito Sans (OFL), Latin subset of `brand/fonts/NunitoSans.ttf` |
 | `assets/logo/` | Logo SVGs copied from `brand/logo/svg/` |
+| `assets/songs/` | Thumbnails for the YouTube story songs on the home page (`#songs`), 960 px WebP made from `output/<slug>.png` in the `Youtube videos` project; video ids are in its `youtube/uploaded.json` |
 | `favicon.*`, `icon-*.png`, `apple-touch-icon.png`, `og-1200x630.png`, `site.webmanifest` | Icons and share image from `brand/logo/` |
 
 Run locally (root-relative paths need a server):

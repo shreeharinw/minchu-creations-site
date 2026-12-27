@@ -93,6 +93,37 @@
   }
 
   /* ---------- our story ---------- */
+  /* ---------- story songs (YouTube) ---------- */
+  .songs-head { display: grid; gap: var(--s-4); margin-bottom: var(--s-6); }
+  .songs-head p { color: var(--ink-soft); margin: 0; }
+  @media (min-width: 768px) { .songs-head { grid-template-columns: 1.1fr 1fr; column-gap: var(--s-8); align-items: end; } }
+  .songs { display: grid; gap: var(--s-5); margin: 0; padding: 0; list-style: none; }
+  @media (min-width: 600px) { .songs { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1100px) { .songs { grid-template-columns: repeat(4, 1fr); } }
+  .song { position: relative; display: flex; flex-direction: column; }
+  .song-thumb { position: relative; order: -1; margin-bottom: var(--s-4); border-radius: var(--radius); overflow: hidden;
+    border: 1.5px solid var(--ink); background: var(--paper-2);
+    transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
+  .song-thumb img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+  .song:hover .song-thumb, .song:focus-within .song-thumb { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--bolt); }
+  /* play badge: fixed dark ink on gold, readable in both themes */
+  .song-thumb::after { content: ""; position: absolute; left: var(--s-3); top: var(--s-3); width: 36px; height: 36px;
+    border-radius: 999px; border: 1.5px solid #1a1c21;
+    background: var(--bolt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%231a1c21'/%3E%3C/svg%3E") center / 20px no-repeat; }
+  .song h3 { font-size: 1.25rem; margin-bottom: var(--s-2); }
+  .song h3 a { text-decoration: none; }
+  .song h3 a::after { content: ""; position: absolute; inset: 0; } /* the whole card is the link */
+  .song h3 a:focus-visible { outline: none; } /* ring the whole card, not just the title */
+  .song h3 a:focus-visible::after { outline: 3px solid var(--bolt-ink); outline-offset: 3px; border-radius: var(--radius); }
+  .song h3 a:hover { text-decoration: underline; text-decoration-color: var(--bolt); text-decoration-thickness: 3px; }
+  .song p { margin: 0 0 var(--s-2); color: var(--ink-soft); font-size: 0.98rem; line-height: 1.5; }
+  .song-meta span { white-space: nowrap; }
+  .song .song-meta { margin-top: auto; font: 700 0.75rem/1.4 var(--f-body); letter-spacing: 0.14em; text-transform: uppercase; }
+  .songs-foot { display: grid; gap: var(--s-4); margin-top: var(--s-6); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  .songs-foot .btn { justify-self: start; }
+  .songs-foot p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+  @media (min-width: 900px) { .songs-foot { grid-template-columns: 1fr auto; align-items: center; } }
+
   .story-grid { display: grid; gap: var(--s-6); }
   .story-copy p:first-of-type::first-letter { float: left; font: 900 4.2em/0.8 var(--f-display); padding: .06em .1em 0 0; color: var(--bolt-ink); }
   .story-card { position: relative; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s-5);
@@ -176,7 +207,7 @@
     }
    },
    "sameAs": [
-    "https://www.instagram.com/minchucreations/"
+    "https://www.instagram.com/minchucreations/", "https://www.youtube.com/@minchucreations"
    ]
   },
   {
@@ -287,7 +318,7 @@
         <p class="tagline">Little sparks for life together.</p>
       </div>
       <div class="hero-side">
-        <p class="lede">We are a newly married couple building tools, apps and e-books for couples who are about to marry or just married. Everything we make solves a problem we faced ourselves.</p>
+        <p class="lede">We are a newly married couple building tools, apps and e-books for couples who are about to marry or just married. Every tool we make solves a problem we faced ourselves.</p>
         <div class="cta-row">
           <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
           <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Early%20access">Get early access</a>
@@ -369,7 +400,50 @@
     </div>
   </section>
 
-  <!-- 4. our story -->
+  <!-- 4. story songs on YouTube -->
+  <section id="songs" class="section reveal" aria-labelledby="songs-title" style="padding-top: 0">
+    <div class="wrap">
+      <div class="songs-head">
+        <div>
+          <span class="kicker">On YouTube</span>
+          <h2 id="songs-title">Story songs for little ones.</h2>
+        </div>
+        <p>Not everything we make is for couples. The two of us also make original 3D animated story songs at home, for children aged 2 to 6, sung in English. Each one is two to three minutes long and built around one small idea a child can use the same day.</p>
+      </div>
+      <ul class="songs">
+        <li class="song">
+          <h3><a href="https://www.youtube.com/watch?v=WouuHbD_nWg">Piku Piku Pom Pom<span class="visually-hidden"> (watch on YouTube)</span></a></h3>
+          <p>Mini the red panda cub gets squeaky new red shoes, and a toe-tap-and-stomp dance to copy.</p>
+          <p class="song-meta">New shoes · <span>2 min 10 s</span></p>
+          <div class="song-thumb"><img src="/assets/songs/piku-pom-pom.webp" alt="A purple hippo, a goat, a red panda cub, a duck and a caterpillar dance in red shoes on a spotted blue stage." width="960" height="540" loading="lazy" decoding="async"></div>
+        </li>
+        <li class="song">
+          <h3><a href="https://www.youtube.com/watch?v=8ahx8dFRcl0">Achoo! Said the Elephant<span class="visually-hidden"> (watch on YouTube)</span></a></h3>
+          <p>A little elephant with a very big sneeze learns where a sneeze should go: into your elbow.</p>
+          <p class="song-meta">Covering a sneeze · <span>2 min 40 s</span></p>
+          <div class="song-thumb"><img src="/assets/songs/achoo.webp" alt="A purple elephant with a dandelion puff at the end of its trunk, in a green meadow." width="960" height="540" loading="lazy" decoding="async"></div>
+        </li>
+        <li class="song">
+          <h3><a href="https://www.youtube.com/watch?v=wHgcu-y2UOc">Chaka Chak<span class="visually-hidden"> (watch on YouTube)</span></a></h3>
+          <p>Moti the little crocodile and his friends brush in small circles, morning and night, then spit out the foam.</p>
+          <p class="song-meta">Brushing teeth · <span>2 min 29 s</span></p>
+          <div class="song-thumb"><img src="/assets/songs/chaka-chak.webp" alt="A small green crocodile holding a red toothbrush in a tiled bathroom." width="960" height="540" loading="lazy" decoding="async"></div>
+        </li>
+        <li class="song">
+          <h3><a href="https://www.youtube.com/watch?v=PvqrfPairnI">Dabba Dabba Ding Ding<span class="visually-hidden"> (watch on YouTube)</span></a></h3>
+          <p>Bholu the lion cub and three friends turn a steel tin, pan lids and a big pot into a kitchen band.</p>
+          <p class="song-meta">Making music · <span>2 min 22 s</span></p>
+          <div class="song-thumb"><img src="/assets/songs/dabba-ding-ding.webp" alt="A lion cub drumming on a steel pot in a bright kitchen." width="960" height="540" loading="lazy" decoding="async"></div>
+        </li>
+      </ul>
+      <div class="songs-foot">
+        <p>These four are sung in English. Hindi and Kannada versions of some songs are planned. Story, characters, lyrics and animation are our own work. The music and vocals are made with AI tools.</p>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@minchucreations">Watch on YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. our story -->
   <section id="story" class="section reveal" aria-labelledby="story-title" style="padding-top: 0">
     <div class="wrap story-grid">
       <div class="story-copy">
@@ -390,7 +464,7 @@
     </div>
   </section>
 
-  <!-- 5. promise and values -->
+  <!-- 6. promise and values -->
   <section class="section reveal" aria-labelledby="promise-title" style="padding-top: 0">
     <div class="wrap">
       <span class="kicker" id="promise-title">Our promise</span>
@@ -411,7 +485,7 @@
     </div>
   </section>
 
-  <!-- 6. built in public -->
+  <!-- 7. built in public -->
   <section class="public section reveal" aria-labelledby="public-title">
     <div class="wrap public-grid">
       <div>
@@ -430,7 +504,7 @@
     </div>
   </section>
 
-  <!-- 7. questions -->
+  <!-- 8. questions -->
   <section id="faq" class="section reveal" aria-labelledby="faq-title">
     <div class="wrap">
       <span class="kicker">Questions</span>
@@ -460,7 +534,7 @@
     </div>
   </section>
 
-  <!-- 8. sign-up band -->
+  <!-- 9. sign-up band -->
   <section class="signup reveal" aria-labelledby="signup-title">
     <div class="wrap signup-inner">
       <div>
