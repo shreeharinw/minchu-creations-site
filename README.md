@@ -6,9 +6,10 @@ Static site for Minchu Creations. Plain HTML and CSS, no build step, hosted on G
 |---|---|
 | `index.html` | Home |
 | `about/index.html` | About: the brand story |
-| `culler/index.html` | Photo Culler (beta sign-up) |
+| `kathebox/index.html` | KatheBox, formerly Photo Culler (beta sign-up) |
 | `planner/index.html` | Dayframe planner (waitlist) |
-| `culler/pricing/index.html` | Photo Culler pricing |
+| `kathebox/pricing/index.html` | KatheBox pricing, trial and licence summary |
+| `culler/`, `culler/pricing/` | Redirects to `/kathebox/`; not in the sitemap |
 | `privacy/index.html`, `terms/index.html` | Privacy and terms |
 | `404.html` | Not found (noindex) |
 | `robots.txt`, `sitemap.xml` | Crawler rules (AI crawlers allowed) and page list |
@@ -16,7 +17,7 @@ Static site for Minchu Creations. Plain HTML and CSS, no build step, hosted on G
 | `assets/site.css`, `assets/site.js` | Shared design system and behaviour |
 | `_partials.html` | Head, header and footer to copy into new pages |
 | `assets/fonts/` | Nunito Sans (OFL), Latin subset of `brand/fonts/NunitoSans.ttf` |
-| `assets/logo/` | Logo SVGs copied from `brand/logo/svg/` |
+| `assets/logo/` | Minchu logo SVGs copied from `brand/logo/svg/`; KatheBox logo and mark copied from `branding/` in the `photo-culler` repo |
 | `assets/songs/` | Thumbnails for the YouTube story songs on the home page (`#songs`), 960 px WebP made from `output/<slug>.png` in the `Youtube videos` project; video ids are in its `youtube/uploaded.json` |
 | `favicon.*`, `icon-*.png`, `apple-touch-icon.png`, `og-1200x630.png`, `site.webmanifest` | Icons and share image from `brand/logo/` |
 
