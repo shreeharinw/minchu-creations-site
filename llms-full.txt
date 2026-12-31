@@ -5,7 +5,9 @@
 Website: https://minchucreations.com/
 Contact: hello@minchucreations.com
 Instagram: https://www.instagram.com/theminchucreations/
-Last updated: 27 December 2026
+Facebook: https://www.facebook.com/theminchucreations
+Threads: https://www.threads.com/@theminchucreations
+Last updated: 31 December 2026
 
 ## Our story
 
@@ -29,7 +31,7 @@ We build tools, apps, e-books and other digital products that make everyday marr
 
 Each product starts with a problem we have had ourselves:
 
-- **Dayframe**, a planner. Our tasks, schedule, meals, money and notes lived in too many places. Dayframe puts the whole day in one frame.
+- **Just For You Planner**, a daily life planner. Our tasks, schedule, meals, money and notes lived in too many places. This planner puts the whole day on one page.
 - **KatheBox**, for photos and videos. Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
 - **E-books and guides.** These cover what we learned the hard way, written so the next couple doesn't have to.
 
@@ -42,8 +44,8 @@ Couples of our age who are about to get married or have just got married. We mea
 > Solutions we built for our own life, shared with couples like us.
 
 - **Real problems only.** If we haven't faced it, or couples we know haven't, we don't build it.
-- **Simple first.** Every product should save time from the first day, without a manual.
-- **Made for two.** We design for shared lives, not just for one person's productivity.
+- **Simple first.** Every product should make sense from the first day, without a manual.
+- **Made for married life.** We design for the home two people run, not only for work.
 - **Honest and private.** Your life's data belongs to you.
 
 ### Values
@@ -52,7 +54,7 @@ Couples of our age who are about to get married or have just got married. We mea
 |---|---|
 | Lived experience | Every product starts from a problem we or our friends really had. |
 | Simplicity | Fewer features, done well. Calm beats clever. |
-| Togetherness | Built for partners who plan, decide and share together. |
+| Togetherness | Made by a couple, with couples in mind. |
 | Spark | Small, bright ideas that make a big difference to daily life. |
 | Trust | Clear pricing, no dark patterns, respect for privacy. |
 
@@ -60,7 +62,7 @@ Couples of our age who are about to get married or have just got married. We mea
 
 URL: https://minchucreations.com/kathebox/
 
-KatheBox is an offline Mac app (Apple silicon) for thousands of wedding, honeymoon and trip photos. It culls them down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.
+KatheBox is an offline Mac app that helps you sort thousands of wedding photos, pick the best and design the album. It can also edit them, make a video and shrink the folder to save space. It needs a Mac with Apple silicon (M1 or later). Sorting and albums read only JPEG and PNG photos for now. Your photos never leave your computer.
 
 We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. *Kathe* (ಕಥೆ) means story in Kannada, so KatheBox is a story box: a place to keep the story of your life without keeping every blurry frame of it. The logo is photos going into a box whose two sides are also an open book. Until December 2026 it was called Photo Culler, and beta builds may still show that name. It is for couples first, and for wedding and event photographers too.
 
@@ -95,7 +97,7 @@ No. KatheBox is a desktop app. Your photos, thumbnails and decisions are all kep
 
 #### Is it free?
 
-Yes, while it is in beta. When sales open there will be a free trial of 3 albums, then one price: ₹2,999 in India and $49 elsewhere. You pay once. It is not a subscription. See pricing.
+Yes, while it is in beta. When sales open there will be a free trial of 3 albums, then one price: ₹2,999 in India and $49 elsewhere. You pay once. It is not a subscription. See KatheBox pricing.
 
 #### Mac or Windows?
 
@@ -143,37 +145,60 @@ Not yet. Licence keys and checkout come after the beta. Join the beta list and y
 
 You will have 14 days from the day you buy to ask for a refund, for any reason. Nothing is for sale yet, and the full draft wording is on the terms page.
 
-## Dayframe (in development)
+## Just For You Planner (not on sale yet)
 
-URL: https://minchucreations.com/planner/
+URL: https://minchucreations.com/just-for-you-planner/
 
-Dayframe is a daily planner for newly married couples, in development now. All ten screens (Today, Work, Calendar, Groceries, Meals, Self-care, Fitness, Notebook, Money, Rules) work in our own local build. It puts the whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is saved on your own device, needs no account and works offline. The web version comes first, then a desktop app. There is no release date or price yet; join the waitlist by emailing hello@minchucreations.com.
+Just For You Planner by Minchu Creations is a daily planner app for your laptop or desktop computer. It opens in Google Chrome or Microsoft Edge, works offline, and saves to a folder you choose. The whole day sits on one page and adds up to one score. It comes as a download: unzip the folder, open the planner in Google Chrome or Microsoft Edge, and choose your folder once. Everything you add is saved as a file in that folder. There is no account, and it works offline. It will be one payment, with no subscription. It is not on sale yet and the price is not set: email hello@minchucreations.com to hear when it is ready.
 
-### Dayframe FAQ
+The ten sections:
 
-#### What is Dayframe?
+- Today: your schedule, daily habits, reminders and day score
+- Work: tasks by day and week, with priorities, and unfinished tasks carried over
+- Calendar: a month view for your events, with a Google, Outlook or Apple calendar shown beside them if you want (read-only)
+- Meals: 1,263 recipes and a week plan. 1,199 are Indian and all vegetarian or vegan. Metric and US measures
+- Groceries: a shopping list you can fill from recipes, with amounts added up
+- Self-care: morning, night and other routines
+- Fitness: a weekly plan, a workout log and training days
+- Notebook: notes you can pin and search
+- Money: income, bills and spending by category
+- Rules: the rules you want to live by, marked kept or missed
 
-Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in development now.
+Limits: it is not a phone app. It does not sync between devices or between two people. In Safari and Firefox it cannot save to a folder and is kept in the browser, with Back up and Restore buttons. Showing an outside calendar needs a small helper program that comes in the folder and runs on your computer; some work computers do not allow it, and the planner works without it. Licence: for your personal use, on any of your own computers.
 
-#### Is there a planner app for newly married couples?
+### Just For You Planner FAQ
 
-That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in development, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works.
+#### What is a life planner app?
 
-#### Is it free?
+A planner that keeps your schedule, tasks, habits, money and notes in one place instead of several apps.
 
-We have not decided on pricing yet. When we do, the waitlist hears first, and the price will be clear, with no tricks.
+#### Can I buy Just For You Planner now?
 
-#### Where is my data stored?
+Not yet, and we have not set the price. It will be one payment. Email hello@minchucreations.com and we will write to you when it is ready.
 
-On your own device, not on our servers. There is no account, so we never see your day.
+#### Is there a subscription?
 
-#### When can we use it?
+No. You pay once.
 
-Not yet. All ten screens of Dayframe work in our own local build. The public web version comes next, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try.
+#### Does this planner work without the internet?
 
-#### Does it work offline?
+Yes. After you download the file, it opens and saves without a connection.
 
-Yes, in our build. Dayframe saves your day on your own device and needs no server, and the public version will work the same way.
+#### Where is my data?
+
+In your own Just For You Planner folder, in a file called my-planner-data.json. There is no account.
+
+#### Does it work on a phone?
+
+No. It is made for Google Chrome or Microsoft Edge on a laptop or desktop computer, and it does not sync between devices.
+
+#### Can I use it after 2027?
+
+Yes. It follows the real date and has no end year.
+
+#### Can it open when I start my browser?
+
+Yes. Settings shows the steps for Chrome, Edge, Firefox and Safari.
 
 ## E-books and guides (coming soon)
 
@@ -181,19 +206,6 @@ URL: https://minchucreations.com/#books
 
 What we learned the hard way, written so the next couple doesn't have to. The first one in the works is an Indian home-cooking book, starting with dosa, for a new shared kitchen.
 
-## Questions couples ask us
-
-#### What is Minchu Creations?
-
-Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in development; KatheBox, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
-
-#### Who makes it?
-
-The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram and LinkedIn, and you can write to us at hello@minchucreations.com. Read our story.
-
-#### Is there a planner for newly married couples?
-
-That is what we are building with Dayframe. Our tasks, schedule, meals, money and notes lived in too many places, and most planners are made for one person at work. Dayframe puts the whole day in one frame, for two people running a home. It is in design now, so join the waitlist and tell us what you need.
 ## Story songs for children (YouTube)
 
 Minchu Creations also makes original 3D animated story songs for children aged 2 to 6. Each song is two to three minutes long and built around one small idea a child can use the same day. They are on YouTube at https://www.youtube.com/@minchucreations
@@ -207,14 +219,27 @@ The first four songs, sung in English:
 
 Hindi and Kannada versions of some songs are planned. Story, characters, lyrics and animation are original work by Minchu Creations; the music and vocals are made with AI tools.
 
+## Questions couples ask us
+
+#### What is Minchu Creations?
+
+Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means KatheBox, an offline Mac app for photos and videos, in free beta; Just For You Planner, a daily life planner for your computer, not on sale yet; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
+
+#### Who makes it?
+
+The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram, and you can write to us at hello@minchucreations.com. Read our story.
+
+#### Is there a planner for newly married couples?
+
+We made Just For You Planner because our tasks, schedule, meals, money and notes lived in too many places. It puts the whole day on one page on your laptop or desktop. It does not sync between devices or between two people, and it is not on sale yet. Email us and we will write when it is ready.
 
 #### How do we sort thousands of wedding photos?
 
 We came back from our wedding with thousands of photos, so we built KatheBox. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then ₹2,999 in India and $49 elsewhere, paid once.
 
-#### Do our photos or data leave our device?
+#### Where do our photos and data go?
 
-No. KatheBox works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our privacy page.
+Not to us. KatheBox works offline on your own computer, and your photos never leave it. Just For You Planner has no account and saves to a file in a folder you choose on your own computer. See our privacy page.
 
 ## Privacy, in short
 

@@ -7,25 +7,29 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<title>KatheBox pricing: free in beta, then pay once</title>
-<meta name="description" content="KatheBox is free while it is in beta. When sales open it will cost ₹2,999 in India and $49 elsewhere, paid once, with 14-day refunds. No subscription.">
+<title>KatheBox Pricing: Free in Beta, Then Pay Once</title>
+<meta name="description" content="KatheBox is free in beta. When sales open it will cost ₹2,999 in India and $49 elsewhere, paid once for one computer. Refunds within 14 days.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="KatheBox pricing">
-<meta property="og:description" content="KatheBox is free while it is in beta. When sales open it will cost ₹2,999 in India and $49 elsewhere, paid once, with 14-day refunds. No subscription.">
+<meta property="og:title" content="KatheBox Pricing: Free in Beta, Then Pay Once">
+<meta property="og:description" content="KatheBox is free in beta. When sales open it will cost ₹2,999 in India and $49 elsewhere, paid once for one computer. Refunds within 14 days.">
 <meta property="og:site_name" content="Minchu Creations">
 <meta property="og:url" content="https://minchucreations.com/kathebox/pricing/">
-<meta property="og:image" content="https://minchucreations.com/og-1200x630.png">
+<meta property="og:image" content="https://minchucreations.com/og-kathebox.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KatheBox logo beside a grid of sorted photos, by Minchu Creations">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://minchucreations.com/kathebox/pricing/">
 
 <style>
   /* pricing page only; colours come from site.css variables */
-  .price-title { font-size: clamp(2.4rem, 7vw, 4.5rem); max-width: 16ch; }
+  .price-title { font-size: clamp(2.4rem, 7vw, 4.5rem); max-width: 20ch; }
   .plans { display: grid; gap: var(--s-5); margin-top: var(--s-7); }
   @media (min-width: 900px) { .plans { grid-template-columns: repeat(3, 1fr); } }
+  .plans .card:first-child { border-top: 6px solid var(--bolt); }
   .plans h2 { font-size: 1rem; margin-bottom: var(--s-3); }
   .plans ul { padding-left: 1.2em; margin: 0 0 var(--s-5); }
   .plans li { margin-bottom: var(--s-2); }
@@ -58,61 +62,6 @@
      "item": "https://minchucreations.com/kathebox/pricing/"
     }
    ]
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://minchucreations.com/kathebox/pricing/#faq",
-   "url": "https://minchucreations.com/kathebox/pricing/",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Is it a subscription?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. KatheBox will be a one-time purchase: one payment for one computer, with no end date."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is there a free trial?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "There will be, when the app opens to everyone: every feature, on 3 albums, with no time limit and no card. After that, a new album needs a licence. The 3 albums you started stay open to you."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How much will it cost?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "₹2,999 in India and $49 elsewhere, paid once. It is the same price for everyone, and it applies when sales open."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I move my licence to a new computer?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. A licence is for one computer and cannot be moved. If you change computers, the new one needs a new licence, at the price on this page."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I buy it today?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What about refunds?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "You will have 14 days from the day you buy to ask for a refund, for any reason. Nothing is for sale yet, and the full draft wording is on the terms page."
-     }
-    }
-   ]
   }
  ]
 }
@@ -124,8 +73,8 @@
   <div class="wrap">
     <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
     <nav class="nav" aria-label="Main">
-      <a href="/kathebox/" aria-current="page">KatheBox</a>
-      <a href="/planner/">Dayframe</a>
+      <a href="/kathebox/" aria-current="true">KatheBox</a>
+      <a href="/just-for-you-planner/">Just For You Planner</a>
       <a href="/#books">Books</a>
       <a href="/about/">About</a>
     </nav>
@@ -139,8 +88,8 @@
     </div>
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
-    <a href="/kathebox/" aria-current="page">KatheBox</a>
-    <a href="/planner/">Dayframe</a>
+    <a href="/kathebox/" aria-current="true">KatheBox</a>
+    <a href="/just-for-you-planner/">Just For You Planner</a>
     <a href="/#books">Books</a>
     <a href="/about/">About</a>
   </nav>
@@ -150,8 +99,7 @@
   <section class="section" aria-labelledby="price-title">
     <div class="wrap">
       <img class="product-logo show-light" src="/assets/logo/kathebox-logo-on-light.svg" alt="" width="207" height="48"><img class="product-logo show-dark" src="/assets/logo/kathebox-logo-on-dark.svg" alt="" width="207" height="48">
-      <span class="kicker">KatheBox · Pricing</span>
-      <h1 id="price-title" class="price-title">Free in beta. One price after.</h1>
+      <h1 id="price-title" class="price-title">KatheBox pricing: free in beta, one price after</h1>
       <p class="lede">We'd rather be plain about money. <a href="/kathebox/">KatheBox</a> is free while it is in beta. When sales open there will be a free trial of 3 albums, then one price for everyone: ₹2,999 in India and $49 elsewhere. You pay once for one computer, and it is not a subscription. It is not on sale yet. Last updated: 25 December 2026.</p>
 
       <div class="plans">
@@ -233,9 +181,8 @@
   <hr class="rule">
 
   <section class="section" aria-labelledby="faq-title">
-    <div class="wrap">
-      <span class="kicker">Questions</span>
-      <h2 id="faq-title">About paying.</h2>
+    <div class="wrap faq-wrap">
+      <h2 id="faq-title">Questions about paying</h2>
       <div class="faq">
         <details>
           <summary>Is it a subscription?</summary>
@@ -262,7 +209,17 @@
           <p>You will have 14 days from the day you buy to ask for a refund, for any reason. Nothing is for sale yet, and the full draft wording is on the <a href="/terms/#refunds">terms page</a>.</p>
         </details>
       </div>
-      <p><a href="/kathebox/">Back to KatheBox</a>: what it does, who it's for and what works today.</p>
+    </div>
+  </section>
+
+  <section class="signup" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">It costs nothing to try it now.</h2>
+      <p>Join the free beta, or read what it does, who it's for and what works today.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:hello@minchucreations.com?subject=KatheBox%20beta">Join the free beta</a>
+        <a class="btn btn-ghost" href="/kathebox/">See what KatheBox does</a>
+      </div>
     </div>
   </section>
 </main>
@@ -275,14 +232,17 @@
     </div>
     <nav aria-label="Products">
       <a href="/kathebox/">KatheBox</a>
-      <a href="/kathebox/pricing/" aria-current="page">Pricing</a>
-      <a href="/planner/">Dayframe</a>
+      <a href="/kathebox/pricing/" aria-current="page">KatheBox pricing</a>
+      <a href="/just-for-you-planner/">Just For You Planner</a>
       <a href="/#books">Books</a>
+      <a href="/#songs">Story songs</a>
       <a href="/about/">About</a>
     </nav>
     <nav aria-label="Contact">
       <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
       <a href="https://www.instagram.com/theminchucreations/">Instagram</a>
+      <a href="https://www.facebook.com/theminchucreations">Facebook</a>
+      <a href="https://www.threads.com/@theminchucreations">Threads</a>
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
     </nav>

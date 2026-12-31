@@ -2,6 +2,7 @@
 (function () {
   const root = document.documentElement;
   const KEY = "mc-theme";
+  root.classList.add("js"); // site.css hides .reveal items only when this script runs
 
   try {
     const saved = localStorage.getItem(KEY);

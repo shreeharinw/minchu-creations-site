@@ -7,92 +7,42 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<title>Minchu Creations: tools for newlyweds, built by newlyweds</title>
-<meta name="description" content="A newly married couple in Bengaluru building tools for newlyweds: Dayframe, a daily planner for couples, and KatheBox, an offline wedding photo sorter.">
+<title>Minchu Creations: Tools for Newlyweds, Made by Newlyweds</title>
+<meta name="description" content="We are a newly married couple in Bengaluru. We make a wedding photo app for Mac and a daily planner for your laptop. An Indian cooking e-book is next.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Minchu Creations">
-<meta property="og:title" content="Minchu Creations: tools for newlyweds, built by newlyweds">
+<meta property="og:title" content="Minchu Creations: Tools for Newlyweds, Made by Newlyweds">
 <meta property="og:description" content="A newly married couple building tools, apps and e-books for couples who are about to marry or just married. Little sparks for life together.">
 <meta property="og:url" content="https://minchucreations.com/">
 <meta property="og:image" content="https://minchucreations.com/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Minchu Creations logo: an M with a gold lightning bolt inside a ring">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://minchucreations.com/">
 <style>
-  /* ---------- hero ---------- */
-  .hero { position: relative; padding-block: var(--s-7) var(--s-8); overflow: hidden; }
-  .hero-grid { display: grid; gap: var(--s-6); }
-  .masthead { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5);
-    border-bottom: 2px solid var(--ink); padding-bottom: var(--s-4); }
-  .masthead .kn { font-size: clamp(3.6rem, 17vw, 11rem); line-height: 1.15; color: var(--ink); }
-  .masthead-mark { width: clamp(4.5rem, 17vw, 9.5rem); height: auto; flex: none; }
-  .masthead-gloss { flex-basis: 100%; margin: 0; font: 400 0.95rem/1.35 var(--f-body); color: var(--ink-soft); }
-  .masthead-gloss b { display: block; font: 700 0.72rem/1.2 var(--f-body);
-    letter-spacing: 0.16em; text-transform: uppercase; color: var(--bolt-ink); }
-  @media (min-width: 768px) { .masthead-gloss { position: absolute; right: 0; top: 0; text-align: right; flex-basis: auto; max-width: 16rem; } }
+  /* two products in one picture: the planner behind, KatheBox in front */
+  .hero-duo { padding-bottom: 24%; }
+  .hero-duo .shot:first-of-type { width: 92%; }
+  .hero-duo .shot:last-of-type { position: absolute; right: 0; bottom: 0; width: 62%; }
 
-  .hero h1 { max-width: 13ch; font-size: clamp(2.5rem, 8vw, 5.6rem); }
-  /* gold marker with fixed dark ink: readable in both themes (light text on gold is not) */
-  .hero h1 em { font-style: normal; background: var(--bolt); color: #1a1c21; padding: 0 .12em; border-radius: 8px;
-    -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-  .tagline { margin: var(--s-4) 0 0; font: 700 clamp(1.15rem, 2.6vw, 1.5rem)/1.3 var(--f-display); color: var(--bolt-ink); }
-  .hero-side { display: grid; gap: var(--s-5); align-content: end; }
-  .cta-row { display: flex; flex-wrap: wrap; gap: var(--s-3); }
-  .dateline { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: 0; padding: var(--s-4) 0 0;
-    border-top: 1px solid var(--line); font: 700 0.75rem/1.4 var(--f-body); letter-spacing: 0.14em;
-    text-transform: uppercase; color: var(--ink-soft); list-style: none; }
-  @media (min-width: 900px) {
-    .hero { padding-block: var(--s-8) var(--s-9); }
-    .hero-grid { grid-template-columns: 1.35fr 1fr; column-gap: var(--s-8); align-items: end; }
-    .masthead { grid-column: 1 / -1; }
-  }
+  .facts { border-block: 1px solid var(--line); background: var(--card); }
+  .facts ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-3) var(--s-5); padding: var(--s-5) 0; list-style: none; }
+  .facts li { font: 750 1.1rem/1.3 var(--f-display); }
+  @media (max-width: 767px) { .facts ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-  /* ---------- the problem: a shared life, scattered ---------- */
-  .mess { background: var(--paper-2); }
-  .mess-grid { display: grid; gap: var(--s-6); }
-  .mess h2 { max-width: 18ch; }
-  .scatter { display: flex; flex-wrap: wrap; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
-  .scatter li { padding: 0.55em 1em; border-radius: 10px; background: var(--card); border: 1px solid var(--line);
-    box-shadow: var(--shadow); font-weight: 700; transform: rotate(var(--r, 0deg)); }
-  .scatter li:nth-child(3n+1) { --r: -2deg; }
-  .scatter li:nth-child(3n+2) { --r: 1.5deg; }
-  .scatter li:nth-child(4n) { --r: -0.5deg; border-style: dashed; }
-  .scatter .hot { background: var(--bolt); color: #1a1c21; border-color: transparent; }
-  .mess-turn { font: 750 clamp(1.3rem, 3vw, 1.7rem)/1.3 var(--f-display); max-width: 30ch; margin-top: var(--s-5); }
-  @media (min-width: 900px) { .mess-grid { grid-template-columns: 1fr 1fr; gap: var(--s-8); align-items: center; } }
+  .after-tiles { margin-top: var(--s-6); }
 
-  /* ---------- products: a contents page ---------- */
-  .contents-head { display: grid; gap: var(--s-3); margin-bottom: var(--s-6); }
-  .contents-head p { color: var(--ink-soft); margin: 0; }
-  @media (min-width: 768px) {
-    .contents-head { grid-template-columns: 1fr auto; align-items: end; }
-    .contents-head p { text-align: right; max-width: 28ch; }
-  }
-  .toc { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
-  .toc-item { position: relative; display: grid; gap: var(--s-3); padding-block: var(--s-6); border-bottom: 1px solid var(--line); }
-  .toc-num { font: 900 clamp(3.2rem, 13vw, 7rem)/0.85 var(--f-display); letter-spacing: -0.05em;
-    color: transparent; -webkit-text-stroke: 1.5px var(--ink); transition: color .3s var(--ease); }
-  .toc-item:hover .toc-num, .toc-item:focus-within .toc-num { color: var(--bolt); }
-  .toc-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-2) var(--s-3); margin: 0 0 var(--s-2); }
-  .toc-title a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-  .toc-title a:hover { text-decoration: underline; text-decoration-color: var(--bolt); text-decoration-thickness: 3px; }
-  .toc-body p { color: var(--ink-soft); }
-  .toc-more { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; font-weight: 700; color: var(--ink); }
-  .toc-more span { transition: transform .2s var(--ease); }
-  .toc-more:hover span { transform: translateX(4px); }
-  .toc-note { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
-  .tag-beta { background: var(--bolt); color: #1a1c21; border-color: transparent; }
-  .tag-design { border-style: dashed; color: var(--ink); }
-  .tag-soon { border-color: var(--kumkum); color: var(--kumkum); }
-  @media (min-width: 768px) {
-    .toc-item { grid-template-columns: 9rem 1fr 15rem; column-gap: var(--s-6); align-items: start; }
-    .toc-aside { padding-left: var(--s-5); border-left: 1px solid var(--line); }
-    .toc-item:nth-child(2) { padding-left: var(--s-8); }
-  }
+  .dosa { width: min(100%, 20rem); height: auto; margin-inline: auto; }
+  .dosa .tawa { fill: var(--ink); }
+  .dosa .batter { fill: var(--bolt); }
+  .dosa .swirl { fill: none; stroke: #1a1c21; stroke-opacity: .55; stroke-width: 3; stroke-linecap: round; }
+  :root[data-theme="dark"] .dosa .tawa { fill: #2a2d35; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .dosa .tawa { fill: #2a2d35; } }
 
-  /* ---------- our story ---------- */
   /* ---------- story songs (YouTube) ---------- */
   .songs-head { display: grid; gap: var(--s-4); margin-bottom: var(--s-6); }
   .songs-head p { color: var(--ink-soft); margin: 0; }
@@ -124,62 +74,15 @@
   .songs-foot p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
   @media (min-width: 900px) { .songs-foot { grid-template-columns: 1fr auto; align-items: center; } }
 
-  .story-grid { display: grid; gap: var(--s-6); }
-  .story-copy p:first-of-type::first-letter { float: left; font: 900 4.2em/0.8 var(--f-display); padding: .06em .1em 0 0; color: var(--bolt-ink); }
-  .story-card { position: relative; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s-5);
-    transform: rotate(-1.2deg); }
-  .story-card::before { content: ""; position: absolute; top: -12px; left: 50%; width: 90px; height: 24px; transform: translateX(-50%) rotate(2deg);
-    background: color-mix(in srgb, var(--bolt) 70%, transparent); }
-  .story-card dl { margin: 0; display: grid; gap: var(--s-3); }
-  .story-card dt { font: 700 0.72rem/1.2 var(--f-body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
-  .story-card dd { margin: 0; font: 700 1.2rem/1.3 var(--f-display); overflow-wrap: anywhere; }
-  .story-card dd + dt { padding-top: var(--s-3); border-top: 1px dashed var(--line); }
-  @media (min-width: 900px) { .story-grid { grid-template-columns: 1.4fr 1fr; gap: var(--s-8); align-items: center; } }
-
-  /* ---------- promise + values ---------- */
-  .promise-quote { margin: 0 0 var(--s-6); padding-left: var(--s-5); border-left: 4px solid var(--bolt);
-    font: 800 clamp(1.6rem, 4.4vw, 2.8rem)/1.15 var(--f-display); letter-spacing: -0.02em; max-width: 24ch; }
-  .promises { display: grid; gap: var(--s-4); margin: 0; padding: 0; list-style: none; counter-reset: p; }
-  .promises li { counter-increment: p; }
-  .promises h3 { font-size: 1.25rem; margin-bottom: var(--s-2); }
-  .promises h3::before { content: "0" counter(p); display: block; margin-bottom: var(--s-3);
-    font: 800 0.8rem/1 var(--f-body); letter-spacing: .14em; color: var(--bolt-ink); }
-  .promises p { margin: 0; color: var(--ink-soft); }
-  @media (min-width: 700px) { .promises { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 1000px) { .promises { grid-template-columns: repeat(4, 1fr); } }
-  .values-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); margin-top: var(--s-6);
-    padding-top: var(--s-4); border-top: 1px solid var(--line); color: var(--ink-soft); }
-  .values-line ul { display: contents; list-style: none; }
-  .values-line li { font-weight: 800; color: var(--ink); }
-  .values-line li + li::before { content: "·"; margin-right: var(--s-4); color: var(--bolt-ink); }
-  .values-line a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--ink); }
-
-  /* ---------- built in public ---------- */
-  .public { background: var(--ink); color: var(--paper); position: relative; overflow: hidden; }
-  .public .kicker { color: var(--paper); opacity: .8; }
-  .public-grid { display: grid; gap: var(--s-6); align-items: center; }
-  .manifesto { font: 800 clamp(1.6rem, 4.6vw, 2.9rem)/1.15 var(--f-display); letter-spacing: -0.02em; margin: 0; max-width: 30ch; }
-  .manifesto span { display: block; }
-  .manifesto span:nth-child(2) { padding-left: 1.2em; }
-  .manifesto span:nth-child(3) { padding-left: 2.4em; }
-  /* gold highlight with fixed dark ink: readable whichever way --ink/--paper flip */
-  .manifesto mark { background: var(--bolt); color: #1a1c21; padding: 0 .15em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-  .public .btn-primary { background: var(--bolt); color: #1a1c21; border-color: var(--bolt); box-shadow: 4px 4px 0 var(--paper); }
-  .public .btn-primary:hover { box-shadow: 6px 6px 0 var(--paper); }
-  .public .btn-ghost { color: var(--paper); border-color: var(--paper); }
-  .public .btn-ghost:hover { background: color-mix(in srgb, var(--paper) 12%, transparent); }
-  .public :focus-visible { outline-color: var(--bolt); }
-  @media (min-width: 900px) { .public-grid { grid-template-columns: 1fr auto; } }
-
-  /* ---------- sign-up band ---------- */
-  .signup { background: var(--bolt); color: #1a1c21; }
-  .signup-inner { display: grid; gap: var(--s-5); padding-block: var(--s-8); }
-  .signup h2 { margin: 0; max-width: 16ch; }
-  .signup p { margin: 0; color: #1a1c21; }
-  .signup .btn { border-color: #1a1c21; background: #1a1c21; color: #f5b800; box-shadow: 4px 4px 0 rgba(26, 28, 33, .25); }
-  .signup .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 rgba(26, 28, 33, .25); }
-  .signup :focus-visible { outline-color: #1a1c21; }
-  @media (min-width: 900px) { .signup-inner { grid-template-columns: 1fr auto; align-items: end; } }
+  /* ---------- our story ---------- */
+  .story-word { margin: 0 0 var(--s-4); max-width: none; font-size: clamp(4.5rem, 18vw, 12rem); line-height: 1.2; color: var(--bolt); }
+  .scatter { display: flex; flex-wrap: wrap; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
+  .scatter li { padding: 0.55em 1em; border-radius: 10px; background: var(--card); border: 1px solid var(--line);
+    font-weight: 700; transform: rotate(var(--r, 0deg)); }
+  .scatter li:nth-child(3n+1) { --r: -2deg; }
+  .scatter li:nth-child(3n+2) { --r: 1.5deg; }
+  .scatter li:nth-child(4n) { --r: -0.5deg; border-style: dashed; }
+  .scatter .hot { background: var(--bolt); color: #1a1c21; border-color: transparent; }
 </style>
 <script type="application/ld+json">
 {
@@ -189,7 +92,6 @@
    "@type": "Organization",
    "@id": "https://minchucreations.com/#org",
    "name": "Minchu Creations",
-   "alternateName": "Minchu",
    "url": "https://minchucreations.com/",
    "logo": "https://minchucreations.com/icon-512.png",
    "image": "https://minchucreations.com/og-1200x630.png",
@@ -217,59 +119,12 @@
    "@type": "WebSite",
    "@id": "https://minchucreations.com/#website",
    "name": "Minchu Creations",
-   "alternateName": "Minchu",
+   "alternateName": "minchucreations.com",
    "url": "https://minchucreations.com/",
    "inLanguage": "en",
    "publisher": {
     "@id": "https://minchucreations.com/#org"
    }
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://minchucreations.com/#faq",
-   "url": "https://minchucreations.com/",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What is Minchu Creations?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in development; KatheBox, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who makes it?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram and LinkedIn, and you can write to us at hello@minchucreations.com. Read our story."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is there a planner for newly married couples?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "That is what we are building with Dayframe. Our tasks, schedule, meals, money and notes lived in too many places, and most planners are made for one person at work. Dayframe puts the whole day in one frame, for two people running a home. It is in design now, so join the waitlist and tell us what you need."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do we sort thousands of wedding photos?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We came back from our wedding with thousands of photos, so we built KatheBox. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then ₹2,999 in India and $49 elsewhere, paid once."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do our photos or data leave our device?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. KatheBox works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our privacy page."
-     }
-    }
-   ]
   }
  ]
 }
@@ -282,7 +137,7 @@
     <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
     <nav class="nav" aria-label="Main">
       <a href="/kathebox/">KatheBox</a>
-      <a href="/planner/">Dayframe</a>
+      <a href="/just-for-you-planner/">Just For You Planner</a>
       <a href="/#books">Books</a>
       <a href="/about/">About</a>
     </nav>
@@ -297,114 +152,116 @@
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
     <a href="/kathebox/">KatheBox</a>
-    <a href="/planner/">Dayframe</a>
+    <a href="/just-for-you-planner/">Just For You Planner</a>
     <a href="/#books">Books</a>
     <a href="/about/">About</a>
   </nav>
 </header>
 
-<div class="flash" aria-hidden="true"></div>
-
 <main id="main">
   <!-- 1. hero -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="masthead">
-        <span class="kn" lang="kn">ಮಿಂಚು</span>
-        <img class="masthead-mark show-light" src="/assets/logo/minchu-mark-on-light.svg" alt="" width="152" height="152">
-        <img class="masthead-mark show-dark" src="/assets/logo/minchu-mark-on-dark.svg" alt="" width="152" height="152">
-        <p class="masthead-gloss"><b>Kannada</b>min-chu, n.<br>lightning; a flash of light, a spark</p>
-      </div>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
       <div>
-        <span class="kicker">Minchu Creations · Bengaluru</span>
-        <h1>Tools for newlyweds, <em>built by newlyweds.</em></h1>
-        <p class="tagline">Little sparks for life together.</p>
-      </div>
-      <div class="hero-side">
-        <p class="lede">We are a newly married couple building tools, apps and e-books for couples who are about to marry or just married. Every tool we make solves a problem we faced ourselves.</p>
-        <div class="cta-row">
-          <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
-          <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=Early%20access">Get early access</a>
+        <span class="kicker"><span><span class="kn" lang="kn">ಮಿಂಚು</span> (min-chu), Kannada for lightning</span></span>
+        <h1 id="hero-title">Tools for newlyweds, built by newlyweds.</h1>
+        <p class="lede">We are a newly married couple in Bengaluru. We make an app for the thousands of photos a wedding leaves behind, a planner for the days after it, and small things for a shared home.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">See what we make</a>
           <a class="btn btn-ghost" href="/about/">Read our story</a>
         </div>
-        <ul class="dateline">
-          <li>Apps</li><li>E-books</li><li>Made for two</li><li>Made in Bengaluru</li>
-        </ul>
+      </div>
+      <div class="hero-art hero-duo">
+        <div class="shot" style="--zm: 1.5"><img class="show-light" src="/assets/planner/today-laptop.webp" alt="Just For You Planner on a laptop: the Today page with the day score, schedule and habits." width="1440" height="900" fetchpriority="high"><img class="show-dark" src="/assets/planner/today-laptop-dark.webp" alt="Just For You Planner on a laptop: the Today page with the day score, schedule and habits." width="1440" height="900" loading="lazy" decoding="async"></div>
+        <div class="shot" style="--zm: 1.6; --ar: 1440/755"><img src="/assets/kathebox/cull-review.webp" alt="KatheBox: a grid of photos, the kept ones marked in green and the rejects in red." width="1440" height="755" fetchpriority="high"></div>
       </div>
     </div>
   </section>
 
-  <!-- 2. the problem -->
-  <section class="mess section reveal" aria-labelledby="mess-title">
-    <div class="wrap mess-grid">
-      <div>
-        <span class="kicker">Why we started</span>
-        <h2 id="mess-title">A shared life, spread across five apps and three notebooks.</h2>
-        <p>When we got married, we found out how much a shared life asks of two people. Nobody really prepares you for running a home together.</p>
-        <p>Most tools are built for one person at work, not for two people building a life. So we started building what we needed. Then our friends who had just married, or were about to, told us they had the same problems.</p>
-      </div>
-      <div>
-        <ul class="scatter" aria-label="What a shared life asks of two people">
-          <li>Two calendars</li>
-          <li>Two sets of bills</li>
-          <li>Groceries</li>
-          <li>Meals</li>
-          <li>Families</li>
-          <li>Festivals</li>
-          <li>Trips</li>
-          <li class="hot">Thousands of photos</li>
-          <li>A to-do list in five apps</li>
-          <li>Three notebooks</li>
-        </ul>
-        <p class="mess-turn">That is why Minchu Creations exists.</p>
-      </div>
-    </div>
+  <!-- 2. what both apps have in common -->
+  <section class="facts" aria-label="What both apps have in common">
+    <ul class="wrap">
+      <li>Works offline</li><li>No account</li><li>Files stay in your own folders</li><li>Pay once, no subscription</li>
+    </ul>
   </section>
 
-  <!-- 3. what we're making -->
-  <section id="work" class="section reveal" aria-labelledby="work-title">
-    <div class="wrap">
-      <div class="contents-head">
-        <div>
-          <span class="kicker">What we're making</span>
-          <h2 id="work-title">Each one starts with a problem we had.</h2>
+  <!-- 3. KatheBox -->
+  <section id="work" class="section night" aria-labelledby="kathebox-title">
+    <div class="wrap split">
+      <div>
+        <img class="product-logo" src="/assets/logo/kathebox-logo-on-dark.svg" alt="KatheBox" width="207" height="48" loading="lazy">
+        <h2 id="kathebox-title">Thousands of photos. Keep the best ones.</h2>
+        <p class="lede">KatheBox is an offline Mac app for sorting wedding and trip photos. Your photos never leave your computer.</p>
+        <ul class="ticks">
+          <li><strong>Album</strong> Cull the folder, edit the ones you picked, design the album and export print files.</li>
+          <li><strong>Video</strong> Turn the photos you picked, or any folder, into a video.</li>
+          <li><strong>Compress and restore</strong> Make a smaller copy of a folder, and turn it back later.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="/kathebox/">See KatheBox for wedding photos</a>
+          <a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=KatheBox%20beta">Join the free beta</a>
         </div>
-        <p>One in free beta, two still taking shape.</p>
+        <p class="note">Free in beta, then ₹2,999 in India and $49 elsewhere, paid once. <a href="/kathebox/pricing/">KatheBox pricing</a></p>
       </div>
-      <ol class="toc">
-        <li class="toc-item">
-          <span class="toc-num" aria-hidden="true">01</span>
-          <div class="toc-body">
-            <h3 class="toc-title"><a href="/planner/">Dayframe</a> <span class="tag tag-design">In development</span></h3>
-            <p>Our tasks, schedule, meals, money and notes lived in too many places. Dayframe is a planner that puts the whole day in one frame, made for two people running a home.</p>
-            <a class="toc-more" href="/planner/">See Dayframe<span class="visually-hidden">, the planner</span> <span aria-hidden="true">&rarr;</span></a>
-          </div>
-          <p class="toc-aside toc-note">Join the waitlist and tell us what you need.</p>
-        </li>
-        <li class="toc-item">
-          <span class="toc-num" aria-hidden="true">02</span>
-          <div class="toc-body">
-            <h3 class="toc-title"><a href="/kathebox/">KatheBox</a> <span class="tag tag-beta">Beta</span></h3>
-            <p>Weddings, trips and ordinary days leave us with more photos than we can ever sort. KatheBox is an offline Mac app that helps you keep the best ones, then turn them into an album, a video and a smaller archive.</p>
-            <a class="toc-more" href="/kathebox/">See KatheBox <span aria-hidden="true">&rarr;</span></a>
-          </div>
-          <p class="toc-aside toc-note">Free while in beta. Your photos never leave your computer.</p>
-        </li>
-        <li class="toc-item" id="books">
-          <span class="toc-num" aria-hidden="true">03</span>
-          <div class="toc-body">
-            <h3 class="toc-title">E-books and guides <span class="tag tag-soon">Coming soon</span></h3>
-            <p>What we learned the hard way, written so the next couple doesn't have to. The first one in the works is an Indian home-cooking book, starting with dosa, for a new shared kitchen.</p>
-            <a class="toc-more" href="mailto:hello@minchucreations.com?subject=Tell%20us%20when%20the%20dosa%20book%20is%20ready">Tell us when it's ready <span aria-hidden="true">&rarr;</span></a>
-          </div>
-          <p class="toc-aside toc-note">The batter is fermenting.</p>
-        </li>
-      </ol>
+      <div class="shot-stack">
+        <div class="shot" style="--ar: 1440/787"><img src="/assets/kathebox/album-design.webp" alt="KatheBox album design: an album spread with tulips and cherry blossom on one page, a cat and dogs on the other." width="1440" height="787" loading="lazy" decoding="async"></div>
+        <div class="shot" style="--ar: 1440/755"><img src="/assets/kathebox/near-duplicates.webp" alt="KatheBox with 47 near-identical photos of a birthday cake: a few kept in green, the rest marked as duplicates." width="1440" height="755" loading="lazy" decoding="async"></div>
+      </div>
     </div>
   </section>
 
-  <!-- 4. story songs on YouTube -->
-  <section id="songs" class="section reveal" aria-labelledby="songs-title" style="padding-top: 0">
+  <!-- 4. planner -->
+  <section id="planner" class="section" aria-labelledby="planner-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">A planner, not on sale yet</span>
+        <h2 id="planner-title">Your whole day on one page.</h2>
+        <p class="lede">Just For You Planner by Minchu Creations is a daily life planner for your laptop or desktop. Tasks, meals, money and habits sit together, and everything you tick adds up to one day score.</p>
+      </div>
+      <ul class="tiles">
+        <li class="tile tile-7 tile-tall tile-md">
+          <h3>Today</h3>
+          <p>Your schedule, daily habits and reminders, with a ring that fills as you tick things off.</p>
+          <div class="shot" style="--x: 15; --zoom: 1.7; --zm: 2; --ar: 1.15"><img class="show-light" src="/assets/planner/today-laptop.webp" alt="The Today page: day score ring, week strip, schedule and habits." width="1440" height="900" loading="lazy" decoding="async"><img class="show-dark" src="/assets/planner/today-laptop-dark.webp" alt="The Today page: day score ring, week strip, schedule and habits." width="1440" height="900" loading="lazy" decoding="async"></div>
+        </li>
+        <li class="tile tile-5">
+          <h3>Meals</h3>
+          <p>1,263 recipes, 1,199 of them Indian and all vegetarian or vegan, and a plan for the week.</p>
+          <div class="shot" style="--x: 16; --y: 11; --zoom: 1.9; --zm: 2; --ar: 16/9"><img class="show-light" src="/assets/planner/meals.webp" alt="The Meals page with recipes and filters." width="1440" height="900" loading="lazy" decoding="async"><img class="show-dark" src="/assets/planner/meals-dark.webp" alt="The Meals page with recipes and filters." width="1440" height="900" loading="lazy" decoding="async"></div>
+        </li>
+        <li class="tile tile-5">
+          <h3>Money</h3>
+          <p>What is left this month after bills and spending.</p>
+          <div class="shot" style="--x: 16; --y: 11; --zoom: 1.9; --zm: 2; --ar: 16/9"><img class="show-light" src="/assets/planner/money.webp" alt="The Money page with this month&#x27;s income, bills and spending." width="1440" height="900" loading="lazy" decoding="async"><img class="show-dark" src="/assets/planner/money-dark.webp" alt="The Money page with this month&#x27;s income, bills and spending." width="1440" height="900" loading="lazy" decoding="async"></div>
+        </li>
+      </ul>
+      <div class="after-tiles">
+        <p>Also inside: Work, Calendar, Groceries, Self-care, Fitness, Notebook and Rules. Switch off what you do not use.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/just-for-you-planner/">See the Just For You Planner</a>
+          <a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Just%20For%20You%20Planner&amp;body=Please%20tell%20me%20when%20the%20planner%20is%20ready.">Email us to hear when it is ready</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. e-books -->
+  <section id="books" class="section tinted reveal" aria-labelledby="books-title">
+    <div class="wrap split">
+      <!-- a dosa, seen from above: one gold spiral in the brand ring -->
+      <svg class="dosa" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle class="tawa" cx="100" cy="100" r="92"/><circle class="batter" cx="100" cy="100" r="74"/><path class="swirl" d="M106.0 100.0 L106.3 102.3 L105.6 104.7 L104.0 106.9 L101.5 108.5 L98.4 109.2 L95.0 108.7 L91.8 106.9 L89.4 103.9 L88.0 100.0 L88.1 95.7 L89.8 91.4 L93.0 87.9 L97.5 85.6 L102.7 84.9 L108.0 86.1 L112.8 89.3 L116.3 94.1 L118.0 100.0 L117.5 106.4 L114.8 112.4 L110.0 117.3 L103.6 120.4 L96.3 121.0 L89.0 119.1 L82.6 114.6 L78.1 108.0 L76.0 100.0 L76.8 91.6 L80.6 83.7 L87.0 77.5 L95.4 73.7 L104.7 73.1 L114.0 75.8 L122.0 81.6 L127.6 90.0 L130.0 100.0 L128.8 110.5 L124.0 120.1 L116.0 127.7 L105.7 132.2 L94.2 132.8 L83.0 129.4 L73.4 122.3 L66.8 112.1 L64.0 100.0 L65.5 87.5 L71.4 76.0 L81.0 67.1 L93.3 61.9 L106.8 61.3 L120.0 65.4 L131.2 73.9 L138.8 85.9 L142.0 100.0 L140.1 114.6 L133.2 127.9 L122.0 138.1 L107.8 144.0 L92.1 144.6 L77.0 139.8 L64.3 130.0 L55.5 116.2 L52.0 100.0 L54.3 83.4 L62.2 68.3 L75.0 56.7 L91.2 50.1 L108.9 49.4 L126.0 55.0 L140.3 66.1 L150.1 81.8 L154.0 100.0 L151.4 118.7 L142.4 135.6 L128.0 148.5 L109.8 155.8 L90.0 156.5 L71.0 150.2 L55.1 137.7 L44.2 120.3 L40.0 100.0 L43.0 79.3 L53.0 60.6 L69.0 46.3 L89.1 38.3 L111.0 37.6 L132.0 44.6 L149.5 58.4 L161.4 77.7 L166.0 100.0"/></svg>
+      <div>
+        <span class="kicker">E-books and guides, coming soon</span>
+        <h2 id="books-title">First up, dosa.</h2>
+        <p class="lede">What we learned the hard way, written so the next couple doesn't have to. The first one in the works is an Indian home-cooking book, starting with dosa, for a new shared kitchen.</p>
+        <p>The batter is fermenting.</p>
+        <a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Tell%20us%20when%20the%20dosa%20book%20is%20ready">Tell us when it's ready</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. story songs on YouTube -->
+  <section id="songs" class="section reveal" aria-labelledby="songs-title">
     <div class="wrap">
       <div class="songs-head">
         <div>
@@ -446,106 +303,73 @@
     </div>
   </section>
 
-  <!-- 5. our story -->
-  <section id="story" class="section reveal" aria-labelledby="story-title" style="padding-top: 0">
-    <div class="wrap story-grid">
-      <div class="story-copy">
-        <span class="kicker">Who we are</span>
-        <h2 id="story-title">Two of us, one new home.</h2>
-        <p>We're a newly married couple, and we learned quickly that a shared life comes with a lot to manage: two schedules, one home, bills, meals, families and more photos than anyone can sort.</p>
-        <p>The tools we found were built for one person at work. So we started making our own, and every app, planner and e-book is a small spark for couples like us.</p>
-        <a class="toc-more" href="/about/">Read our story <span aria-hidden="true">&rarr;</span></a>
-      </div>
-      <aside class="story-card" aria-label="About us">
-        <dl>
-          <dt>Who</dt><dd>A newly married couple</dd>
-          <dt>Based in</dt><dd>Bengaluru, India</dd>
-          <dt>We make</dt><dd>Tools, apps and e-books</dd>
-          <dt>Write to us</dt><dd><a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a></dd>
-        </dl>
-      </aside>
-    </div>
-  </section>
-
-  <!-- 6. promise and values -->
-  <section class="section reveal" aria-labelledby="promise-title" style="padding-top: 0">
-    <div class="wrap">
-      <span class="kicker" id="promise-title">Our promise</span>
-      <blockquote class="promise-quote">Solutions we built for our own life, shared with couples like us.</blockquote>
-      <ul class="promises">
-        <li class="card"><h3>Real problems only</h3><p>If we haven't faced it, or couples we know haven't, we don't build it.</p></li>
-        <li class="card"><h3>Simple first</h3><p>Every product should save time from the first day, without a manual.</p></li>
-        <li class="card"><h3>Made for two</h3><p>We design for shared lives, not just for one person's productivity.</p></li>
-        <li class="card"><h3>Honest and private</h3><p>Your life's data belongs to you.</p></li>
-      </ul>
-      <div class="values-line">
-        <span>What we care about:</span>
-        <ul>
-          <li>Lived experience</li><li>Simplicity</li><li>Togetherness</li><li>Spark</li><li>Trust</li>
+  <!-- 7. our story -->
+  <section id="story" class="section tinted reveal" aria-labelledby="story-title">
+    <div class="wrap story">
+      <p class="story-word kn" lang="kn" aria-hidden="true">ಮಿಂಚು</p>
+      <div class="split">
+        <div>
+          <h2 id="story-title">Two of us, one new home.</h2>
+          <p class="lede">When we got married, we found out how much a shared life asks of two people. Ours was spread across five apps and three notebooks.</p>
+          <p>Most tools are built for one person at work, so we started making our own. Then friends who had just married, or were about to, told us they had the same problems. That is why Minchu Creations exists.</p>
+          <a class="more" href="/about/">Read our story</a>
+        </div>
+        <ul class="scatter" aria-label="What a shared life asks of two people">
+          <li>Two calendars</li>
+          <li>Two sets of bills</li>
+          <li>Groceries</li>
+          <li>Meals</li>
+          <li>Families</li>
+          <li>Festivals</li>
+          <li>Trips</li>
+          <li class="hot">Thousands of photos</li>
+          <li>A to-do list in five apps</li>
+          <li>Three notebooks</li>
         </ul>
-        <a href="/about/#values">What each one means <span aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. built in public -->
-  <section class="public section reveal" aria-labelledby="public-title">
-    <div class="wrap public-grid">
-      <div>
-        <span class="kicker">Built in public</span>
-        <h2 id="public-title" class="visually-hidden">Built in public</h2>
-        <p class="manifesto">
-          <span>We share what we build, as we build it,</span>
-          <span>on Instagram and LinkedIn.</span>
-          <span><mark>The good days and the bad.</mark></span>
-        </p>
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://www.instagram.com/theminchucreations/">Follow on Instagram</a>
-        <a class="btn btn-ghost" href="mailto:hello@minchucreations.com?subject=Keep%20me%20posted">Email us</a>
       </div>
     </div>
   </section>
 
   <!-- 8. questions -->
   <section id="faq" class="section reveal" aria-labelledby="faq-title">
-    <div class="wrap">
-      <span class="kicker">Questions</span>
+    <div class="wrap faq-wrap">
       <h2 id="faq-title">What couples ask us</h2>
       <div class="faq">
         <details>
           <summary>What is Minchu Creations?</summary>
-          <p>Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means <a href="/planner/">Dayframe</a>, a planner in development; <a href="/kathebox/">KatheBox</a>, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. <em>Minchu</em> (ಮಿಂಚು) means lightning in Kannada.</p>
+          <p>Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means <a href="/kathebox/">KatheBox</a>, an offline Mac app for photos and videos, in free beta; <a href="/just-for-you-planner/">Just For You Planner</a>, a daily life planner for your computer, not on sale yet; and e-books and guides, starting with a dosa book. <em>Minchu</em> (ಮಿಂಚು) means lightning in Kannada.</p>
         </details>
         <details>
           <summary>Who makes it?</summary>
-          <p>The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram and LinkedIn, and you can write to us at <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>. <a href="/about/">Read our story</a>.</p>
+          <p>The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram, and you can write to us at <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>. <a href="/about/">Read our story</a>.</p>
         </details>
         <details>
           <summary>Is there a planner for newly married couples?</summary>
-          <p>That is what we are building with <a href="/planner/">Dayframe</a>. Our tasks, schedule, meals, money and notes lived in too many places, and most planners are made for one person at work. Dayframe puts the whole day in one frame, for two people running a home. It is in design now, so join the waitlist and tell us what you need.</p>
+          <p>We made <a href="/just-for-you-planner/">Just For You Planner</a> because our tasks, schedule, meals, money and notes lived in too many places. It puts the whole day on one page on your laptop or desktop. It does not sync between devices or between two people, and it is not on sale yet. Email us and we will write when it is ready.</p>
         </details>
         <details>
           <summary>How do we sort thousands of wedding photos?</summary>
           <p>We came back from our wedding with thousands of photos, so we built <a href="/kathebox/">KatheBox</a>. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then ₹2,999 in India and $49 elsewhere, paid once.</p>
         </details>
         <details>
-          <summary>Do our photos or data leave our device?</summary>
-          <p>No. KatheBox works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our <a href="/privacy/">privacy page</a>.</p>
+          <summary>Where do our photos and data go?</summary>
+          <p>Not to us. KatheBox works offline on your own computer, and your photos never leave it. Just For You Planner has no account and saves to a file in a folder you choose on your own computer. See our <a href="/privacy/">privacy page</a>.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- 9. sign-up band -->
-  <section class="signup reveal" aria-labelledby="signup-title">
-    <div class="wrap signup-inner">
-      <div>
-        <h2 id="signup-title">Be first to try what we make.</h2>
-        <p>One short email when something is ready. Nothing else.</p>
+  <!-- 9. closing band -->
+  <section class="signup" aria-labelledby="signup-title">
+    <div class="wrap">
+      <h2 id="signup-title">Be first to try what we make.</h2>
+      <p>One short email when something is ready. Nothing else.</p>
+      <div class="actions">
+        <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
+        <a class="btn" href="mailto:hello@minchucreations.com?subject=Early%20access">Get early access</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/theminchucreations/">Follow on Instagram</a>
       </div>
-      <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
-      <a class="btn" href="mailto:hello@minchucreations.com?subject=Early%20access">Get early access</a>
+      <p class="note">We share what we build, as we build it, on Instagram. The good days and the bad.</p>
     </div>
   </section>
 </main>
@@ -558,14 +382,17 @@
     </div>
     <nav aria-label="Products">
       <a href="/kathebox/">KatheBox</a>
-      <a href="/kathebox/pricing/">Pricing</a>
-      <a href="/planner/">Dayframe</a>
+      <a href="/kathebox/pricing/">KatheBox pricing</a>
+      <a href="/just-for-you-planner/">Just For You Planner</a>
       <a href="/#books">Books</a>
+      <a href="/#songs">Story songs</a>
       <a href="/about/">About</a>
     </nav>
     <nav aria-label="Contact">
       <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
       <a href="https://www.instagram.com/theminchucreations/">Instagram</a>
+      <a href="https://www.facebook.com/theminchucreations">Facebook</a>
+      <a href="https://www.threads.com/@theminchucreations">Threads</a>
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
     </nav>
