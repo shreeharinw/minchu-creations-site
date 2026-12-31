@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/NunitoSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<title>Offline Wedding Photo Culling App for Mac: KatheBox</title>
+<meta name="description" content="Sort thousands of wedding photos on your Mac, offline. Flag blurry shots, group near-identical ones and design the album. Free while in beta.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Minchu Creations">
+<meta property="og:title" content="Offline Wedding Photo Culling App for Mac: KatheBox">
+<meta property="og:description" content="Sort thousands of wedding photos on your Mac, offline. Flag blurry shots, group near-identical ones and design the album. Free while in beta.">
+<meta property="og:url" content="https://minchucreations.com/kathebox/">
+<meta property="og:image" content="https://minchucreations.com/og-kathebox.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KatheBox logo beside a grid of sorted photos, by Minchu Creations">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://minchucreations.com/kathebox/">
+<style>
+  @media (min-width: 900px) { .ticks-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-7); } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://minchucreations.com/kathebox/#app",
+   "name": "KatheBox",
+   "alternateName": "Photo Culler",
+   "url": "https://minchucreations.com/kathebox/",
+   "description": "An offline Mac app that helps you sort thousands of wedding photos, pick the best and design the album. Your photos never leave your computer.",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "macOS",
+   "softwareVersion": "Beta",
+   "image": "https://minchucreations.com/og-kathebox.png",
+   "screenshot": [
+    "https://minchucreations.com/assets/kathebox/cull-review.webp",
+    "https://minchucreations.com/assets/kathebox/album-landscapes.webp",
+    "https://minchucreations.com/assets/kathebox/video-options.webp"
+   ],
+   "publisher": {
+    "@id": "https://minchucreations.com/#org"
+   },
+   "author": {
+    "@id": "https://minchucreations.com/#org"
+   },
+   "featureList": [
+    "Import a folder and its subfolders",
+    "Cull with keep and reject from the keyboard",
+    "Edit the photos you picked",
+    "Album design and print-file export",
+    "Videos from photos",
+    "Compress and restore a folder"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR",
+    "url": "https://minchucreations.com/kathebox/pricing/",
+    "description": "Free while in beta"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://minchucreations.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "KatheBox",
+     "item": "https://minchucreations.com/kathebox/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/kathebox/" aria-current="page">KatheBox</a>
+      <a href="/just-for-you-planner/">Just For You Planner</a>
+      <a href="/#books">Books</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="/kathebox/" aria-current="page">KatheBox</a>
+    <a href="/just-for-you-planner/">Just For You Planner</a>
+    <a href="/#books">Books</a>
+    <a href="/about/">About</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <img class="product-logo show-light" src="/assets/logo/kathebox-logo-on-light.svg" alt="" width="207" height="48"><img class="product-logo show-dark" src="/assets/logo/kathebox-logo-on-dark.svg" alt="" width="207" height="48">
+        <span class="kicker">KatheBox, in free beta</span>
+        <h1 id="hero-title">Thousands of wedding photos. Keep the best ones.</h1>
+        <p class="lede">KatheBox is an offline Mac app that helps you sort thousands of wedding photos, pick the best and design the album. It can also edit them, make a video and shrink the folder to save space. Your photos never leave your computer.</p>
+        <div class="actions">
+          <!-- shortcut: mailto until the Kit form exists; swap for the Kit embed then -->
+          <a class="btn btn-primary" href="mailto:hello@minchucreations.com?subject=KatheBox%20beta">Join the free beta</a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="note">Needs a Mac with Apple silicon (M1 or later). Sorting and albums read only JPEG and PNG photos for now. Free in beta, then ₹2,999 in India and $49 elsewhere, paid once.</p>
+      </div>
+      <div class="hero-art">
+        <div class="shot" style="--zm: 1.5; --ar: 1440/755"><img src="/assets/kathebox/cull-review.webp" alt="KatheBox review screen: a grid of photos, the kept ones marked in green, the blurry and duplicate ones in red." width="1440" height="755" fetchpriority="high"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tinted reveal" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="story-title">We came back from our wedding with thousands of photos.</h2>
+        <p class="lede">There was the photographer's folder, both our phones, and a steady stream of WhatsApp forwards from relatives. Then the honeymoon added more. Finding the ones we wanted meant scrolling past the same moment taken ten times, the blurry ones, the dark ones and the duplicates.</p>
+      </div>
+      <div class="pair">
+        <p>Choosing kept slipping to "next weekend". So we built the tool we wanted: one that does the boring part and leaves the real choices to us.</p>
+        <p>We call it KatheBox. <em>Kathe</em> (<span class="kn" lang="kn">ಕಥೆ</span>) means story in Kannada, so it is a story box: a place to keep the story of your life without keeping every blurry frame of it. The logo is photos going into a box whose two sides are also an open book. Until December 2026 it was called Photo Culler, and beta builds may still show that name.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section night" aria-labelledby="cull-title">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">The cull</span>
+        <h2 id="cull-title">The same moment, taken ten times. Choose once.</h2>
+        <p class="lede">KatheBox checks every photo in the folder. The easy decisions are made for you to check, and the real ones are left to you.</p>
+        <ul class="ticks">
+          <li><strong>Blurry and badly exposed photos are flagged</strong> So you do not have to zoom into each one.</li>
+          <li><strong>Near-identical shots are grouped</strong> You choose once per moment, not once per photo.</li>
+          <li><strong>Keep or reject from the keyboard</strong> A reject is only a label. You can undo it, and nothing is deleted.</li>
+        </ul>
+      </div>
+      <div class="shot-stack">
+        <div class="shot" style="--zm: 1.6; --ar: 1440/755"><img src="/assets/kathebox/near-duplicates.webp" alt="KatheBox with 47 near-identical photos of a birthday cake: eight kept in green, the rest marked as duplicates or blurry." width="1440" height="755" loading="lazy" decoding="async"></div>
+        <div class="shot" style="--ar: 1440/755"><img src="/assets/kathebox/single-photo.webp" alt="One photo opened large in KatheBox, with Select and Reject buttons above it and similar photos below." width="1440" height="755" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2 id="how-title">Four jobs, one app.</h2>
+        <p class="lede">From a messy folder to an album, a video and a smaller archive.</p>
+      </div>
+      <ul class="tiles">
+        <li class="tile tile-7"><h3>Album</h3><p>Pick a folder of photos. KatheBox checks every photo, you keep or reject the rest from the keyboard, then edit the photos you picked, build the album design and export the photos and 300&nbsp;dpi print files.</p>
+          <div class="shot" style="--zm: 2; --ar: 1440/787"><img src="/assets/kathebox/album-landscapes.webp" alt="The album design screen: a spread with mountain, road and lake photos." width="1440" height="787" loading="lazy" decoding="async"></div></li>
+        <li class="tile tile-5"><h3>Video</h3><p>Turn an album's picked photos, all of its photos, or any folder into a video. Choose a look and a quality, watch a short preview, then make the full video.</p>
+          <div class="shot" style="--ar: 1.3"><img src="/assets/kathebox/video-options.webp" alt="The video options: title, look, which photos to use, how many videos and the quality." width="860" height="1307" loading="lazy" decoding="async"></div></li>
+        <li class="tile tile-full"><div>
+          <h3>Compress</h3><p>Make a smaller copy of a folder of photos and videos at one of three levels. You see the size before and after.</p>
+          <h3>Restore</h3><p>Turn a compressed folder back into ordinary JPEG photos and videos. The "Archive: exact" level gives you the original files back, byte for byte.</p></div>
+          <div class="shot" style="--ar: 1.6"><img src="/assets/kathebox/compress-levels.webp" alt="The three compress levels: Archive, exact; Transparent, looks the same; Super, smallest." width="860" height="795" loading="lazy" decoding="async"></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section tinted reveal" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-title">Private, calm, and yours to keep.</h2>
+        <p class="lede">Made by a newly married couple in Bengaluru, for the photos that matter most to you.</p>
+      </div>
+      <ul class="ticks ticks-3">
+        <li><strong>Stays on your computer</strong> No upload, no cloud. Scanning, checking and picking all happen on your own machine, with or without internet. Family photos and client photos stay with you.</li>
+        <li><strong>Pay once</strong> Free while it's in beta. When sales open, a free trial of 3 albums, then ₹2,999 in India and $49 elsewhere. One payment, not a monthly bill. <a href="/kathebox/pricing/">See KatheBox pricing</a>.</li>
+        <li><strong>Nothing gets lost</strong> The app never changes or deletes your photos. Rejects are labels, and whatever it makes goes into a folder it names before it starts.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section reveal" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="who-title">For couples first. For photographers too.</h2></div>
+      <div class="pair">
+        <article class="card">
+          <h3>Couples with a mountain of memories</h3>
+          <p>Wedding, honeymoon and trip photos from the photographer, your phones and everyone's forwards. Pick the best ones for the album, prints or sharing, and stop scrolling past the rest.</p>
+        </article>
+        <article class="card">
+          <h3>Wedding and event photographers</h3>
+          <p>A full card and a long evening ahead. KatheBox groups the shoot by moment and flags focus and light problems, so your attention goes to the choices that need you. Client photos stay on your machine.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tinted reveal" aria-labelledby="status-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Where it stands</span>
+        <h2 id="status-title">Beta. Rough edges included.</h2>
+        <p class="lede">Every part is built, and we are now testing it by hand on real photo libraries. It is not finished, and we would rather tell you what's missing than have you find out.</p>
+      </div>
+      <div class="pair">
+        <div class="card">
+          <h3>Works today</h3>
+          <ul>
+            <li>Import a folder and its subfolders</li>
+            <li>Cull, using the star ratings already in your files if you like</li>
+            <li>Review, keep or reject, and edit the photos you picked</li>
+            <li>Album design and export of photos and print files</li>
+            <li>Videos from your photos, with a preview first</li>
+            <li>Compress a folder at three levels, and restore it</li>
+            <li>One job at a time, shown on every screen, with a cancel button</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Coming</h3>
+          <ul>
+            <li>RAW and iPhone HEIC photos</li>
+            <li>Faster video making for large albums</li>
+            <li>A signed installer (beta builds ask you to confirm before they open)</li>
+            <li>A free trial of 3 albums, open to everyone</li>
+            <li>Checkout for licences</li>
+            <li>Automatic updates</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <h2 id="faq-title">Questions about KatheBox</h2>
+      <div class="faq">
+        <details>
+          <summary>How do I sort thousands of wedding photos quickly?</summary>
+          <p>Put them all in one folder (subfolders are fine) and open it in KatheBox. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.</p>
+        </details>
+        <details>
+          <summary>What is the best way to remove duplicate and blurry photos?</summary>
+          <p>Let software do the first pass and keep the final say yourself. KatheBox flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.</p>
+        </details>
+        <details>
+          <summary>Does KatheBox upload my photos?</summary>
+          <p>No. KatheBox is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.</p>
+        </details>
+        <details>
+          <summary>Is it free?</summary>
+          <p>Yes, while it is in beta. When sales open there will be a free trial of 3 albums, then one price: ₹2,999 in India and $49 elsewhere. You pay once. It is not a subscription. <a href="/kathebox/pricing/">See KatheBox pricing</a>.</p>
+        </details>
+        <details>
+          <summary>Mac or Windows?</summary>
+          <p>Mac only for now, on Apple silicon (M1 or later). There is no Windows version yet and no phone app. Beta builds are not signed yet, so your Mac asks you to confirm before opening them.</p>
+        </details>
+        <details>
+          <summary>Does it delete anything?</summary>
+          <p>No. KatheBox never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.</p>
+        </details>
+        <details>
+          <summary>Which file types does it read?</summary>
+          <p>JPEG and PNG for now. iPhone HEIC photos and RAW files aren't supported in the beta yet; both are on the list.</p>
+        </details>
+        <details>
+          <summary>When can I buy it?</summary>
+          <p>Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first.</p>
+        </details>
+        <details>
+          <summary>Does it edit photos?</summary>
+          <p>Yes, the basics: adjustment sliders and an automatic fix for the photos you picked. Edits are kept by the app and applied to what you export; your originals are never changed. A full edit still belongs in the editor you already use.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="signup" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Keep the best ones. Clear the rest.</h2>
+      <p>Join the free beta. Tell us whose photos you're sorting, yours or your clients', and we'll send a build when there's a spot.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:hello@minchucreations.com?subject=KatheBox%20beta">Join the free beta</a>
+        <a class="btn btn-ghost" href="/kathebox/pricing/">See KatheBox pricing</a>
+      </div>
+      <p class="note">Planning the days after the wedding? We also make <a href="/just-for-you-planner/">Just For You Planner</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img class="brand-logo show-light" src="/assets/logo/minchu-horizontal-on-light.svg" alt="Minchu Creations" width="130" height="36"><img class="brand-logo show-dark" src="/assets/logo/minchu-horizontal-on-dark.svg" alt="Minchu Creations" width="130" height="36"></a>
+      <p><span class="kn" lang="kn">ಮಿಂಚು</span> means lightning in Kannada. We are a newly married couple in Bengaluru, building tools, apps and e-books for couples who are about to marry or just married. Little sparks for life together.</p>
+    </div>
+    <nav aria-label="Products">
+      <a href="/kathebox/" aria-current="page">KatheBox</a>
+      <a href="/kathebox/pricing/">KatheBox pricing</a>
+      <a href="/just-for-you-planner/">Just For You Planner</a>
+      <a href="/#books">Books</a>
+      <a href="/#songs">Story songs</a>
+      <a href="/about/">About</a>
+    </nav>
+    <nav aria-label="Contact">
+      <a href="mailto:hello@minchucreations.com">hello@minchucreations.com</a>
+      <a href="https://www.instagram.com/theminchucreations/">Instagram</a>
+      <a href="https://www.facebook.com/theminchucreations">Facebook</a>
+      <a href="https://www.threads.com/@theminchucreations">Threads</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

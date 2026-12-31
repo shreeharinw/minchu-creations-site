@@ -20,8 +20,8 @@ We build tools, apps, e-books and other digital products that make everyday marr
 
 Each product starts with a problem we have had ourselves:
 
-- **Dayframe**, a planner. Our tasks, schedule, meals, money and notes lived in too many places. Dayframe puts the whole day in one frame.
-- **Photo culler.** Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
+- **Just For You Planner**, a daily life planner. Our tasks, schedule, meals, money and notes lived in too many places. This planner puts the whole day on one page.
+- **KatheBox**, for photos and videos. *Kathe* (ಕಥೆ) means story in Kannada. Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
 - **E-books and guides.** These cover what we learned the hard way, written so the next couple doesn't have to.
 
 ## Who it is for

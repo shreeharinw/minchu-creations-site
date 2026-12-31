@@ -5,7 +5,9 @@
 Website: https://minchucreations.com/
 Contact: hello@minchucreations.com
 Instagram: https://www.instagram.com/theminchucreations/
-Last updated: 13 December 2026
+Facebook: https://www.facebook.com/theminchucreations
+Threads: https://www.threads.com/@theminchucreations
+Last updated: 31 December 2026
 
 ## Our story
 
@@ -29,8 +31,8 @@ We build tools, apps, e-books and other digital products that make everyday marr
 
 Each product starts with a problem we have had ourselves:
 
-- **Dayframe**, a planner. Our tasks, schedule, meals, money and notes lived in too many places. Dayframe puts the whole day in one frame.
-- **Photo culler.** Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
+- **Just For You Planner**, a daily life planner. Our tasks, schedule, meals, money and notes lived in too many places. This planner puts the whole day on one page.
+- **KatheBox**, for photos and videos. Weddings, trips and ordinary days leave us with more photos and videos than we can ever sort. This app helps you keep the best ones and clear the rest.
 - **E-books and guides.** These cover what we learned the hard way, written so the next couple doesn't have to.
 
 ### Who it is for
@@ -42,8 +44,8 @@ Couples of our age who are about to get married or have just got married. We mea
 > Solutions we built for our own life, shared with couples like us.
 
 - **Real problems only.** If we haven't faced it, or couples we know haven't, we don't build it.
-- **Simple first.** Every product should save time from the first day, without a manual.
-- **Made for two.** We design for shared lives, not just for one person's productivity.
+- **Simple first.** Every product should make sense from the first day, without a manual.
+- **Made for married life.** We design for the home two people run, not only for work.
 - **Honest and private.** Your life's data belongs to you.
 
 ### Values
@@ -52,17 +54,17 @@ Couples of our age who are about to get married or have just got married. We mea
 |---|---|
 | Lived experience | Every product starts from a problem we or our friends really had. |
 | Simplicity | Fewer features, done well. Calm beats clever. |
-| Togetherness | Built for partners who plan, decide and share together. |
+| Togetherness | Made by a couple, with couples in mind. |
 | Spark | Small, bright ideas that make a big difference to daily life. |
 | Trust | Clear pricing, no dark patterns, respect for privacy. |
 
-## Photo Culler (beta)
+## KatheBox (beta, formerly Photo Culler)
 
-URL: https://minchucreations.com/culler/
+URL: https://minchucreations.com/kathebox/
 
-Photo Culler is an offline Mac app (Apple silicon) for thousands of wedding, honeymoon and trip photos. It culls them down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. Your photos never leave your computer.
+KatheBox is an offline Mac app that helps you sort thousands of wedding photos, pick the best and design the album. It can also edit them, make a video and shrink the folder to save space. It needs a Mac with Apple silicon (M1 or later). Sorting and albums read only JPEG and PNG photos for now. Your photos never leave your computer.
 
-We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. It is for couples first, and for wedding and event photographers too.
+We came back from our wedding with thousands of photos: the photographer's folder, both our phones and a steady stream of WhatsApp forwards from relatives. So we built the tool we wanted, one that does the boring part and leaves the real choices to us. *Kathe* (ಕಥೆ) means story in Kannada, so KatheBox is a story box: a place to keep the story of your life without keeping every blurry frame of it. The logo is photos going into a box whose two sides are also an open book. Until December 2026 it was called Photo Culler, and beta builds may still show that name. It is for couples first, and for wedding and event photographers too.
 
 How it works, four jobs in one app:
 
@@ -75,27 +77,27 @@ The app never changes or deletes your photos or videos. What it makes goes into 
 
 Works today: import a folder and its subfolders; cull, optionally using star ratings already in the files; review, keep or reject, and edit; album design and export of photos and print files; videos with a preview; compress and restore a folder; one job at a time with cancel.
 
-Coming: RAW and iPhone HEIC photos; faster video making for large albums; a signed installer; checkout for licences; automatic updates.
+Coming: RAW and iPhone HEIC photos; faster video making for large albums; a signed installer; a free trial of 3 albums, open to everyone; checkout for licences; automatic updates.
 
-Pricing (https://minchucreations.com/culler/pricing/): free while in beta. After that, a one-time purchase, not a subscription. The price is not set yet.
+Pricing (https://minchucreations.com/kathebox/pricing/): free while in beta. After that, a free trial of 3 albums (every feature, no time limit, no card), then one price: ₹2,999 in India and $49 elsewhere, paid once, not a subscription. One licence covers 1 computer and cannot be moved: a new computer needs a new licence. Refunds within 14 days of buying, for any reason. The price applies when sales open; it is not on sale yet. Compress and restore stay free after the trial. Draft licence and refund terms: https://minchucreations.com/terms/
 
-### Photo Culler FAQ
+### KatheBox FAQ
 
 #### How do I sort thousands of wedding photos quickly?
 
-Put them all in one folder (subfolders are fine) and open it in Photo Culler. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.
+Put them all in one folder (subfolders are fine) and open it in KatheBox. It checks every photo for blur and exposure and groups the near-identical shots, so you choose once per moment. Then keep, reject or rate with single keys and export only the keepers. Nothing is deleted along the way.
 
 #### What is the best way to remove duplicate and blurry photos?
 
-Let software do the first pass and keep the final say yourself. Photo Culler flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.
+Let software do the first pass and keep the final say yourself. KatheBox flags blurry and badly exposed photos and stacks near-identical shots together. You decide what to reject, rejects stay as labels you can undo, and export copies only the photos you kept.
 
-#### Does Photo Culler upload my photos?
+#### Does KatheBox upload my photos?
 
-No. Photo Culler is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.
+No. KatheBox is a desktop app. Your photos, thumbnails and decisions are all kept on your own computer, and it works without an internet connection.
 
 #### Is it free?
 
-Yes, while it is in beta. After that it will be a one-time price, not a subscription. The price is not set yet. See pricing.
+Yes, while it is in beta. When sales open there will be a free trial of 3 albums, then one price: ₹2,999 in India and $49 elsewhere. You pay once. It is not a subscription. See KatheBox pricing.
 
 #### Mac or Windows?
 
@@ -103,7 +105,7 @@ Mac only for now, on Apple silicon (M1 or later). There is no Windows version ye
 
 #### Does it delete anything?
 
-No. Photo Culler never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.
+No. KatheBox never changes or deletes your photos or videos. A reject is only a label, and everything the app makes goes into a folder it shows you before it starts. One thing to know: a new video replaces a file with the same name in its folder, so pick an empty folder for videos.
 
 #### Which file types does it read?
 
@@ -111,21 +113,29 @@ JPEG and PNG for now. iPhone HEIC photos and RAW files aren't supported in the b
 
 #### When can I buy it?
 
-Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first, including about founding licences.
+Not yet. Licence keys and checkout come after the beta. Join the beta list and you'll hear first.
 
 #### Does it edit photos?
 
 Yes, the basics: adjustment sliders and an automatic fix for the photos you picked. Edits are kept by the app and applied to what you export; your originals are never changed. A full edit still belongs in the editor you already use.
 
-### Photo Culler pricing FAQ
+### KatheBox pricing FAQ
 
 #### Is it a subscription?
 
-No. Photo Culler will be a one-time purchase. Pay once and it's yours.
+No. KatheBox will be a one-time purchase: one payment for one computer, with no end date.
+
+#### Is there a free trial?
+
+There will be, when the app opens to everyone: every feature, on 3 albums, with no time limit and no card. After that, a new album needs a licence. The 3 albums you started stay open to you.
 
 #### How much will it cost?
 
-We haven't set the price yet. It will be published on this page before checkout opens.
+₹2,999 in India and $49 elsewhere, paid once. It is the same price for everyone, and it applies when sales open.
+
+#### Can I move my licence to a new computer?
+
+No. A licence is for one computer and cannot be moved. If you change computers, the new one needs a new licence, at the price on this page.
 
 #### Can I buy it today?
 
@@ -133,39 +143,62 @@ Not yet. Licence keys and checkout come after the beta. Join the beta list and y
 
 #### What about refunds?
 
-Nothing is for sale yet. The refund terms will be published here and in the terms before checkout opens.
+You will have 14 days from the day you buy to ask for a refund, for any reason. Nothing is for sale yet, and the full draft wording is on the terms page.
 
-## Dayframe (in development)
+## Just For You Planner (not on sale yet)
 
-URL: https://minchucreations.com/planner/
+URL: https://minchucreations.com/just-for-you-planner/
 
-Dayframe is a daily planner for newly married couples, in development now. All ten screens (Today, Work, Calendar, Groceries, Meals, Self-care, Fitness, Notebook, Money, Rules) work in our own local build. It puts the whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is saved on your own device, needs no account and works offline. The web version comes first, then a desktop app. There is no release date or price yet; join the waitlist by emailing hello@minchucreations.com.
+Just For You Planner by Minchu Creations is a daily planner app for your laptop or desktop computer. It opens in Google Chrome or Microsoft Edge, works offline, and saves to a folder you choose. The whole day sits on one page and adds up to one score. It comes as a download: unzip the folder, open the planner in Google Chrome or Microsoft Edge, and choose your folder once. Everything you add is saved as a file in that folder. There is no account, and it works offline. It will be one payment, with no subscription. It is not on sale yet and the price is not set: email hello@minchucreations.com to hear when it is ready.
 
-### Dayframe FAQ
+The ten sections:
 
-#### What is Dayframe?
+- Today: your schedule, daily habits, reminders and day score
+- Work: tasks by day and week, with priorities, and unfinished tasks carried over
+- Calendar: a month view for your events, with a Google, Outlook or Apple calendar shown beside them if you want (read-only)
+- Meals: 1,263 recipes and a week plan. 1,199 are Indian and all vegetarian or vegan. Metric and US measures
+- Groceries: a shopping list you can fill from recipes, with amounts added up
+- Self-care: morning, night and other routines
+- Fitness: a weekly plan, a workout log and training days
+- Notebook: notes you can pin and search
+- Money: income, bills and spending by category
+- Rules: the rules you want to live by, marked kept or missed
 
-Dayframe is a daily planner from Minchu Creations, a newly married couple in Bengaluru. It puts your whole day on one page: work, routines, fitness, meals, money, notes and your own rules, rolled into one score for the day. It is in development now.
+Limits: it is not a phone app. It does not sync between devices or between two people. In Safari and Firefox it cannot save to a folder and is kept in the browser, with Back up and Restore buttons. Showing an outside calendar needs a small helper program that comes in the folder and runs on your computer; some work computers do not allow it, and the planner works without it. Licence: for your personal use, on any of your own computers.
 
-#### Is there a planner app for newly married couples?
+### Just For You Planner FAQ
 
-That is why we are building Dayframe. Most planners are made for one person at work, and we could not find one that fit two people running a home. Dayframe is still in development, so join the waitlist and tell us what planning as a couple needs. We will not promise a feature until it works.
+#### What is a life planner app?
 
-#### Is it free?
+A planner that keeps your schedule, tasks, habits, money and notes in one place instead of several apps.
 
-We have not decided on pricing yet. When we do, the waitlist hears first, and the price will be clear, with no tricks.
+#### Can I buy Just For You Planner now?
 
-#### Where is my data stored?
+Not yet, and we have not set the price. It will be one payment. Email hello@minchucreations.com and we will write to you when it is ready.
 
-On your own device, not on our servers. There is no account, so we never see your day.
+#### Is there a subscription?
 
-#### When can we use it?
+No. You pay once.
 
-Not yet. All ten screens of Dayframe work in our own local build. The public web version comes next, then a desktop app. We have no date to share, but the waitlist gets an email as soon as there is something to try.
+#### Does this planner work without the internet?
 
-#### Does it work offline?
+Yes. After you download the file, it opens and saves without a connection.
 
-Yes, in our build. Dayframe saves your day on your own device and needs no server, and the public version will work the same way.
+#### Where is my data?
+
+In your own Just For You Planner folder, in a file called my-planner-data.json. There is no account.
+
+#### Does it work on a phone?
+
+No. It is made for Google Chrome or Microsoft Edge on a laptop or desktop computer, and it does not sync between devices.
+
+#### Can I use it after 2027?
+
+Yes. It follows the real date and has no end year.
+
+#### Can it open when I start my browser?
+
+Yes. Settings shows the steps for Chrome, Edge, Firefox and Safari.
 
 ## E-books and guides (coming soon)
 
@@ -173,28 +206,41 @@ URL: https://minchucreations.com/#books
 
 What we learned the hard way, written so the next couple doesn't have to. The first one in the works is an Indian home-cooking book, starting with dosa, for a new shared kitchen.
 
+## Story songs for children (YouTube)
+
+Minchu Creations also makes original 3D animated story songs for children aged 2 to 6. Each song is two to three minutes long and built around one small idea a child can use the same day. They are on YouTube at https://www.youtube.com/@minchucreations
+
+The first four songs, sung in English:
+
+- **Piku Piku Pom Pom** (2 min 10 s): new shoes for every friend, and a dance to copy, with Mini the red panda cub. https://www.youtube.com/watch?v=WouuHbD_nWg
+- **Achoo! Said the Elephant** (2 min 40 s): sneeze into your elbow. https://www.youtube.com/watch?v=8ahx8dFRcl0
+- **Chaka Chak** (2 min 29 s): brushing teeth, morning and night, with Moti the little crocodile. https://www.youtube.com/watch?v=wHgcu-y2UOc
+- **Dabba Dabba Ding Ding** (2 min 22 s): Bholu the lion cub and three friends turn kitchen pots into a band. https://www.youtube.com/watch?v=PvqrfPairnI
+
+Hindi and Kannada versions of some songs are planned. Story, characters, lyrics and animation are original work by Minchu Creations; the music and vocals are made with AI tools.
+
 ## Questions couples ask us
 
 #### What is Minchu Creations?
 
-Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means Dayframe, a planner in development; Photo Culler, an offline Mac app for photos and videos, in free beta; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
+Minchu Creations is a newly married couple in Bengaluru building tools, apps and e-books for couples who are about to marry or have just married. Right now that means KatheBox, an offline Mac app for photos and videos, in free beta; Just For You Planner, a daily life planner for your computer, not on sale yet; and e-books and guides, starting with a dosa book. Minchu (ಮಿಂಚು) means lightning in Kannada.
 
 #### Who makes it?
 
-The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram and LinkedIn, and you can write to us at hello@minchucreations.com. Read our story.
+The two of us, a newly married couple in Bengaluru. Every product starts with a problem we had ourselves, or one that friends who just married told us about. We build in public on Instagram, and you can write to us at hello@minchucreations.com. Read our story.
 
 #### Is there a planner for newly married couples?
 
-That is what we are building with Dayframe. Our tasks, schedule, meals, money and notes lived in too many places, and most planners are made for one person at work. Dayframe puts the whole day in one frame, for two people running a home. It is in design now, so join the waitlist and tell us what you need.
+We made Just For You Planner because our tasks, schedule, meals, money and notes lived in too many places. It puts the whole day on one page on your laptop or desktop. It does not sync between devices or between two people, and it is not on sale yet. Email us and we will write when it is ready.
 
 #### How do we sort thousands of wedding photos?
 
-We came back from our wedding with thousands of photos, so we built Photo Culler. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then a one-time price.
+We came back from our wedding with thousands of photos, so we built KatheBox. It culls thousands of photos down to the best, then helps you edit them, design the album, make a video and shrink the folder to save space. It is an offline Mac app, free while in beta, then ₹2,999 in India and $49 elsewhere, paid once.
 
-#### Do our photos or data leave our device?
+#### Where do our photos and data go?
 
-No. Photo Culler works offline on your own computer, and your photos never leave it. Dayframe is being built the same way: no account, and your day is saved on your own device, not on our servers. See our privacy page.
+Not to us. KatheBox works offline on your own computer, and your photos never leave it. Just For You Planner has no account and saves to a file in a folder you choose on your own computer. See our privacy page.
 
 ## Privacy, in short
 
-This website has no accounts, no adverts, no analytics and no tracking cookies. We only learn who you are if you email us. Photo Culler works on your own computer and we never receive your photos. Full policy: https://minchucreations.com/privacy/
+This website has no accounts, no adverts, no analytics and no tracking cookies. We only learn who you are if you email us. KatheBox works on your own computer and we never receive your photos. Full policy: https://minchucreations.com/privacy/
